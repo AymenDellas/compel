@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "next dev --turbopack --port 0707",
     "build": "next build",
+    "test:search": "node --test scripts/test-search.mjs",
     "start": "next start",
     "lint": "next lint",
     "test": "node --test scripts/test-leads.mjs"

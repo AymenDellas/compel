@@ -90,6 +90,8 @@ export default async function ArticlePage({ params }: Props) {
     author: {
       '@type': 'Organization',
       '@id': 'https://getcompel.co/#organization',
+      name: 'Compel',
+      url: 'https://getcompel.co/about',
     },
     publisher: {
       '@type': 'Organization',
@@ -137,11 +139,11 @@ export default async function ArticlePage({ params }: Props) {
     <div className="public-page journal-article">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd).replace(/</g, '\\u003c') }}
       />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, '\\u003c') }}
       />
 
       <main id="main-content" className="studio-wrap public-content">
@@ -157,8 +159,10 @@ export default async function ArticlePage({ params }: Props) {
               {article.title}
             </h1>
             {article.date && (
-              <time dateTime={article.date} className="text-lg text-gray-500 dark:text-zinc-400 font-medium">
-                {new Date(article.date).toLocaleDateString('en-US', {
+              <time dateTime={article.updated || article.date} className="text-lg text-gray-500 dark:text-zinc-400 font-medium">
+                {article.updated && article.updated !== article.date ? 'Updated ' : ''}
+                {new Date(article.updated || article.date).toLocaleDateString('en-US', {
+                  timeZone: 'UTC',
                   year: 'numeric',
                   month: 'long',
                   day: 'numeric'

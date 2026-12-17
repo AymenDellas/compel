@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getAllNiches, getNicheConfig } from '@/lib/niches';
 import { ReviewButton } from '@/components/ReviewButton';
+import { home } from '@/content/home';
 import Footer from '@/components/Footer';
 
 type Props = { params: Promise<{ niche: string }> };
@@ -13,10 +14,116 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!config) return { title: 'Not Found' };
   return { title: config.title, description: config.description, alternates: { canonical: `https://getcompel.co/coaches/${niche}` }, openGraph: { title: config.title, description: config.description, url: `https://getcompel.co/coaches/${niche}`, images: [{ url: 'https://getcompel.co/opengraph-image' }] }, twitter: { card: 'summary_large_image', title: config.title, description: config.description, images: ['https://getcompel.co/opengraph-image'] } };
 }
+
+const examples: Record<string, {
+  heading: string;
+  routes: { title: string; copy: string; invitation: string }[];
+  calendar: string;
+  reminder: string;
+}> = {
+  'executive-coaching': {
+    heading: 'One referral, two reasons to call',
+    routes: [
+      {
+        title: 'I’m leading my former peers',
+        copy: 'You have a performance review coming up with someone who used to sit next to you. Bring the part you’re unsure how to say.',
+        invitation: 'Talk through my first review',
+      },
+      {
+        title: 'I’m arranging coaching for a director',
+        copy: 'Let’s agree on what a good first quarter would look like and what you’ll hear back as the sponsor.',
+        invitation: 'Discuss support for a director',
+      },
+    ],
+    calendar: 'For a director, we might ask which conversation is coming up. For HR, we’d ask what changed in the role. We put the length of the call beside its purpose so either person can decide before opening your diary.',
+    reminder: 'For our call tomorrow, bring the opening sentence you’re considering for the review. You can leave names out.',
+  },
+  'business-coaching': {
+    heading: 'Let the owner recognise the work',
+    routes: [
+      {
+        title: 'A broad invitation',
+        copy: 'Grow your business with one-to-one coaching. Let’s talk about your goals.',
+        invitation: 'Book a call',
+      },
+      {
+        title: 'An invitation built around a decision',
+        copy: 'Your team writes every quote. You still approve each one. Bring the last quote that got stuck and we’ll look at what your team needed from you.',
+        invitation: 'Talk through a handover',
+      },
+    ],
+    calendar: 'If you work with owners who already have a team, say so before the calendar. We’d ask who handles the work today and leave the detailed handover for the call.',
+    reminder: 'Think of the last quote that waited for your approval. We’ll start with the decision only you could make.',
+  },
+};
+
 export default async function NichePage({ params }: Props) {
   const { niche } = await params;
   const config = getNicheConfig(niche);
   if (!config) notFound();
-  const jsonLd = { '@context': 'https://schema.org', '@type': 'Service', name: `A connected coaching experience for ${config.displayName.toLowerCase()}`, description: config.description, url: `https://getcompel.co/coaches/${niche}`, serviceType: 'Landing page, booking journey and follow-up', provider: { '@id': 'https://getcompel.co/#organization' } };
-  return <><main id="main-content" className="public-page"><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} /><div className="studio-wrap public-content"><header className="public-intro"><p className="small-label">For established {config.displayName.toLowerCase()}</p><h1>They&apos;re interested.<br /><em>Help them take the next step.</em></h1><p>{config.description}</p></header><ReviewButton /><div className="public-prose"><h2>A clearer path to a conversation</h2><p>{config.challenge}</p><p>{config.approach}</p><h2>The page, the booking, the follow-up</h2><p>We clarify how your offer is presented, give each service an appropriate next step, and connect relevant confirmations and preparation. The scope depends on your business and what is already working.</p><h2>Start with what is there</h2><p>Send your website for a free review. We’ll look at what your visitors see, how they book a call, and what we’d fix first.</p><Link href={`/learn/${config.guideSlug}`}>{config.guideLabel} →</Link></div><div className="public-review"><ReviewButton /></div></div></main><Footer /></>;
+  const example = examples[niche];
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: config.title.replace(' | Compel', ''),
+    description: config.description,
+    url: `https://getcompel.co/coaches/${niche}`,
+    serviceType: 'Coaching website redesign and discovery call booking',
+    provider: { '@id': 'https://getcompel.co/#organization', '@type': 'Organization', name: 'Compel' },
+  };
+
+  return (
+    <>
+      <main id="main-content" className="public-page">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+        <div className="studio-wrap public-content">
+          <header className="public-intro service-intro">
+            <p className="small-label">Compel · Free site review</p>
+            <h1>Website redesign for <em>{config.displayName.toLowerCase()}</em></h1>
+            <p>{config.challenge}</p>
+          </header>
+          <ReviewButton label="Review my site for free" />
+          <div className="public-prose">
+            <h2>{example?.heading ?? 'What changes on your site'}</h2>
+            <p>{config.approach}</p>
+          </div>
+          {example && (
+            <figure className="service-example">
+              <figcaption>Sample website copy · Fictional example</figcaption>
+              <dl>
+                {example.routes.map(route => (
+                  <div key={route.title}>
+                    <dt>{route.title}</dt>
+                    <dd>{route.copy}</dd>
+                    <dd>{route.invitation}</dd>
+                  </div>
+                ))}
+              </dl>
+            </figure>
+          )}
+          <div className="public-prose">
+            {example && (
+              <>
+                <h2>What happens after the click</h2>
+                <p>{example.calendar}</p>
+                <p>We connect your calendar and write the email that follows. Here’s how that reminder could read.</p>
+                <p>“{example.reminder}”</p>
+                {niche === 'executive-coaching' && <p>See <Link href="/learn/executive-coaching-discovery-call-length">what 22 coaching pages tell visitors about call length</Link>.</p>}
+              </>
+            )}
+            <h2>When a rebuild fits</h2>
+            <p>If people already visit your site, we can compare bookings before and after the changes. If you’re still building an audience, start by checking how many prospective clients actually reach your offer.</p>
+            <p>{home.framework.terms}</p>
+            <p><Link href="/tools/coaching-funnel-calculator">Calculate your current booking rates</Link> or read our <Link href={`/learn/${config.guideSlug}`}>{config.guideLabel.toLowerCase()}</Link>.</p>
+          </div>
+          <aside className="public-review">
+            <h2>{home.closing.headline}</h2>
+            <p>{home.closing.description}</p>
+            <ReviewButton label="Review my site for free" />
+          </aside>
+        </div>
+      </main>
+      <Footer />
+    </>
+  );
 }

@@ -7,8 +7,8 @@ import './studio.css';
 const manrope = localFont({ src: './fonts/Manrope-Variable.ttf', variable: '--font-manrope', weight: '200 800', display: 'swap' });
 const editorial = localFont({ src: './fonts/InstrumentSerif-Italic.ttf', variable: '--font-editorial', weight: '400', style: 'italic', display: 'swap' });
 
-const title = 'Compel | Guaranteed More Booked Calls for Coaches';
-const description = 'A client gives someone your name. Compel rebuilds the page they read, the calendar they book through, and the email that follows. Pay only if bookings increase under agreed terms.';
+const title = 'Compel | Website Redesign for More Coaching Discovery Calls';
+const description = 'Compel rebuilds websites and booking flows for executive and business coaches. Get a free review. On eligible rebuilds, you pay only if agreed bookings increase.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://getcompel.co'),

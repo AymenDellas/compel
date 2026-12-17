@@ -1,4 +1,5 @@
 {
   "framework": "nextjs",
+  "buildCommand": "npm run build && if [ \"$VERCEL_ENV\" = preview ]; then npm test && npm run test:search; fi",
   "crons": [{ "path": "/api/outreach/cleanup", "schedule": "17 3 * * *" }]
 }

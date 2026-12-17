@@ -37,6 +37,12 @@ export default function CoachingFunnelCalculatorPage() {
             <p>A lower rate does not automatically mean that step is broken. Look at lead quality, offer fit, traffic source, and the size of your sample. Compare against your own history before changing a page or email sequence.</p>
             <p>If bookings lag behind leads, inspect the invitation and scheduling flow. If many booked calls are missed, inspect confirmation and reminders. If attended calls rarely become clients, review qualification and the offer itself.</p>
           </div>
+          <div className="public-prose">
+            <h2>Two sources, the same number of calls</h2>
+            <p>Suppose 40 referrals lead to 12 enquiries and 6 bookings. Then 300 visitors from a LinkedIn post lead to 30 enquiries and 6 bookings. Half the referred leads booked, compared with one in five from the post. A combined figure would hide that difference.</p>
+            <p>Run each group separately. Follow the same people through to a decision, even if their call falls next month. If visitors go straight to a calendar, use confirmed bookings divided by unique visitors for your <Link href="/learn/coaching-website-conversion-rate">website booking rate</Link>.</p>
+            <p>See how a redesign could work for <Link href="/coaches/executive-coaching">executive coaches</Link> or <Link href="/coaches/business-coaching">business coaches</Link>.</p>
+          </div>
           <h2 className="mt-12 text-2xl font-semibold">Learn what to improve next</h2>
           <ul className="mt-6 list-disc space-y-3 pl-6 text-neutral-300">
             <li><Link className="text-accent underline underline-offset-4" href="/learn/coaching-funnel-template">Map the four stages of a coaching funnel</Link></li>

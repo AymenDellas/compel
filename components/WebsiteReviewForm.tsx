@@ -9,6 +9,7 @@ const reviewEmail = 'aymen@getcompel.co';
 export function WebsiteReviewForm({ compact = false }: { compact?: boolean }) {
   const fieldId = useId();
   const confirmation = useRef<HTMLHeadingElement>(null);
+  const started = useRef(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [error, setError] = useState('');
   const [submittedWebsite, setSubmittedWebsite] = useState('');
@@ -16,6 +17,19 @@ export function WebsiteReviewForm({ compact = false }: { compact?: boolean }) {
   useEffect(() => {
     if (submittedWebsite) confirmation.current?.focus();
   }, [submittedWebsite]);
+
+  function trackReview(event: 'review_start' | 'generate_lead') {
+    // Keep submitted URLs, query parameters and contact details out of analytics.
+    try {
+      window.gtag?.('event', event, {
+        lead_source: 'funnel_review',
+        review_page: window.location.pathname,
+        form_variant: compact ? 'compact' : 'full',
+      });
+    } catch {
+      // Analytics availability must never affect a review request.
+    }
+  }
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -41,7 +55,7 @@ export function WebsiteReviewForm({ compact = false }: { compact?: boolean }) {
       }
 
       setSubmittedWebsite(website);
-      window.gtag?.('event', 'generate_lead', { lead_source: 'funnel_review' });
+      trackReview('generate_lead');
     } catch {
       setError('We couldn’t save your request. Try again or email us.');
     } finally {
@@ -71,6 +85,11 @@ export function WebsiteReviewForm({ compact = false }: { compact?: boolean }) {
         <input
           id={fieldId}
           name="url"
+          onChange={() => {
+            if (started.current) return;
+            started.current = true;
+            trackReview('review_start');
+          }}
           inputMode="url"
           autoComplete="url"
           placeholder="yourpractice.com"

@@ -1,6 +1,7 @@
 import { ArrowRight, CalendarDays, Check, Mail } from 'lucide-react';
 import { home } from '@/content/home';
 import { WebsiteReviewForm } from '../WebsiteReviewForm';
+import Footer from '../Footer';
 import Image from 'next/image';
 import { PaceExamples } from './PaceExamples';
 import { ReviewDisclosure } from './ReviewDisclosure';
@@ -97,6 +98,7 @@ export default function CompelLanding() {
           <WebsiteReviewForm />
         </section>
       </main>
+      <Footer />
     </div>
   );
 }

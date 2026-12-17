@@ -4,8 +4,8 @@ import Footer from '@/components/Footer';
 import { getAllArticles } from '@/lib/markdown';
 
 export const metadata: Metadata = {
-  title: 'The Journal | Coaching Conversion Guides | Compel',
-  description: 'Practical thinking about coaching offers, landing pages, booking journeys and relevant follow-up.',
+  title: 'Coaching Website and Discovery Call Guides | Compel',
+  description: 'See examples of coaching websites and booking pages. Use Compel’s free calculator to find where enquiries stop turning into discovery calls.',
   alternates: { canonical: 'https://getcompel.co/learn' },
   openGraph: {
     title: 'The Journal | Compel',
@@ -17,10 +17,10 @@ export const metadata: Metadata = {
 };
 
 const startingPoints = [
-  'coaching-funnel-template',
+  'executive-coaching-discovery-call-length',
   'coaching-booking-page-best-practices',
-  'coaching-landing-page-best-practices',
-  'coaching-discovery-call-script',
+  'coaching-landing-page-examples',
+  'coaching-website-conversion-rate',
 ];
 
 export default function LearnPage() {
@@ -48,9 +48,9 @@ export default function LearnPage() {
         </nav>
         <header className="public-intro">
           <p className="small-label">The journal</p>
-          <h1>Thoughtful work starts<br /><em>with better questions.</em></h1>
+          <h1>From a coaching website<br /><em>to a booked discovery call</em></h1>
           <p>
-            Ideas on clearer coaching offers, considered booking experiences and the details that help interest become a conversation.
+            Follow a referral from the link they open to the invitation in their inbox. Use the examples below to decide what to change on your own site.
           </p>
         </header>
 
