@@ -1,117 +1,84 @@
 ---
-title: "15 Coaching Landing Page Formats and When to Use Them"
-date: 2026-06-01
-updated: 2026-09-24
-excerpt: "Compare 15 coaching landing page formats and learn which layout, message, and booking path may fit your offer."
+title: "15 coaching landing page examples and when to use each"
+date: "2026-06-01"
+updated: "2026-12-17"
+excerpt: "Compare 15 page ideas, including a worked example for a newly promoted director and a separate invitation for the HR sponsor."
 ---
 
-If you are driving traffic to your coaching website and nobody is booking a [discovery call](/learn/coaching-discovery-call-script), your landing page is the bottleneck. The coaching industry has become wildly competitive. You cannot throw up a generic WordPress template, talk about your "holistic approach," and expect high-value clients to hand over their credit cards.
+The page a client forwards to a colleague should make sense without the introduction. Start with a situation the visitor recognises. Give them a first step they can picture taking. The examples below are fictional so you can adapt them to your practice.
 
-Today, you need a high converting coaching page that clearly articulates your value proposition, builds instant authority, and removes all friction from the booking process. When you get this right, you can expect conversion rates of 20% or higher. When you get it wrong, you burn money on ads and organic content that leads to a dead end.
+## 1. Executive coaching for a newly promoted director
 
-## Key Takeaways
+**Before**
 
-*   **Clarity beats cleverness:** The best coaching landing page design focuses on a singular, clear outcome rather than abstract coaching philosophy.
-*   **Friction is the enemy:** High converting coaching pages reduce the steps required to book a call or opt into an [email sequence](/learn/coaching-email-nurture-sequence).
-*   **Authority must be immediate:** You have 3 seconds to establish trust. Use logos, hard numbers, and video testimonials above the fold.
-*   **Niche positioning is required:** Broad pages fail. A page dedicated specifically to [business coaching](/coaches/business-coaching) will always outperform a generic "life and business" page.
+> Reach your potential as a leader. Book a consultation.
 
-## What Makes a High Converting Coaching Page?
+**After**
 
-Before we look at the specific coaching landing page examples, we need to establish the baseline rules of coaching page optimization. A landing page is not a website homepage. A homepage is a directory; a landing page is a singular, focused funnel designed to elicit one specific action. For most high-ticket coaches, that action is booking a discovery call.
+> You now manage the people who used to sit beside you. Bring one conversation you’re putting off. We’ll start with what you need to say and how you want to say it.
+>
+> **Talk through my first team conversation**
 
-To achieve a 20%+ conversion rate, your page must adhere to the following principles:
+The second version tells a referred director what belongs on the call. On the calendar, carry over the same language and add the actual duration. Ask for just enough context to prepare. See the [full executive coaching website example](/coaches/executive-coaching).
 
-1.  **The Single Call to Action (CTA):** Your page should not have links to your blog, your podcast, or your about page. Every button should lead to the same outcome (e.g., "Book Your Strategy Session").
-2.  **The "Above the Fold" Promise:** The moment the page loads, the visitor must know exactly who you help and what outcome you deliver. 
-3.  **Objection Handling in the Copy:** High converting coaching pages don't just sell; they systematically destroy objections. You must answer *why this works, why it works for them, and why it works right now.*
-4.  **Proof Stacking:** Testimonials are not enough. You need case studies, before-and-after metrics, and third-party validation.
+## 2. Coaching funded by an employer
 
-Whether you are in [executive coaching](/coaches/executive-coaching) dealing with Fortune 500 leaders, or offering specialized [CPA high-ticket offers](/learn/cpa-high-ticket), these principles remain the same.
+The person reading may be comparing providers for somebody else. Describe how you agree on goals and what information the sponsor receives. Try **Discuss support for a newly promoted director**. Make the first question about the role rather than the employee’s private history.
 
-Let's dive into 15 specific coaching landing page examples and why they work.
+## 3. A founder handing over decisions
 
-## 15 Coaching Landing Page Examples That Convert
+> Your team can prepare a quote, but they still need you to approve it. Bring one that sat in your inbox last week.
 
-### 1. The Direct-to-Calendar Executive Approach
-For high-level executive coaches, time is the ultimate currency. The direct-to-calendar landing page removes all fluff. Above the fold, it features a stark, bold headline: "Scale Your Leadership Without Sacrificing Your Weekends." Below this is a direct embed of a Calendly or Acuity widget.
+This works when the owner already has a team. If you also coach solo founders, show them a different starting point. See the [business coaching example](/coaches/business-coaching).
 
-**Why it works:** Executive clients do not want to read 5,000 words of sales copy. They want to know your framework and see if you have availability. By embedding the calendar directly on the page, you eliminate the extra click, reducing drop-off by up to 15%. This coaching page design is heavily utilized in [executive coaching](/coaches/executive-coaching) where friction must be absolute zero.
+## 4. A career change with two options
 
-### 2. The Video Sales Letter (VSL) Hybrid
-The VSL hybrid is the undisputed king of high converting coaching pages. The page features a short, punchy headline and a 5-to-10-minute video. The CTA button is often hidden and only appears after the viewer has watched the first three minutes of the video, ensuring that only qualified, engaged prospects can book a call.
+Show how you compare two real job descriptions, then invite readers to **Compare the roles I’m considering**. Name what the visitor can leave out of the documents before sharing.
 
-### 3. The "Anti-Guru" Brutalist Design
-This is one of the more counter-intuitive coaching landing page examples. Instead of slick, highly produced graphics, the brutalist design uses plain white backgrounds, black text, and raw, unedited iPhone videos. The copy reads like a personal letter rather than a corporate brochure.
+## 5. Interview practice with a deadline
 
-**Why it works:** In an industry saturated with rented Lamborghinis and fake private jets, authenticity is a pattern interrupt. The raw, unfiltered look signals to the prospect that you are a practitioner, not just a marketer. This style converts exceptionally well for B2B consultants and coaches who want to project quiet competence.
+Lead with the interview date and role. Let the reader see whether a rehearsal is available in time before asking for a CV.
 
-### 4. The Quiz/Assessment Funnel
-Instead of asking for a booking immediately, this coaching page design asks the visitor to take a 60-second assessment. For example, "Discover Your #1 Revenue Bottleneck in 60 Seconds." The user answers five multiple-choice questions, and to get their customized results, they must enter their email. On the results page, they are pitched a discovery call to fix the identified bottleneck.
+## 6. A partner referral
 
-**Why it works:** Micro-commitments. By answering easy questions, the prospect is already investing time and energy. It triggers the psychology of consistency. Furthermore, it gives the coach incredibly valuable data for the sales call.
+Use the same name for the service your referral partner uses. Explain who will answer and how to make contact. Include the partner’s name only with permission.
 
-### 5. The Case Study "Trojan Horse"
-This landing page doesn't look like a landing page at all; it looks like a high-value editorial article. The headline might read: "How a SaaS Founder Scaled from $1M to $5M ARR in 12 Months Without Raising Capital." The page tells a detailed, compelling story of a client's success, subtly weaving the coach's methodology throughout the narrative.
+## 7. A workshop follow-up
 
-**Why it works:** People love stories, and they hate being pitched. By framing the pitch inside a case study, you bypass the prospect's natural defense mechanisms. By the time they reach the CTA at the bottom of the article, they aren't being sold to; they are asking to achieve the same results as the protagonist of the story.
+Start with the exercise participants tried in the room. A line such as **Bring your unfinished delegation plan** gives them a concrete reason to continue the work.
 
-### 6. The "Us vs. Them" Comparison Page
-If you operate in a highly saturated niche, this coaching page design is incredibly effective. The page explicitly compares your unique methodology against the standard industry practices. It usually features a side-by-side comparison chart. For example, "Traditional Therapy vs. High-Performance Coaching."
+## 8. A group programme
 
-**Why it works:** It forces a choice. It positions the coach not just as an option, but as a superior *category*. This is critical when you are selling [business coaching](/coaches/business-coaching) and need to differentiate yourself from the thousands of generic consultants offering the exact same generic advice.
+Show the meeting schedule with time zones and the kind of work participants discuss together. Explain what happens if somebody misses a session. Offer a way to check fit before enrolment.
 
-### 7. The Hyper-Niche Microsite
-Rather than having one broad landing page, this strategy involves creating highly specific pages for exact avatars. For instance, instead of "Leadership Coaching," the page is "Leadership Coaching for Series A Fintech Founders." The copy, the images, and the testimonials are exclusively tailored to that specific micro-niche.
+## 9. A paid diagnostic
 
-**Why it works:** Relevancy drives conversions. When a prospect reads a page that feels like it was written specifically for their exact situation, conversion rates skyrocket. They assume that because you understand their specific problem so well, you must have the specific solution.
+Show a sample of the document a buyer receives and the price before payment. If the fee is credited towards later work, state exactly when that applies.
 
-### 8. The Interactive ROI Calculator
-This landing page features a dynamic calculator above the fold. The prospect inputs their current revenue, their close rate, and their average ticket price. The calculator then spits out exactly how much money they are leaving on the table, followed by a CTA: "Book a call to reclaim this $50,000/month."
+## 10. A case study
 
-**Why it works:** It gamifies the experience and makes the problem quantifiable. When a prospect sees the actual dollar amount of their inefficiency, the pain becomes acute. It transitions your coaching from a "nice-to-have" luxury into an urgent, ROI-positive necessity.
+With permission, explain the client’s starting point and the change they made. Include the observation period and any other factors that could explain the outcome. Link to the service that matches the example.
 
-### 9. The Application-Only Exclusivity Page
-To book a call on this page, the prospect must fill out a long, detailed application consisting of 10-15 questions. The copy explicitly states that not everyone will be accepted, and that you only work with a handful of highly qualified clients at a time.
+## 11. A short video introduction
 
-**Why it works:** Scarcity and exclusivity. By making it harder to book a call, you increase the perceived value of your time. While the raw number of leads will drop, the *quality* of the leads will increase dramatically. You weed out the freebie-seekers and only speak with people who have high intent and high urgency.
+Give visitors a written summary and a visible booking link. Someone who already knows your work can move straight to the calendar. See the [video page example](/learn/vsl-funnel-for-coaches).
 
-### 10. The Live Chat/Conversational Page
-This is one of the more modern coaching landing page examples. The page has very little text. Instead, an automated chat widget immediately pops up and starts asking the prospect questions. "Hi, are you looking to scale your agency this year? Great, what's your current MRR?" The entire booking process happens within the chat interface.
+## 12. An application for limited-fit work
 
-**Why it works:** It mimics human interaction. Many prospects are blind to traditional landing page layouts, but they are conditioned to respond to text messages and chat bubbles. It feels low-friction and conversational, which can significantly boost engagement metrics.
+Explain the one condition that matters before asking for information. If your engagement requires a leadership team, say so. Tell applicants how they’ll hear back.
 
-### 11. The "Steal My Framework" Lead Magnet
-This landing page offers a highly valuable, tangible asset, a Notion template, a swipe file, or a standard operating procedure (SOP) document, in exchange for an email address. The key is that the asset must solve a specific, painful problem immediately. Once the user opts in, the thank-you page immediately pitches the discovery call to help them implement the framework.
+## 13. A team engagement
 
-**Why it works:** It builds goodwill through upfront value. You are proving that you can help them by actually helping them. If your free framework is better than other coaches' paid programs, they will naturally want to hire you for the implementation.
+Start with the sponsor’s objective. Describe who attends the first meeting and what happens before the team gets involved. A useful invitation is **Discuss a team brief**.
 
-### 12. The "Before and After" Visual Stack
-Commonly used in health, fitness, and specific performance niches, this coaching page design relies heavily on visual evidence. The page is a cascading wall of screenshots, before-and-after photos, and graph charts showing revenue growth or metric improvement.
+## 14. A returning client
 
-**Why it works:** Show, don't tell. You can write the best copy in the world, but undeniable visual proof is processed by the brain instantly. When prospects see a wall of massive transformations, their logical objections are overwhelmed by emotional desire.
+A past client may only need a single conversation. Describe what’s available now and show a direct enquiry route that doesn’t require retelling their history.
 
-### 13. The One-Problem, One-Solution Page
-Many coaches try to sell a complete life transformation. This landing page does the opposite. It targets one highly specific, urgent problem and offers one specific solution. For example, "Stop Churning Clients in the First 30 Days." It doesn't mention marketing, sales, or mindset, only retention.
+## 15. A choice between coaching and a workshop
 
-**Why it works:** Acute pain requires a specialist. If someone breaks their knee, they don't go to a general practitioner; they go to a knee surgeon. By positioning yourself as the absolute authority on one specific problem, you command higher fees and convert traffic that is actively searching for that specific fix.
+Put the decisions side by side. A leader dealing with a private situation can choose one-to-one work. A team that wants to practise feedback together can see the workshop format. Label each route with the situation it fits.
 
-### 14. The "Pay on Results" Guarantee Page
-This page leads with an irresistible, risk-reversed offer. The headline might read: "We Will Add 20 Qualified Appointments to Your Calendar This Month, Or You Don't Pay." The entire page is built around de-risking the decision for the buyer.
+## Check your choice
 
-### 15. The Interactive Roadmap Page
-This coaching landing page design features a visual, step-by-step roadmap of exactly what the client will experience over the next 90 days. It breaks down the coaching engagement into phases (e.g., Phase 1: Audit, Phase 2: Implementation, Phase 3: Scaling).
-
-**Why it works:** It creates certainty. Many prospects hesitate to book coaching calls because coaching can feel intangible and ambiguous. By visualizing the process as a concrete, structured roadmap, you turn an abstract service into a tangible product.
-
-## How to Implement These Coaching Page Designs
-
-Reading through these coaching landing page examples is the first step, but execution is where most coaches fail. You cannot simply copy the layout; you must adapt the underlying psychological principles to your specific offer and audience.
-
-Start by auditing your current page. Are you asking the user to make too many decisions? Is your core promise buried under three paragraphs of text? Is your authority instantly recognizable?
-
-Remember, traffic is becoming more expensive every single day. If your landing page is leaking visitors, you are bleeding capital. You need a system that captures attention, builds unshakeable trust, and relentlessly drives the user toward the booking calendar.
-
-## Stop Guessing. Start Converting.
-
-You excel at coaching your clients. You shouldn't have to be a world-class copywriter, funnel designer, and conversion rate optimization expert just to get people on the phone.
+Ask someone unfamiliar with your work to describe the call they expect after reading the page. Then open the calendar together. If those two descriptions differ, fix the discrepancy before testing a new layout. Use the [website booking rate](/learn/coaching-website-conversion-rate) to track what happens next.

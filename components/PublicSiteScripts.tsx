@@ -49,7 +49,7 @@ export function PublicSiteScripts() {
                 "contactType": "sales",
                 "email": "aymen@getcompel.co"
               },
-              "founder": { "@type": "Person", "name": "Aymen Dellas", "url": "https://getcompel.co/about" }
+              "founder": { "@type": "Person", "name": "Aymen Dellas", "url": "https://getcompel.co/about", "sameAs": ["https://www.linkedin.com/in/aymen-dellas-0a3134220/"] }
             })
           }}
         />

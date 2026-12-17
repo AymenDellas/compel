@@ -67,7 +67,7 @@ export default function CompelLanding() {
             </figure>
             <div className="studio-funnel-evidence">
               {solution.evidence.map(item => (
-                <p key={item.figure}><strong>{item.figure}</strong> {item.description}</p>
+                <p key={item.figure}><strong>{item.figure}</strong> {item.description}{' '}<a className="underline underline-offset-4" href={item.source}>{item.label}</a></p>
               ))}
             </div>
           </section>

@@ -31,8 +31,8 @@ export const home = {
       prep: 'Bring the conversation you’ve been putting off. We can start there.',
     },
     evidence: [
-      { figure: '81%', description: 'of visits in Unbounce’s commercial and professional services benchmark happened on mobile. Your calendar needs to make sense on the phone where someone opened the referral.' },
-      { figure: '25% and 33%', description: 'less time to finish two redesigned forms in a 65-person study. Across all three forms tested, more people got through on the first try.' },
+      { source: 'https://unbounce.com/conversion-benchmark-report/professional-services-conversion-rate/', label: 'Unbounce benchmark', figure: '81%', description: 'of visits in Unbounce’s commercial and professional services benchmark happened on mobile. Your calendar needs to make sense on the phone where someone opened the referral.' },
+      { source: 'https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/42513.pdf', label: 'Seckler et al. (PDF)', figure: '25% and 33%', description: 'less time to finish two redesigned forms in a 65-person study. Across all three forms tested, more people got through on the first try.' },
     ],
   },
   framework: {

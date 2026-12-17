@@ -9,6 +9,7 @@ export async function GET() {
   </url>
   <url>
     <loc>https://getcompel.co/about</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://getcompel.co/privacy</loc>

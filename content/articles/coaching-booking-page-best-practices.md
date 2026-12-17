@@ -1,42 +1,35 @@
 ---
-title: "Make Your Coaching Booking Journey Easier to Understand"
+title: "Coaching booking pages: what to put beside the calendar"
 date: "2026-06-07"
-updated: "2026-11-16"
-excerpt: "Help interested people understand the consultation, answer useful fit questions and know what happens after they enquire."
+updated: "2026-12-17"
+excerpt: "Use this short checklist to explain your first call, ask useful questions and catch scheduling problems on mobile."
 ---
 
-Clicking a consultation button does not always lead to a booking. People may need more context, find the available times unsuitable or decide that a different service is relevant. Look at the experience before assuming the cause.
+Before someone picks a time, show **who they’ll speak with, how long the call lasts and what they can decide by the end**. If there’s a fee, state it before the visitor starts entering details.
 
-## Explain the conversation
+## An example for an executive coach
 
-Describe who the consultation is for, its purpose, its approximate length and how it takes place. A prospective client should know whether they are requesting information, discussing fit or booking an introductory conversation.
+> **Your first month as a director · 30 minutes**
+>
+> We’ll talk about one decision that’s become harder since the promotion. You can decide whether you’d like to keep working on it together. Choose a time below.
 
-Use language that fits your coaching practice. A corporate buyer exploring a leadership programme may need a different introduction from an individual leader considering personal coaching.
+This is an example for a half-hour call. In our [review of 22 coaching pages](/learn/executive-coaching-discovery-call-length), 13 stated a duration for a first conversation. Use the actual length from your calendar and make sure the invitation agrees with it.
 
-## Choose an appropriate route
+## Ask only what changes the call
 
-Direct scheduling is one option. A short enquiry or asynchronous fit check may be more suitable when you need context first. Choose the route around the work, rather than forcing every service through the same calendar.
+For every required field, finish the sentence “I use this answer to…” If the answer changes who handles the call, keep the question before scheduling. If it helps you prepare, consider making it optional after the visitor chooses a time.
 
-If there are multiple services, make the selection understandable before someone fills in a long form.
+A founder’s answer to “Which decision keeps coming back to you?” might shape the discussion. Asking for a full revenue breakdown is harder to justify if you won’t use it. Keep confidential details out of a form that sends copies by email.
 
-## Ask questions with a purpose
+## Test the experience on a phone
 
-Each question should help you assess fit, route the enquiry or prepare for the conversation. Explain a question when its purpose is not obvious. Avoid asking for private client or organisational information that is unnecessary at this stage.
+1. Start from the link a client would actually forward. Check the service description and the invitation match.
+2. Open the calendar and verify that the visitor can see their time zone before choosing a slot.
+3. On a test calendar, leave a required field empty. Check that the error names the problem and keeps the other answers.
+4. Check the invitation from the test inbox. Move the meeting and confirm that the new time replaces the old one.
 
-Where a field is optional, say so. Check the form's required fields and error messages on mobile as well as desktop.
+## If a booking never happens
 
-## Check the scheduling details
+Separate people who opened the calendar from people who tried to submit it. If clicks stop before a slot is selected, look at the available dates. If submissions fail, check the error and required fields. If bookings go through but meetings are missed, review [the confirmation email](/learn/coaching-pre-call-sequence).
 
-If a calendar is part of the experience, review time zones, availability, meeting length and confirmation details. Make it clear how the person can reschedule or ask a question.
-
-Test the entire route from the actual service page. A scheduling tool can work in isolation while still feeling disconnected from the offer that led to it.
-
-## Close the loop after submission
-
-Confirm that the request was received and explain what happens next. For a booked conversation, provide the meeting details and any useful preparation. For an enquiry, explain how you will respond without promising a response time you cannot reliably meet.
-
-## Review the evidence carefully
-
-Compare booking starts and completions only when those events are consistently tracked. Ask about confusing steps when people give you feedback. A small number of visits rarely establishes a reliable explanation on its own.
-
-The aim is an understandable route to an appropriate conversation, rather than the greatest possible number of calendar entries.
+For a business owner who needs more context before choosing a time, see [this example of a business coaching invitation](/coaches/business-coaching).
