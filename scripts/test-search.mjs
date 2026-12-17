@@ -25,7 +25,10 @@ test('all public content has its own canonical URL and parseable structured data
     const markup = html(path);
     const tags = markup.match(/<link\b[^>]*rel="canonical"[^>]*>/g) || [];
     assert.equal(tags.length, 1, path);
-    assert.ok(tags[0].includes('href="https://getcompel.co' + path + '"'), path);
+    const href = tags[0].match(/\bhref="([^"]+)"/)?.[1];
+    assert.ok(href, path);
+    // Both forms of an HTTPS origin resolve to the same root document.
+    assert.equal(new URL(href).href, new URL(path, 'https://getcompel.co').href, path);
     const schema = [...markup.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)].map(m => JSON.parse(m[1]));
     if (guides.includes(path)) assert.ok(schema.some(s => s['@type'] === 'Article'), path);
     if (services.includes(path)) assert.ok(schema.some(s => s['@type'] === 'Service'), path);
