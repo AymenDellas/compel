@@ -7,7 +7,7 @@ export async function GET() {
   const urls = niches.map(nicheSlug => `
   <url>
     <loc>https://getcompel.co/coaches/${nicheSlug}</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
   </url>`).join('');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

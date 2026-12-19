@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getAllNiches, getNicheConfig } from '@/lib/niches';
 import { ReviewButton } from '@/components/ReviewButton';
-import { home } from '@/content/home';
+import ArticleCTA from '@/components/ArticleCTA';
 import Footer from '@/components/Footer';
 
 type Props = { params: Promise<{ niche: string }> };
@@ -113,14 +113,10 @@ export default async function NichePage({ params }: Props) {
             )}
             <h2>When a rebuild fits</h2>
             <p>If people already visit your site, we can compare bookings before and after the changes. If you’re still building an audience, start by checking how many prospective clients actually reach your offer.</p>
-            <p>{home.framework.terms}</p>
+            <p>For our first case studies, we rebuild the booking process and manage it for 60 days after launch at no charge. <Link href="/#case-study">See what the study involves</Link>.</p>
             <p><Link href="/tools/coaching-funnel-calculator">Calculate your current booking rates</Link> or read our <Link href={`/learn/${config.guideSlug}`}>{config.guideLabel.toLowerCase()}</Link>.</p>
           </div>
-          <aside className="public-review">
-            <h2>{home.closing.headline}</h2>
-            <p>{home.closing.description}</p>
-            <ReviewButton label="Review my site for free" />
-          </aside>
+          <ArticleCTA />
         </div>
       </main>
       <Footer />

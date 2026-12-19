@@ -10,7 +10,7 @@ const require = createRequire(import.meta.url);
 const filename = path.resolve('app/api/leads/route.ts');
 const compiled = ts.transpileModule(fs.readFileSync(filename, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true } }).outputText;
 
-function loadRoute(notion = false) {
+function loadRoute(notion = false, storageError = null) {
   const originalKey = process.env.NOTION_API_KEY, originalDb = process.env.NOTION_DATABASE_ID;
   const calls = [];
   if (notion) { process.env.NOTION_API_KEY = 'test-only'; process.env.NOTION_DATABASE_ID = 'test-db'; }
@@ -18,7 +18,13 @@ function loadRoute(notion = false) {
   const mod = new Module(filename);
   mod.filename = filename;
   mod.paths = Module._nodeModulePaths(path.dirname(filename));
-  mod.require = id => id === '@notionhq/client' ? { Client: class { pages = { create: async args => { calls.push(args); return { id: 'test' }; } }; } } : require(id);
+  mod.require = id => id === '@notionhq/client' ? { Client: class {
+    pages = { create: async args => {
+      calls.push(args);
+      if (storageError) throw storageError;
+      return { id: 'test' };
+    } };
+  } } : require(id);
   mod._compile(compiled, filename);
   if (originalKey === undefined) delete process.env.NOTION_API_KEY; else process.env.NOTION_API_KEY = originalKey;
   if (originalDb === undefined) delete process.env.NOTION_DATABASE_ID; else process.env.NOTION_DATABASE_ID = originalDb;
@@ -26,6 +32,61 @@ function loadRoute(notion = false) {
 }
 
 const review = { source: 'funnel-review', name: 'Example Coach', email: 'coach@example.com', url: 'https://example.com', offer: 'Executive coaching for founders', context: 'Referrals and LinkedIn; 4 enquiries last month.' };
+const application = { source: 'case-study', email: 'sam@example.com', url: 'https://example.com/coaching' };
+
+test('case study applications save only email, offer link and source in Notion', async () => {
+  const { post, calls } = loadRoute(true);
+  const response = await post({
+    ...application, name: ' Sam ', email: ' sam@example.com ', url: ' example.com/coaching ',
+    traffic: ' Referrals ', goal: ' Fewer missed calls. ', calls: '55', offer: 'Ignore this',
+  });
+  assert.equal(response.status, 201);
+  assert.deepEqual(await response.json(), { success: true });
+  assert.equal(calls.length, 1);
+  const { properties, children } = calls[0];
+  assert.deepEqual(Object.keys(properties).sort(), ['Email', 'Name', 'Source', 'URL']);
+  assert.equal(properties.Name.title[0].text.content, 'example.com');
+  assert.equal(properties.Email.email, application.email);
+  assert.equal(properties.URL.url, application.url);
+  assert.equal(properties.Source.rich_text[0].text.content, application.source);
+  assert.equal(children, undefined);
+});
+
+test('case study applications require no name or written answers', async () => {
+  const { post, calls } = loadRoute(true);
+  assert.equal((await post(application)).status, 201);
+  assert.equal(calls[0].properties.Email.email, application.email);
+  assert.equal(calls[0].properties.URL.url, application.url);
+  assert.equal(calls[0].children, undefined);
+});
+
+test('invalid case study applications identify the field and never reach Notion', async () => {
+  const { post, calls } = loadRoute(true);
+  const invalid = {
+    email: ['invalid', 'sam@site', 'sam @example.com', 'x'.repeat(250) + '@example.com'],
+    url: ['javascript:alert(1)', 'ftp://example.com', 'https://sam@example.com', 'https://a..com', 'localhost', 'example.com/' + 'x'.repeat(1990)],
+  };
+  for (const [field, cases] of Object.entries(invalid)) {
+    for (const value of [undefined, null, '   ', 10, ['wrong type'], ...cases]) {
+      const response = await post({ ...application, [field]: value });
+      assert.equal(response.status, 400);
+      const body = await response.json();
+      assert.equal(body.field, field);
+      assert.ok(typeof body.error === 'string' && body.error.length > 0);
+    }
+  }
+  assert.equal(calls.length, 0);
+});
+
+test('a storage failure does not expose internal errors or confirm an application', async () => {
+  const failure = new Error('private database information');
+  const { post } = loadRoute(true, failure);
+  const response = await post(application);
+  assert.equal(response.status, 500);
+  const result = await response.json();
+  assert.equal(result.success, undefined);
+  assert.ok(result.error && !result.error.includes(failure.message));
+});
 
 test('website-only reviews are saved without inventing contact details', async () => {
   const { post, calls } = loadRoute(true);
@@ -70,16 +131,20 @@ test('incomplete reviews, invalid email and unsafe URLs never reach Notion', asy
   assert.equal(calls.length, 0);
 });
 
-test('local development stores review context without touching real lead data', async () => {
+test('development saves review context and only approved case study fields in isolation', async () => {
   const originalDirectory = process.cwd(), originalMode = process.env.NODE_ENV;
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'compel-lead-test-'));
   try {
     process.chdir(directory); process.env.NODE_ENV = 'development';
     const { post } = loadRoute();
     assert.equal((await post(review)).status, 201);
+    const response = await post({ ...application, calls: 15, extra: 'ignore', id: 'ignore' });
+    assert.equal(response.status, 201);
+    assert.deepEqual(await response.json(), { success: true });
     const saved = JSON.parse(fs.readFileSync(path.join(directory, 'data/leads.json'), 'utf8'));
     assert.equal(saved[0].offer, review.offer);
     assert.equal(saved[0].context, review.context);
+    assert.deepEqual(saved[1], application);
   } finally {
     process.chdir(originalDirectory);
     if (originalMode === undefined) delete process.env.NODE_ENV; else process.env.NODE_ENV = originalMode;

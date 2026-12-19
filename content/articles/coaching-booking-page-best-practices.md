@@ -1,7 +1,7 @@
 ---
 title: "Coaching booking pages: what to put beside the calendar"
 date: "2026-06-07"
-updated: "2026-12-17"
+updated: "2026-12-19"
 excerpt: "Use this short checklist to explain your first call, ask useful questions and catch scheduling problems on mobile."
 ---
 
@@ -21,7 +21,11 @@ For every required field, finish the sentence “I use this answer to…” If t
 
 A founder’s answer to “Which decision keeps coming back to you?” might shape the discussion. Asking for a full revenue breakdown is harder to justify if you won’t use it. Keep confidential details out of a form that sends copies by email.
 
+For examples of how form design affected completion time, see [Seckler and colleagues’ usability study](https://storage.googleapis.com/gweb-research2023-media/pubtools/pdf/42513.pdf).
+
 ## Test the experience on a phone
+
+Check your own traffic by device. [Unbounce’s commercial and professional services benchmark](https://unbounce.com/conversion-benchmark-report/professional-services-conversion-rate/) gives you a wider comparison.
 
 1. Start from the link a client would actually forward. Check the service description and the invitation match.
 2. Open the calendar and verify that the visitor can see their time zone before choosing a slot.

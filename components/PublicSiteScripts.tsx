@@ -34,7 +34,7 @@ export function PublicSiteScripts() {
               "name": "Compel",
               "url": "https://getcompel.co",
               "logo": "https://getcompel.co/brand/compel-logo.png",
-              "description": "A conversion-focused digital studio for established executive, leadership and business coaches. We connect landing pages, booking journeys and follow-up.",
+              "description": "Compel builds and manages coaching funnels for independent coaches, from the first page a prospect sees to the follow-up after a discovery call.",
               "image": "https://getcompel.co/opengraph-image",
               "knowsAbout": [
                 "coaching funnels",

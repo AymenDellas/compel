@@ -1,14 +1,16 @@
 import type { Metadata } from 'next';
 import localFont from 'next/font/local';
-import { home } from '@/content/home';
+import { hero } from '@/content/home';
 import './globals.css';
 import './studio.css';
+import './landing.css';
 
 const manrope = localFont({ src: './fonts/Manrope-Variable.ttf', variable: '--font-manrope', weight: '200 800', display: 'swap' });
 const editorial = localFont({ src: './fonts/InstrumentSerif-Italic.ttf', variable: '--font-editorial', weight: '400', style: 'italic', display: 'swap' });
 
-const title = 'Compel | Website Redesign for More Coaching Discovery Calls';
-const description = 'Compel rebuilds websites and booking flows for executive and business coaches. Get a free review. On eligible rebuilds, you pay only if agreed bookings increase.';
+const geist = localFont({ src: './fonts/Geist-Latin.woff2', variable: '--font-geist', weight: '100 900', display: 'swap' });
+const title = 'Compel | More Qualified Discovery Calls for Independent Coaches';
+const description = hero.description;
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://getcompel.co'),
@@ -29,7 +31,7 @@ export const metadata: Metadata = {
         url: 'https://getcompel.co/opengraph-image',
         width: 1200,
         height: 630,
-        alt: `Compel. ${home.hero.headline} ${home.hero.payment}`,
+        alt: `Compel. ${hero.lines.join(' ')}`,
       },
     ],
   },
@@ -69,7 +71,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="scroll-smooth">
       <body
-        className={`bg-background text-text ${manrope.variable} ${editorial.variable} ${manrope.className}`}
+        className={`bg-background text-text ${manrope.variable} ${editorial.variable} ${geist.variable} ${manrope.className}`}
       >
         <LeadCaptureProvider>
           <MotionProvider>
