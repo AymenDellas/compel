@@ -1,15 +1,16 @@
 ---
-title: "[Life Coach](/coaches/life-coaching) Marketing Plan: A Step-by-Step Guide to Attracting Clients"
+title: "A marketing plan for life coaches"
 date: "2026-05-07"
-updated: 2026-09-24
-excerpt: "Build a reliable life coach marketing plan to attract your ideal clients. Stop relying on referrals and start scaling your coaching business with predictable systems."
+updated: "2026-12-19"
+excerpt: "Choose one situation a prospective client can describe in their own words. Try one referral source and follow enquiries through to attendance."
+related: ["life-coach-niche-selection","life-coach-instagram-strategy","how-to-get-coaching-clients-online"]
 ---
 
 ## TL;DR: Key Takeaways
 
 *   **Relying on referrals is a trap.** A sustainable coaching business requires a predictable life coach marketing plan.
-*   **Niche down to scale up.** Broad life coaching is too competitive; specific problems command higher prices. Check out our guide on [/learn/cpa-high-ticket](/learn/cpa-high-ticket) to understand acquisition costs.
-*   **Funnels over websites.** Your website is a brochure; a funnel is a sales machine. If your funnel isn't converting, read [/learn/why-funnel-leaking](/learn/why-funnel-leaking).
+*   **Niche down to scale up.** Broad life coaching is too competitive; specific problems command higher prices. Check out our guide on [cpa high ticket](/learn/cpa-high-ticket) to understand acquisition costs.
+*   **Funnels over websites.** Your website is a brochure; a funnel is a sales machine. If your funnel isn't converting, read [why funnel leaking](/learn/why-funnel-leaking).
 *   **Nurture is everything.** An effective [email sequence](/learn/coaching-email-nurture-sequence) builds trust before the [discovery call](/learn/coaching-discovery-call-script).
 
 ---
@@ -35,7 +36,7 @@ If you are transitioning to specialized niches like [/coaches/life-coaching](/co
 
 ### Predictable Client Acquisition
 
-A robust life coach marketing plan shifts you from a passive participant in your business to an active creator of your revenue. Predictable client acquisition means knowing exactly how much you need to spend (in time or money) to acquire a new paying client. This is where understanding your Cost Per Acquisition (CPA) becomes critical. You can learn more about this in our deep dive on [/learn/cpa-high-ticket](/learn/cpa-high-ticket).
+A robust life coach marketing plan shifts you from a passive participant in your business to an active creator of your revenue. Predictable client acquisition means knowing exactly how much you need to spend (in time or money) to acquire a new paying client. This is where understanding your Cost Per Acquisition (CPA) becomes critical. You can learn more about this in our deep dive on [cpa high ticket](/learn/cpa-high-ticket).
 
 ## Step 1: Define Your Profitable Life Coaching Niche
 
@@ -69,13 +70,13 @@ A typical high-ticket coaching funnel consists of:
 4.  **Booking Page:** A calendar integration (like Calendly) where qualified prospects can book a call.
 5.  **Application Form:** A questionnaire to disqualify poor fits and gather context before the call.
 
-For detailed templates, you might want to look at a [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
+For detailed templates, you might want to look at a [coaching funnel template](/learn/coaching-funnel-template).
 
 ### Optimizing Your Landing Page
 
-Your landing page must focus entirely on conversion. If you are driving traffic but not getting leads, you have a conversion problem. Read our guide on [/learn/why-funnel-leaking](/learn/why-funnel-leaking) to troubleshoot.
+Your landing page must focus entirely on conversion. If you are driving traffic but not getting leads, you have a conversion problem. Read our guide on [why funnel leaking](/learn/why-funnel-leaking) to troubleshoot.
 
-Key elements of a high-converting landing page include a strong headline, clear benefits, social proof (testimonials), and a single, unavoidable Call to Action (CTA). See some [/learn/coaching-landing-page-examples](/learn/coaching-landing-page-examples) for inspiration.
+Key elements of a high-converting landing page include a strong headline, clear benefits, social proof (testimonials), and a single, unavoidable Call to Action (CTA). See some [coaching landing page examples](/learn/coaching-landing-page-examples) for inspiration.
 
 ## Step 3: Drive Targeted Traffic to Your Funnel
 
@@ -83,7 +84,7 @@ With your funnel built, it's time to pour fuel on the fire. You have two main op
 
 ### Organic vs. Paid Marketing for Life Coaches
 
-**Organic Marketing:** Takes time but builds immense trust. For B2B or professional niches, LinkedIn is unparalleled. Check out our guide on [/learn/scaling-linkedin](/learn/scaling-linkedin) to see how you can generate high-ticket leads without spending a dime on ads. For B2C life coaching, Instagram and TikTok can be powerful if used correctly.
+**Organic Marketing:** Takes time but builds immense trust. For B2B or professional niches, LinkedIn is unparalleled. Check out our guide on [scaling linkedin](/learn/scaling-linkedin) to see how you can generate high-ticket leads without spending a dime on ads. For B2C life coaching, Instagram and TikTok can be powerful if used correctly.
 
 **Paid Advertising:** Fast, scalable, but requires capital and expertise. Facebook and Instagram ads remain the gold standard for B2C life coaches. However, you must carefully monitor your CPA to ensure profitability.
 
@@ -104,15 +105,15 @@ Not everyone who enters your funnel will book a call immediately. In fact, most 
 
 Your email sequence should automate the relationship-building process. Share case studies, personal stories, and valuable insights that prove your competence. Every email should include a soft pitch to book a discovery call.
 
-If you're unsure what to say, review our guide on the perfect [/learn/coaching-email-nurture-sequence](/learn/coaching-email-nurture-sequence).
+If you're unsure what to say, review our guide on the perfect [coaching email nurture sequence](/learn/coaching-email-nurture-sequence).
 
 ### Preparing for the Discovery Call
 
-When a lead finally books, your job isn't done. The discovery call is where the sale happens. You need a structured approach to diagnose their problem and present your solution without being pushy. A proven [/learn/coaching-discovery-call-script](/learn/coaching-discovery-call-script) is essential for closing high-ticket deals.
+When a lead finally books, your job isn't done. The discovery call is where the sale happens. You need a structured approach to diagnose their problem and present your solution without being pushy. A proven [coaching discovery call script](/learn/coaching-discovery-call-script) is essential for closing high-ticket deals.
 
 ## Step 5: Leveraging the Right Business Model
 
-Many coaches struggle with cash flow because they use outdated pricing models. The debate between retainers and performance models is ongoing. Read our breakdown of [/learn/retainer-vs-performance](/learn/retainer-vs-performance) to understand the pros and cons.
+Many coaches struggle with cash flow because they use outdated pricing models. The debate between retainers and performance models is ongoing. Read our breakdown of [retainer vs performance](/learn/retainer-vs-performance) to understand the pros and cons.
 
 ## Key Metrics to Track in Your Marketing Plan
 
@@ -136,9 +137,3 @@ Partnering with complementary businesses can provide a massive influx of warm le
 ### Group Coaching Models
 
 Scaling a 1-on-1 coaching business eventually hits a time ceiling. Transitioning to a group coaching model allows you to serve more clients simultaneously while maintaining a high profit margin. This requires a slightly different marketing approach, focusing on community and shared outcomes, but the fundamental funnel structure remains the same.
-
-## Stop Guessing, Start Scaling
-
-A successful life coach marketing plan isn't about doing everything; it's about doing the right things consistently. By defining your niche, building a high-converting funnel, driving targeted traffic, and relentlessly nurturing your leads, you can build a highly profitable coaching practice.
-
-If you are tired of trying to figure this out on your own and want a guaranteed system to book more discovery calls, it's time to partner with experts.

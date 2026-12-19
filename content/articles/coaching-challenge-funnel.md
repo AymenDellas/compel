@@ -1,8 +1,9 @@
 ---
-title: "5-Day Challenge Funnels for Coaches: Structure, Scripts, and Scaling"
+title: "A five-day challenge for prospective coaching clients"
 date: "2026-05-16"
 updated: 2026-09-24
-excerpt: "Master the 5-day coaching challenge funnel. Learn the exact structure, daily scripts, and conversion strategies to launch your high-ticket program successfully."
+excerpt: "Choose an outcome participants can check on the final day. Use the closing session to explain where individual coaching could help."
+related: ["coaching-webinar-funnel","coaching-launch-email-sequence","business-coaching-workshop-funnel"]
 ---
 
 ## Why Challenge Funnels Dominate High-Ticket Coaching

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
+import searchEntries from "../../../lib/search-entry.json";
 import { Client } from "@notionhq/client";
 
 // Initialize Notion client (will be undefined if keys are missing)
@@ -107,6 +108,20 @@ export async function POST(request: Request) {
 
       // Keep written answers in the page body so no new database columns are needed.
       const children = [];
+      const page = request.headers.get('x-compel-entry');
+      const channel = request.headers.get('x-compel-channel');
+      if ((isApplication || websiteOnlyReview) && page && channel
+          && searchEntries.paths.includes(page) && searchEntries.channels.includes(channel)) {
+        const region = request.headers.get('x-vercel-ip-country') || '';
+        const country = ['US','GB','CA'].includes(region) ? region : /^[A-Z]{2}$/.test(region) ? 'Other' : 'Unknown';
+        children.push({
+          object: 'block' as const,
+          to_do: {
+            rich_text: [{ type: 'text' as const, text: { content: `Qualified enquiry · ${channel} · ${country} · ${page}` } }],
+            checked: false,
+          },
+        });
+      }
       if (isReview && !websiteOnlyReview) {
         children.push(answer('Coaching offer and clients: ', data.offer));
         if (data.context) children.push(answer('Existing interest and baseline: ', data.context));

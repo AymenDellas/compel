@@ -1,8 +1,9 @@
 ---
-title: "Pre-call emails for coaches: a confirmation and a reminder"
+title: "What to email before a coaching discovery call"
 date: "2026-06-16"
 updated: "2026-12-17"
-excerpt: "Use two editable emails to confirm a discovery call, set expectations and give the prospect a useful way to prepare."
+excerpt: "Put the meeting link where it’s easy to find on a phone. A single example of what to bring can help the caller prepare."
+related: ["coaching-no-show-rate","coaching-email-subject-lines","coaching-booking-page-best-practices"]
 ---
 
 A person who’s just booked needs the right time and an easy way to join. Later, a brief reminder can bring back the reason they booked. Start by reading the messages your calendar already sends so you don’t send the same information twice.

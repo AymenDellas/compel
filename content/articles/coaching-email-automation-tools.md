@@ -1,7 +1,8 @@
 ---
-title: "Email Automation Tools for Coaches: Platform Comparison and Setup Guide"
+title: "Email automation tools for coaches"
 date: "2026-06-09"
-excerpt: "Confused by ActiveCampaign, ConvertKit, and Mailchimp? This guide breaks down the best email automation tools specifically for high-ticket coaching businesses."
+excerpt: "Use the same test booking in each tool you’re considering. Check whether it stops reminders to book once a meeting is confirmed."
+related: ["coaching-email-nurture-sequence","coaching-business-automation","coaching-crm-tools"]
 ---
 
 ## TL;DR: Choosing the Engine for Your Coaching Funnel

@@ -1,8 +1,9 @@
 ---
-title: "Instagram Marketing for Coaches: Reels, Stories, and DM Strategies That Convert"
+title: "How to get coaching enquiries from Instagram"
 date: "2026-04-24"
 updated: 2026-09-24
-excerpt: "Tired of getting likes but no clients? Discover the definitive coaching Instagram marketing strategy to transform your profile from an aesthetic portfolio into a high-converting client acquisition funnel."
+excerpt: "Open your profile link from a phone after watching a post. A reader should be able to keep following the same topic without searching the site."
+related: ["life-coach-instagram-strategy","coaching-tiktok-marketing","coaching-opt-in-page-design"]
 ---
 
 ---

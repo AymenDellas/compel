@@ -1,8 +1,9 @@
 ---
-title: "Coaching Blog SEO: How to Rank on Google and Attract Organic Leads"
+title: "How to choose topics for a coaching blog"
 date: "2026-04-30"
 updated: 2026-09-24
-excerpt: "Stop relying exclusively on rented social media platforms. Discover the ultimate coaching blog SEO strategy to rank on Google, capture high-intent search traffic, and build an evergreen lead generation asset."
+excerpt: "Write down a question that came up before a client booked. Give it one page and link that answer from the service where people need it."
+related: ["coaching-content-marketing-strategy","coaching-thought-leadership","inbound-marketing-for-coaches"]
 ---
 
 ---

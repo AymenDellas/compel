@@ -1,8 +1,9 @@
 ---
-title: "Content Strategy for Business Coaches: What to Post, Where, and How Often"
+title: "A content plan for business coaches"
 date: "2026-06-19"
 updated: 2026-09-24
-excerpt: "Stop guessing what to post. Discover the definitive content strategy for business coaches designed to build undeniable authority and drive high-ticket discovery calls."
+excerpt: "Start with a decision an owner postponed this week. Show how you’d approach it and give readers a way to discuss their own version."
+related: ["coaching-content-marketing-strategy","coaching-thought-leadership","business-coaching-client-acquisition"]
 ---
 
 ## The Broken Reality of Coaching Content Strategies

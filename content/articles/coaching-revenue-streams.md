@@ -1,8 +1,9 @@
 ---
-title: "Multiple Revenue Streams for Coaches: Beyond 1:1 Sessions"
+title: "Choosing a second revenue stream for a coaching business"
 date: "2026-05-13"
 updated: 2026-09-24
-excerpt: "Stop relying solely on 1:1 clients. Discover how to build multiple revenue streams for coaches, from digital products and group cohorts to affiliate marketing and speaking gigs."
+excerpt: "Find a request you hear repeatedly outside sessions. Estimate delivery hours before offering a workshop or a self-paced resource."
+related: ["coaching-passive-income","coaching-group-vs-one-on-one","scaling-coaching-six-figures"]
 ---
 
 ## TL;DR: Key Takeaways on Multiple Revenue Streams for Coaches

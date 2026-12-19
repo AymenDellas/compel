@@ -1,8 +1,9 @@
 ---
-title: "A Considered Structure for a Coaching Consultation"
+title: "A discovery call script for coaches"
 date: "2026-06-06"
 updated: "2026-11-16"
-excerpt: "Prepare for a useful conversation about context, coaching fit and the next step, with room to listen rather than follow a rigid sales script."
+excerpt: "Use a short opening to agree on the purpose of the call. Let the prospect describe the decision they face before offering a programme."
+related: ["coaching-discovery-call-questions","coaching-call-follow-up","coaching-discovery-call-conversion-rate"]
 ---
 
 A first coaching conversation is a chance for both people to understand whether working together makes sense. A simple structure can help you prepare while leaving room to listen.

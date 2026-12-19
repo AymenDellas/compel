@@ -1,16 +1,17 @@
 ---
-title: "Group Career Coaching: How to Build and Fill a High-Value Program"
+title: "Group career coaching for people at the same stage"
 date: "2026-06-04"
-updated: 2026-09-24
-excerpt: "Scale your impact and revenue with group career coaching. Learn how to design, market, and fill a high-ticket group program predictably."
+updated: "2026-12-19"
+excerpt: "Someone choosing a new career needs different exercises from someone negotiating an offer. Build your group around one shared decision."
+related: ["coaching-group-vs-one-on-one","career-coaching-corporate-partnerships","coaching-package-structure"]
 ---
 
 ## TL;DR: Key Takeaways
 
 *   **Escape the time-for-money trap.** 1-on-1 coaching has a hard revenue ceiling. Group career coaching allows infinite scale.
 *   **Community is a feature, not a bug.** Professionals value networking and shared experiences just as much as your curriculum.
-*   **High-ticket requires high-touch marketing.** You cannot sell a $3,000 group program with a single email. You need a robust funnel. See the [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
-*   **LinkedIn is your primary channel.** Fill your cohorts by targeting professionals where they already network. Read [/learn/scaling-linkedin](/learn/scaling-linkedin).
+*   **High-ticket requires high-touch marketing.** You cannot sell a $3,000 group program with a single email. You need a robust funnel. See the [coaching funnel template](/learn/coaching-funnel-template).
+*   **LinkedIn is your primary channel.** Fill your cohorts by targeting professionals where they already network. Read [scaling linkedin](/learn/scaling-linkedin).
 
 ---
 
@@ -28,7 +29,7 @@ Transitioning from 1-on-1 to a group model offers massive advantages for both th
 
 ### For the Coach: Extreme Leverage
 
-Group coaching decouples your time from your earning potential. Delivering a 90-minute workshop to 20 people generates twenty times the revenue of a 1-on-1 session for the exact same time investment. This fundamentally alters your Cost Per Acquisition (CPA) math, allowing you to spend more to acquire a client and still remain highly profitable. Read more about these economics in [/learn/cpa-high-ticket](/learn/cpa-high-ticket).
+Group coaching decouples your time from your earning potential. Delivering a 90-minute workshop to 20 people generates twenty times the revenue of a 1-on-1 session for the exact same time investment. This fundamentally alters your Cost Per Acquisition (CPA) math, allowing you to spend more to acquire a client and still remain highly profitable. Read more about these economics in [cpa high ticket](/learn/cpa-high-ticket).
 
 ### For the Client: The Power of the Cohort
 
@@ -70,7 +71,7 @@ For a group program priced over $1,500, an event-based funnel is highly effectiv
 2.  **The Event:** Host a live webinar or an automated Video Sales Letter (VSL) that teaches a core concept (e.g., "The 3 Secrets to Landing Director-Level Roles in Tech").
 3.  **The CTA:** Pitch the group program and drive them to an application page.
 
-To see how these pages should be structured for maximum conversion, review our [/learn/coaching-landing-page-examples](/learn/coaching-landing-page-examples). If you build this funnel and no one applies, you must diagnose the drop-off immediately. Read [/learn/why-funnel-leaking](/learn/why-funnel-leaking) to troubleshoot.
+To see how these pages should be structured for maximum conversion, review our [coaching landing page examples](/learn/coaching-landing-page-examples). If you build this funnel and no one applies, you must diagnose the drop-off immediately. Read [why funnel leaking](/learn/why-funnel-leaking) to troubleshoot.
 
 ## Step 4: The Email Nurture and Enrollment Process
 
@@ -78,7 +79,7 @@ A successful group launch relies heavily on email marketing. You must build anti
 
 ### The Launch Sequence
 
-Your [/learn/coaching-email-nurture-sequence](/learn/coaching-email-nurture-sequence) must be aggressive during an enrollment window. 
+Use a [coaching email sequence](/learn/coaching-email-nurture-sequence) to answer questions about the group before enrollment closes.
 *   **Open Cart:** Announce the cohort is open.
 *   **Social Proof:** Share case studies from previous clients.
 *   **Objection Handling:** Directly address fears about group dynamics or time commitment.
@@ -86,13 +87,13 @@ Your [/learn/coaching-email-nurture-sequence](/learn/coaching-email-nurture-sequ
 
 ### The Enrollment Call
 
-Even for a group program, high-ticket sales usually require a phone call. This is not just to sell them, but to ensure they are a cultural fit for the group. One toxic client can ruin a cohort. Use a modified [/learn/coaching-discovery-call-script](/learn/coaching-discovery-call-script) to screen applicants rigorously.
+Even for a group program, high-ticket sales usually require a phone call. This is not just to sell them, but to ensure they are a cultural fit for the group. One toxic client can ruin a cohort. Use a modified [coaching discovery call script](/learn/coaching-discovery-call-script) to screen applicants rigorously.
 
 ## Scaling with the Right Partners
 
 Once your group career coaching program is validated, filling it becomes an exercise in mathematics. How many leads do you need to generate X number of applications to yield Y number of enrolled clients?
 
-Many coaches turn to marketing agencies to drive this traffic, often getting locked into expensive monthly retainers. When you are trying to launch cohorts on a specific schedule, paying a retainer with no guarantee of performance is incredibly risky. Review the economics of this in [/learn/retainer-vs-performance](/learn/retainer-vs-performance).
+Many coaches turn to marketing agencies to drive this traffic, often getting locked into expensive monthly retainers. When you are trying to launch cohorts on a specific schedule, paying a retainer with no guarantee of performance is incredibly risky. Review the economics of this in [retainer vs performance](/learn/retainer-vs-performance).
 
 ## Break the Time Barrier
 

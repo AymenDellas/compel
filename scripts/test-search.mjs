@@ -9,7 +9,7 @@ const slugs = fs.readdirSync('content/articles').filter(f => f.endsWith('.md')).
 const services = ['executive', 'business', 'career', 'performance', 'life'].map(name => '/coaches/' + name + '-coaching');
 const guides = slugs.map(slug => '/learn/' + slug);
 const calculator = '/tools/coaching-funnel-calculator';
-const pages = ['/', '/learn', '/about', '/privacy', '/terms', calculator, ...services, ...guides];
+const pages = ['/', '/learn', '/about', '/privacy', '/terms', calculator, '/tools/discovery-call-calculator', '/coaching-funnels', ...services, ...guides];
 const links = page => [...page.matchAll(/<a\b[^>]*\bhref="([^"]+)"/gi)].map(m => m[1]);
 
 test('the home page and journal expose real crawlable links', () => {
@@ -41,4 +41,47 @@ test('the research note has 22 distinct sources and links to the executive servi
   const domains = new Set(note.filter(href => href.startsWith('https://') && !href.includes('getcompel.co')).map(href => new URL(href).hostname));
   assert.equal(domains.size, 22);
   assert.ok(note.includes('/coaches/executive-coaching'));
+});
+
+test('every public guide has a distinct summary, curated paths and a route to the current offer', () => {
+  const manifest = JSON.parse(fs.readFileSync('lib/search-entry.json', 'utf8'));
+  const titles = new Set(), descriptions = new Set();
+  for (const page of pages.filter(p => !['/terms','/privacy'].includes(p))) assert.ok(manifest.paths.includes(page), page);
+  for (const path of guides) {
+    const page = html(path);
+    const summary = page.match(/class="guide-summary">([^<]+)<\/p>/)?.[1];
+    const title = page.match(/<title>(.+?)<\/title>/)?.[1];
+    assert.ok(summary && title, path);
+    assert.ok(!titles.has(title) && !descriptions.has(summary), path);
+    titles.add(title);
+    descriptions.add(summary);
+    assert.ok(links(page).includes('/#application'), path);
+    const next = links(page.split('Read next')[1]?.split('</section>')[0] || '');
+    assert.equal(new Set(next).size, 3, path);
+    for (const link of next) assert.ok(guides.includes(link) && link !== path, path + ' → ' + link);
+  }
+});
+
+test('no internal public links lead to a missing page or private route', () => {
+  for (const path of pages) {
+    for (const href of links(html(path))) {
+      const url = new URL(href, 'https://getcompel.co' + path);
+      if (url.origin !== 'https://getcompel.co') continue;
+      assert.ok(pages.includes(url.pathname) || fs.existsSync('public' + url.pathname), path + ' → ' + href);
+      if (url.hash && pages.includes(url.pathname)) assert.ok(html(url.pathname).includes('id="' + url.hash.slice(1) + '"'), path + ' → ' + href);
+    }
+  }
+});
+
+test('the published dataset and study agree on observations and sources', () => {
+  const report = html('/learn/discovery-call-length-and-cost');
+  const csv = fs.readFileSync('public/research/discovery-calls-2026-12.csv','utf8').trim().split(/\r?\n/).slice(1);
+  assert.equal(csv.length,11);
+  assert.equal(csv.filter(row=>row.includes('min","yes"')).length,4);
+  assert.equal(csv.filter(row=>row.includes('min","')).length,6);
+  assert.equal(csv.filter(row=>row.includes('","yes","')).length,7);
+  assert.equal(new Set(csv.map(row => row.split('","')[3])).size, 11);
+  for(const row of csv) assert.ok(links(report).includes(row.split('","')[3]));
+  assert.ok(report.includes('"@type":"Dataset"'));
+  assert.ok(links(report).includes('/research/discovery-calls-2026-12.csv'));
 });

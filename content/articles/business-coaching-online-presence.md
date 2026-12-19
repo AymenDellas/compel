@@ -1,8 +1,9 @@
 ---
-title: "Building an Online Presence for Business Coaches: Website, Social, and Content"
+title: "A business coach’s online presence after a referral"
 date: "2026-06-03"
 updated: 2026-09-24
-excerpt: "A digital brochure won't cut it anymore. Discover how to build an authoritative online presence for business coaches that actively converts passive scrollers into high-ticket clients."
+excerpt: "Compare the promise on your LinkedIn profile with the first line a referral reads on your website. They should describe the same work."
+related: ["coaching-landing-page-best-practices","coaching-personal-brand","business-coaching-client-acquisition"]
 ---
 
 ## The State of the Business Coaching Online Presence

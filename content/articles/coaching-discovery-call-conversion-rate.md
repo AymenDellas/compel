@@ -1,8 +1,9 @@
 ---
-title: "Discovery call conversion rate for coaches: bookings vs clients"
+title: "How to measure discovery call conversion rates"
 date: "2026-06-10"
 updated: "2026-12-17"
-excerpt: "Calculate attendance and close rates separately. Find out whether missed calls or unqualified bookings explain the gap between meetings and clients."
+excerpt: "Keep bookings, attended calls and new clients separate. Dividing sales by all bookings answers a different question from dividing by attendance."
+related: ["coaching-website-conversion-rate","coaching-no-show-rate","increase-coaching-discovery-calls"]
 ---
 
 If you want to know how often a discovery call turns into a paying client, **divide new paying clients by people who attended a first call**, then multiply by 100. Use the same group of prospects and a consistent period for their decisions.

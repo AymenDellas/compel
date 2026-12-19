@@ -1,8 +1,9 @@
 ---
-title: "Coaching Package Structure: Design Packages That Maximize Lifetime Value"
+title: "How to structure a coaching package"
 date: "2026-05-07"
 updated: 2026-09-24
-excerpt: "Learn how to build a profitable coaching package structure that delivers exceptional client results, prevents burnout, and maximizes customer lifetime value."
+excerpt: "Describe what changes between the first meeting and the last. Spell out what a client can ask for between sessions."
+related: ["coaching-pricing-strategy","coaching-group-vs-one-on-one","high-ticket-coaching-offer"]
 ---
 
 ## TL;DR: Key Takeaways on Coaching Package Structure

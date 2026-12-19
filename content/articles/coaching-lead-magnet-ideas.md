@@ -1,7 +1,9 @@
 ---
-title: "21 Coaching Lead Magnet Ideas That Actually Generate Discovery Calls"
+title: "Lead magnet ideas for coaches"
 date: "2026-05-19"
-excerpt: "Stop wasting time on generic ebooks. Discover 21 highly-converting coaching lead magnet ideas designed to attract qualified prospects and book more discovery calls."
+updated: "2026-12-19"
+excerpt: "Pick a small decision someone could make today. Build the worksheet around that decision and show a completed example."
+related: ["coaching-lead-magnet-funnel","coaching-email-list-building","coaching-opt-in-page-design"]
 ---
 
 If you are a coach looking to scale, you already know the frustration of relying entirely on referrals. You build a landing page, you write a lengthy ebook, you run some ads, and... crickets. Or worse, you get hundreds of downloads but absolutely zero discovery calls.
@@ -38,7 +40,7 @@ To ensure your coaching lead magnet ideas translate into real revenue, they need
 1.  **Ultra-Specific Target Audience:** "How to Be Happy" is terrible. "The 5-Minute Morning Routine for Stressed Tech Founders" is excellent.
 2.  **High Perceived Value, Low Friction:** It should look like something they would pay $47 for, but it shouldn't take more than 10 minutes to consume.
 3.  **Demonstrates Authority:** It must clearly showcase your unique methodology and expertise.
-4.  **Clear Call to Action (CTA):** Every single page or video should subtly push them toward booking a strategy session on your [homepage](/).
+4.  **Clear Call to Action (CTA):** Every single page or video should subtly push them toward booking a strategy session on your homepage.
 
 Now, let's explore 21 proven coaching lead magnet ideas categorized by format.
 
@@ -123,13 +125,13 @@ A curated list of all the software, tools, books, and resources you recommend fo
 
 ## How to Promote Your Coaching Lead Magnet
 
-Having a great lead magnet is only 10% of the battle; the other 90% is getting it in front of the right eyeballs.
+Put the resource where a relevant reader will find it.
 
 ### Optimize Your Social Profiles
 Your Instagram bio, LinkedIn headline, and Twitter profile should all point to a single, high-converting landing page hosting your lead magnet. Stop linking to a generic Linktree with 15 different options. Give them one clear path.
 
 ### Leverage Dedicated Landing Pages
-Do not put your lead magnet on your homepage and expect it to convert at 40%. Build a dedicated landing page with no navigation bar, a compelling headline, 3-5 bullet points emphasizing the benefits, and a simple opt-in form.
+Try a dedicated page with a preview of what readers will receive.
 
 ### Run Targeted Ads
 Once you know your lead magnet converts organically, it's time to pour fuel on the fire. Run Facebook or LinkedIn ads directly to your lead magnet. The key is to ensure your backend funnel (the email sequence following the download) is optimized to turn those cheap leads into booked calls.

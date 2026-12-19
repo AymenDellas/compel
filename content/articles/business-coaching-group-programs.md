@@ -1,15 +1,16 @@
 ---
-title: "Group Coaching Programs: How Business Coaches Scale Beyond 1:1"
+title: "How to design a business coaching group"
 date: "2026-06-07"
-updated: 2026-09-24
-excerpt: "Hitting an income ceiling? Learn the exact blueprint for transitioning to business coaching group programs and scaling your impact without working more hours."
+updated: "2026-12-19"
+excerpt: "Group owners by a problem they can work on together. Set a boundary for financial details that belong in a private session."
+related: ["coaching-group-vs-one-on-one","business-coaching-mastermind-funnel","coaching-package-structure"]
 ---
 
 ## The Evolution to Business Coaching Group Programs
 
 If you are a successful [business coach](/coaches/business-coaching), you know the exact moment your business model breaks. It is the moment you look at your calendar, see 25 individual client calls stacked back-to-back, realize you have no time for marketing, operations, or your family, and recognize that your income is strictly capped by the hours you are awake.
 
-The 1:1 coaching model is a fantastic starting point. It allows you to intimatey understand your clients' pain points, refine your methodology, and charge premium prices. However, it is inherently unscalable.
+The 1:1 coaching model is a fantastic starting point. It allows you to intimately understand your clients' pain points, refine your methodology, and charge premium prices. However, it is inherently unscalable.
 
 To break through the six-figure plateau and build a highly profitable, sustainable enterprise, you must transition to **business coaching group programs**. This shift is not merely an operational change; it is a fundamental transformation of your business model, your delivery mechanism, and your marketing strategy.
 

@@ -1,8 +1,9 @@
 ---
-title: "Social Proof for Coaches: How to Collect and Display Proof That Converts"
+title: "How to show evidence on a coaching website"
 date: "2026-05-03"
 updated: 2026-09-24
-excerpt: "Claims are cheap, proof is priceless. Discover the definitive coaching social proof strategy to collect devastatingly effective testimonials, build unshakable credibility, and close high-ticket clients effortlessly."
+excerpt: "Place a relevant example beside the claim it supports. Let the reader see the starting situation and what the client did differently."
+related: ["coaching-case-study-format","coaching-testimonial-page","coaching-landing-page-examples"]
 ---
 
 ---

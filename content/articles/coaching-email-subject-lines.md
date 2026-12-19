@@ -1,8 +1,9 @@
 ---
-title: "53 email subject lines for coaches, from referral to follow-up"
+title: "Email subject lines for coaches, from referral to follow-up"
 date: "2026-06-01"
 updated: "2026-12-17"
-excerpt: "Find a subject line for the email you’re sending. Includes first contact after an introduction, booking reminders and notes for an HR sponsor."
+excerpt: "Choose the subject line that describes what’s inside. A calendar change needs different wording from an invitation to restart a conversation."
+related: ["coaching-pre-call-sequence","coaching-call-follow-up","coaching-abandoned-booking-emails"]
 ---
 
 Use the detail your reader will recognise when they scan their inbox. For someone who asked for dates, “Two times for an introductory call” gives them a reason to open the email. Once they’ve booked, “Your coaching call on [day]” helps them find it again.

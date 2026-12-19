@@ -1,8 +1,9 @@
 ---
-title: "The Best Coaching Call Booking Systems: Calendly vs. Acuity vs. TidyCal"
+title: "How to choose a scheduling tool for coaching calls"
 date: "2026-06-12"
 updated: 2026-09-24
-excerpt: "Stop playing email tag with prospects. Discover the best coaching call booking systems and scheduling tools to automate your calendar, reduce no-shows, and close more clients."
+excerpt: "Book from a phone in another time zone, then reschedule. Check both calendars before committing to a scheduling tool."
+related: ["coaching-booking-page-best-practices","coaching-pre-call-sequence","coaching-no-show-rate"]
 ---
 
 **TL;DR / Key Takeaways:**

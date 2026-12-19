@@ -1,8 +1,9 @@
 ---
-title: "Coaching Opt-In Page Design: Maximize Email Signups With These Layouts"
+title: "How to design a coaching opt-in page"
 date: 2026-06-09
-updated: 2026-09-24
-excerpt: "Stop giving away free value without capturing the lead. Discover the exact coaching opt-in page design frameworks that turn passive traffic into high-quality email subscribers."
+updated: "2026-12-19"
+excerpt: "Show part of the resource before asking for an email address. Make the delivery method and future emails clear next to the form."
+related: ["coaching-lead-magnet-funnel","coaching-lead-magnet-ideas","coaching-email-list-building"]
 ---
 
 If you are giving away a free guide, a checklist, or a video training, but your email list isn't growing, your opt-in page is failing you. In the coaching industry, an email address is not just a point of contact; it is an asset. It is the beginning of a relationship that eventually leads to a high-ticket sale.
@@ -13,7 +14,7 @@ However, prospects have become fiercely protective of their inboxes. They will n
 
 *   **The Lead Magnet is everything:** The best opt-in page design cannot save a weak lead magnet. You must solve a highly specific, acute problem.
 *   **The Squeeze Page layout:** For free resources, absolute minimalism wins. Remove all navigation, links, and distractions. The only option is to opt in or leave.
-*   **Two-Step Opt-ins increase conversions:** Asking for the click *before* showing the email input field utilizes micro-commitments to boost conversion rates by up to 30%.
+* **Test the extra step.** Count completed forms and check whether the second screen is clear.
 *   **Tangibility drives desire:** Even if your lead magnet is digital, your opt-in page design must use high-quality 3D mockups to make the resource feel tangible.
 *   **Niche alignment is critical:** A [business coaching](/coaches/business-coaching) opt-in must look radically different in tone and design than a [life coaching](/coaches/life-coaching) opt-in.
 
@@ -63,7 +64,7 @@ Instead of having the email input field visible on the page, the user only sees 
 ## Best Practices for Opt-In Page Copywriting
 
 The design of your coaching opt-in page only works if the copy is sharp. 
-*   **The Headline is 80% of the Work:** Your headline must promise a highly specific, highly desirable result. 
+* **The headline.** Describe what the reader gets when they submit.
 *   **Use Action-Oriented CTA Buttons:** Never use the word "Submit." Submit implies yielding or doing work. Use phrases like "Send My Guide," "Unlock the Training," or "Give Me Access."
 *   **Address Privacy (Briefly):** A simple line under the CTA button that says "100% Secure. We never share your email." can slightly increase conversions by lowering anxiety.
 

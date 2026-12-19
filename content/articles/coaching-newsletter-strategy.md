@@ -1,7 +1,8 @@
 ---
-title: "Coaching Newsletter Strategy: Weekly Emails That Keep Clients Engaged"
+title: "A newsletter plan for independent coaches"
 date: "2026-05-28"
-excerpt: "Most coaching newsletters are boring and ignored. Discover how to write weekly emails that build deep authority and generate a consistent flow of discovery calls."
+excerpt: "Write about a problem a reader can spot in their next meeting. Invite a reply with what happened when they tried your suggestion."
+related: ["coaching-content-marketing-strategy","coaching-email-list-building","coaching-email-subject-lines"]
 ---
 
 ## TL;DR: Reinventing the Coaching Newsletter

@@ -1,8 +1,9 @@
 ---
-title: "Coaching Business Automation: Save 15+ Hours Per Week With These Systems"
+title: "Automation for a coaching business"
 date: "2026-05-25"
 updated: 2026-09-24
-excerpt: "Stop drowning in admin work. Learn the essential coaching business automation systems to streamline onboarding, lead nurturing, and client management so you can focus on coaching."
+excerpt: "Test what happens after a cancellation. A working system should stop the original reminder and leave someone responsible for the next step."
+related: ["coaching-crm-tools","automated-coaching-funnel","coaching-email-automation-tools"]
 ---
 
 ## TL;DR: Key Takeaways on Coaching Business Automation

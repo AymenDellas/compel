@@ -1,7 +1,9 @@
 ---
-title: "Email List Building for Coaches: From Zero to 1,000 Subscribers"
+title: "How to build a coaching email list"
 date: "2026-05-26"
-excerpt: "Stop relying on unpredictable social media algorithms. Learn the exact strategies coaches use to build an email list of highly qualified, high-ticket prospects."
+updated: "2026-12-19"
+excerpt: "Tell subscribers what will arrive after the download. Give them a clear choice about receiving future coaching emails."
+related: ["coaching-lead-magnet-ideas","coaching-opt-in-page-design","coaching-welcome-email-sequence"]
 ---
 
 ## TL;DR: The Blueprint for Building a High-Quality Coaching Email List
@@ -60,7 +62,7 @@ Once you have your Painkiller Lead Magnet, you need a place for people to claim 
 The sole purpose of this page is to convince the visitor to enter their email address. It should have no navigation links, no distractions, and a single, clear call to action.
 
 ### Key Elements of a High-Converting Opt-In Page:
-1. **The Headline:** This is 80% of the battle. Your headline must clearly state the benefit of the lead magnet. 
+1. **The headline.** State the specific task the resource helps a subscriber complete.
    - *Formula:* "How to [Achieve Desired Result] without [Common Pain Point]."
 2. **The Sub-headline:** Expand slightly on the headline and introduce the format of the lead magnet (e.g., "Download this free 3-page checklist...").
 3. **The Bullets:** List 3-4 bullet points highlighting the specific secrets or tools they will discover inside. 
@@ -89,7 +91,7 @@ If you have a proven lead magnet and you want to scale quickly, paid advertising
 - **LinkedIn Ads:** While more expensive, these are incredibly effective for executive and business coaches targeting specific job titles or company sizes.
 - **Google Search Ads:** Capture high-intent traffic by bidding on keywords related to your coaching niche.
 
-*Warning:* Do not run paid ads until your opt-in page is converting organically at a minimum of 20-30%. If the page doesn't convert warm organic traffic, it will aggressively burn your money on cold paid traffic.
+Check whether readers use the resource before buying traffic.
 
 ---
 

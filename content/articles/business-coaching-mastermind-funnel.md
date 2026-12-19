@@ -1,8 +1,9 @@
 ---
-title: "How to Fill Your Mastermind: Funnel Strategy for Business Coaches"
+title: "How to fill a business coaching mastermind"
 date: "2026-06-11"
 updated: 2026-09-24
-excerpt: "Masterminds are the pinnacle of high-ticket coaching. Discover the exact funnel architecture and marketing strategies required to consistently fill your business coaching mastermind with premium clients."
+excerpt: "Describe a decision a member could bring to the room. Explain how you handle competing businesses before asking someone to apply."
+related: ["business-coaching-group-programs","qualify-coaching-prospects","business-coaching-workshop-funnel"]
 ---
 
 ## The Pinnacle of the Coaching Ecosystem: The Mastermind

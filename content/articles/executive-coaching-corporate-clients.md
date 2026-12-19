@@ -1,8 +1,9 @@
 ---
-title: "How to Land Corporate Executive Coaching Contracts: A B2B Playbook"
+title: "How to approach corporate coaching buyers"
 date: "2026-05-21"
 updated: 2026-09-24
-excerpt: "Stop selling to individuals. Discover the exact B2B strategies to land lucrative, multi-figure corporate executive coaching contracts by navigating HR, procurement, and C-suite sponsors."
+excerpt: "Give the sponsor a clear account of what they can expect to hear about progress. Agree with the leader before sharing anything."
+related: ["executive-coaching-roi","executive-coaching-pricing-strategy","executive-coaching-lead-generation"]
 ---
 
 ## Key Takeaways

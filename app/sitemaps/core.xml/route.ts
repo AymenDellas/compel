@@ -13,6 +13,7 @@ export async function GET() {
   </url>
   <url>
     <loc>https://getcompel.co/privacy</loc>
+    <lastmod>2026-12-19</lastmod>
   </url>
   <url>
     <loc>https://getcompel.co/terms</loc>
@@ -23,6 +24,14 @@ export async function GET() {
   </url>
   <url>
     <loc>https://getcompel.co/tools/coaching-funnel-calculator</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://getcompel.co/coaching-funnels</loc>
+    <lastmod>2026-12-19</lastmod>
+  </url>
+  <url>
+    <loc>https://getcompel.co/tools/discovery-call-calculator</loc>
     <lastmod>2026-12-19</lastmod>
   </url>
 </urlset>`;

@@ -1,8 +1,9 @@
 ---
-title: "Organic Lead Generation for Coaches: Build a Pipeline Without Paid Ads"
+title: "How to find coaching clients without buying ads"
 date: "2026-05-23"
 updated: 2026-09-24
-excerpt: "Tired of burning cash on Facebook ads? Learn the exact frameworks for organic lead generation for coaches, allowing you to build a profitable pipeline using zero ad spend."
+excerpt: "Start with people who already understand your work. Give each person an example of the kind of introduction that would be useful."
+related: ["coaching-referral-system","how-to-get-coaching-clients-online","coaching-podcast-lead-generation"]
 ---
 
 When you first launch your coaching business, the allure of paid advertising is incredibly strong. Marketing gurus promise that if you just drop $1,000 into Facebook ads, you'll instantly have a calendar packed with high-paying clients.

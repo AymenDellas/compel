@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type CSSProperties, type FormEvent } from 'react';
 import { ArrowUpRight, LoaderCircle, X } from 'lucide-react';
 import { application } from '@/content/home';
+import { entryHeaders, trackLead } from '@/lib/search-entry';
 import { Tick } from './Desk';
 
 type Field = typeof application.fields[number];
@@ -76,6 +77,7 @@ function Receipt() {
 export function ApplicationForm() {
   const [state, setState] = useState<'idle' | 'sending' | 'saved' | 'failed'>('idle');
   const [errors, setErrors] = useState<Errors>({});
+  const started = useRef(false);
   const busy = state === 'sending';
 
   function showErrors(next: Errors) {
@@ -104,7 +106,7 @@ export function ApplicationForm() {
     try {
       const response = await fetch('/api/leads', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', ...entryHeaders() },
         body: JSON.stringify({ ...Object.fromEntries(data), source: 'case-study' }),
       });
       const result = await response.json();
@@ -117,11 +119,15 @@ export function ApplicationForm() {
       return;
     }
     setState('saved');
-    window.gtag?.('event', 'generate_lead', { lead_source: 'case_study' });
+    trackLead('generate_lead', 'case_study');
   }
 
   if (state === 'saved') return <Receipt />;
-  return <form method="post" action="/api/leads" className="application-panel" data-clarity-mask="true" noValidate onSubmit={submit} aria-busy={busy}>
+  return <form method="post" action="/api/leads" className="application-panel" data-clarity-mask="true" noValidate
+    onInput={() => {
+      if (!started.current) { started.current = true; trackLead('application_start', 'case_study'); }
+    }}
+    onSubmit={submit} aria-busy={busy}>
     <div className="fields">
       {application.fields.map(field => <FieldControl key={field.key} field={field} busy={busy} error={errors[field.key]}
         onEdit={() => { if (errors[field.key]) setErrors(prev => ({ ...prev, [field.key]: undefined })); }} />)}

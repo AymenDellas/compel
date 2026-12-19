@@ -1,8 +1,9 @@
 ---
-title: "Scaling a Business Coaching Practice: From Solo to 7-Figure Operation"
+title: "How to grow a business coaching practice at capacity"
 date: "2026-05-30"
-updated: 2026-09-24
-excerpt: "Learn the exact frameworks, operational shifts, and marketing funnels required for scaling a business coaching practice from a time-strapped solo coach to a 7-figure enterprise."
+updated: "2026-12-19"
+excerpt: "Count preparation and follow-up alongside session time. That shows how much room you have for another private client or a group."
+related: ["scaling-coaching-six-figures","business-coaching-group-programs","coaching-business-automation"]
 ---
 
 ## The Bottleneck of Scaling a Business Coaching Practice
@@ -31,7 +32,7 @@ Extract this knowledge and turn it into a productized curriculum. This could be 
 
 By productizing your core teachings, you accomplish two massive scaling objectives:
 1. **You reclaim your time:** You no longer need to spend 1:1 hours teaching basic concepts. Clients learn the foundational material via your curriculum, saving your live calls for high-level strategy and implementation roadblocks.
-2. **You guarantee consistent quality:** Every client gets the exact same high-quality foundation, regardless of how tired you might be on a Thursday afternoon.
+2. **Set a standard for each session:** Every client gets the exact same high-quality foundation, regardless of how tired you might be on a Thursday afternoon.
 
 ## Step 2: Shifting Your Delivery Model
 

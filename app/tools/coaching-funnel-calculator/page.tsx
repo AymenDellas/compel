@@ -28,6 +28,7 @@ export default function CoachingFunnelCalculatorPage() {
           <h1 className="text-4xl font-bold tracking-tight sm:text-6xl">Coaching funnel conversion calculator</h1>
           <p className="mt-6 text-lg leading-relaxed text-neutral-300">Enter your real visitor, lead, booking, attendance, and client counts. See the conversion rate at each step without relying on a generic industry benchmark.</p>
         </header>
+        <p className="mb-6">No enquiry form before your calendar? <Link className="underline text-accent" href="/tools/discovery-call-calculator">Use the direct booking calculator</Link>.</p>
         <FunnelCalculator />
 
         <section className="mt-20 max-w-4xl" aria-labelledby="how-to-read">
@@ -45,7 +46,7 @@ export default function CoachingFunnelCalculatorPage() {
           </div>
           <h2 className="mt-12 text-2xl font-semibold">Learn what to improve next</h2>
           <ul className="mt-6 list-disc space-y-3 pl-6 text-neutral-300">
-            <li><Link className="text-accent underline underline-offset-4" href="/learn/coaching-funnel-template">Map the four stages of a coaching funnel</Link></li>
+            <li><Link className="text-accent underline underline-offset-4" href="/learn/coaching-funnel-template">Map the path from a referral to paid work</Link></li>
             <li><Link className="text-accent underline underline-offset-4" href="/learn/coaching-booking-page-best-practices">Reduce booking page friction</Link></li>
             <li><Link className="text-accent underline underline-offset-4" href="/learn/coaching-website-conversion-rate">Understand coaching website conversion rates</Link></li>
           </ul>

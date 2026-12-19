@@ -1,8 +1,9 @@
 ---
-title: "The Coaching Consultation Framework: Structure a Call That Closes"
+title: "How to structure a coaching consultation"
 date: "2026-06-24"
-updated: 2026-09-24
-excerpt: "Master your sales process. Discover the definitive coaching consultation framework and call structure that converts hesitant prospects into premium, high-ticket clients."
+updated: "2026-12-19"
+excerpt: "Open by agreeing on what the caller wants to decide. Leave room at the end for them to say they need more time."
+related: ["coaching-discovery-call-script","coaching-discovery-call-questions","coaching-call-follow-up"]
 ---
 
 **TL;DR / Key Takeaways:**
@@ -80,7 +81,7 @@ State your price clearly, confidently, and then be quiet. He who speaks next los
 
 ## Common Mistakes in Your Coaching Call Structure
 
-1. **Talking more than the prospect.** You should listen 70% of the time and speak 30% of the time. 
+1. **Talking over the prospect.** Ask about a recent example and give them time to explain.
 2. **Accepting surface-level answers.** If they give you a generic answer, dig deeper. 
 3. **Dropping your tonality during the pitch.** Speak your price with the exact same tone of voice you used to talk about the weather.
 

@@ -1,8 +1,9 @@
 ---
-title: "YouTube for Coaches: Build a Channel That Generates Coaching Leads"
+title: "How to turn a coaching YouTube video into enquiries"
 date: "2026-04-18"
 updated: 2026-09-24
-excerpt: "Stop fighting the algorithm on Instagram. Discover the ultimate coaching YouTube strategy to build a video channel that acts as an evergreen, 24/7 lead generation machine for high-ticket clients."
+excerpt: "Link to a page that continues the example from the video. Check which topics lead to actual conversations before recording a series."
+related: ["coaching-video-marketing","vsl-funnel-for-coaches","coaching-podcast-lead-generation"]
 ---
 
 ---

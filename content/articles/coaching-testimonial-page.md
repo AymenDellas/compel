@@ -1,8 +1,9 @@
 ---
-title: "How to Build a Coaching Testimonial Page That Sells For You"
+title: "How to build a coaching testimonial page"
 date: 2026-06-17
 updated: 2026-09-24
-excerpt: "Learn how to present real coaching testimonials with context, specific outcomes, and a clear path to a discovery call."
+excerpt: "Group approved quotations by the decision each client faced. Keep the client’s wording intact and ask permission for identifying details."
+related: ["coaching-social-proof-strategy","coaching-case-study-format","coaching-landing-page-best-practices"]
 ---
 
 When a high-ticket prospect is on the fence about booking a call with you, they will inevitably look for proof. They will navigate to your "Client Results" or "Success Stories" page. If they find a generic list of text quotes saying, "John is a great coach and he really helped me," they will leave.

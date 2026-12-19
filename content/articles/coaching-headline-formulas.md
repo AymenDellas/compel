@@ -1,8 +1,9 @@
 ---
-title: "11 Coaching Headline Formulas That Stop the Scroll and Drive Clicks"
+title: "Coaching headline examples for specific client problems"
 date: 2026-06-15
 updated: 2026-09-24
-excerpt: "You have 3 seconds to capture their attention. Use these 11 proven coaching headline formulas to stop the scroll, instantly hook your ideal clients, and drastically increase your funnel conversion rates."
+excerpt: "Name a situation clients recognise before they have a label for it. A manager’s first difficult review is more concrete than leadership potential."
+related: ["coaching-page-copywriting","coaching-landing-page-examples","executive-coaching-brand-positioning"]
 ---
 
 David Ogilvy, the father of modern advertising, famously said: "On the average, five times as many people read the headline as read the body copy. When you have written your headline, you have spent eighty cents out of your dollar."

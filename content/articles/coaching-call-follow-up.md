@@ -1,12 +1,13 @@
 ---
-title: "Coaching Call Follow-Up Strategy: Convert Maybes Into Paying Clients"
+title: "How to follow up after a coaching discovery call"
 date: "2026-06-20"
-updated: 2026-09-24
-excerpt: "Most high-ticket coaching sales are lost in the follow-up. Learn the exact 3-step coaching call follow-up strategy to convert hesitant prospects into paying clients."
+updated: "2026-12-19"
+excerpt: "Use the prospect’s own words for the decision they’re weighing. Send what you agreed to send and confirm who will follow up."
+related: ["coaching-consultation-framework","coaching-email-subject-lines","coaching-crm-tools"]
 ---
 
 **TL;DR / Key Takeaways:**
-* Up to 80% of high-ticket sales happen *after* the initial [discovery call](/learn/coaching-discovery-call-script). If you lack a **coaching call follow-up** strategy, you are leaving massive amounts of money on the table.
+* A prospect who asked for time to decide needs a clear next step. Agree when to follow up.
 * Sending a generic "just checking in" email is the fastest way to ruin your authority and seem desperate.
 * Effective **coaching follow-up emails** must provide ongoing value, isolate logical vs. emotional objections, and eventually utilize a "takeaway" to create urgency.
 * A strong **coaching post-call strategy** automates these touchpoints so no prospect ever falls through the cracks.

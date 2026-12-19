@@ -1,7 +1,9 @@
 ---
-title: "Email Segmentation for Coaches: Send the Right Message to the Right Lead"
+title: "How to segment a coaching email list"
 date: "2026-06-07"
-excerpt: "Stop blasting the same message to everyone. Learn how coaching email segmentation can double your open rates and drastically increase [discovery call](/learn/coaching-discovery-call-script) bookings."
+updated: "2026-12-19"
+excerpt: "Separate readers considering a call from people who have booked one. A calendar confirmation is a useful trigger for changing the message."
+related: ["coaching-email-nurture-sequence","coaching-pre-call-sequence","coaching-reengagement-emails"]
 ---
 
 ## TL;DR: The Power of Relevancy
@@ -12,7 +14,7 @@ excerpt: "Stop blasting the same message to everyone. Learn how coaching email s
   1. Segmentation by Pain Point (What problem are they trying to solve?)
   2. Segmentation by Engagement (Are they warm, hot, or cold?)
   3. Segmentation by Status (Are they a prospect, a current client, or a past client?)
-- **The Result:** Segmented campaigns can drive a 760% increase in revenue because the messaging feels highly personalized and relevant.
+- **Measure the result.** Compare relevant replies and confirmed calls from each audience.
 
 ---
 

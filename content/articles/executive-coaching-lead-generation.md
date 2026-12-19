@@ -1,8 +1,9 @@
 ---
-title: "Executive coaching leads: turning referrals into discovery calls"
+title: "How to get executive coaching clients through referrals"
 date: "2026-05-09"
 updated: "2026-12-17"
-excerpt: "Give a past client a useful introduction to forward. Show a director and an HR sponsor what to do when they reach your site."
+excerpt: "Give the person making the introduction a note they can forward. Let the leader and the sponsor choose their own next step."
+related: ["executive-coaching-corporate-clients","executive-coaching-discovery-call-length","coaching-referral-system"]
 ---
 
 An executive coaching referral often starts with a message you don’t get to write. Make it easy for the person recommending you to send the right page.

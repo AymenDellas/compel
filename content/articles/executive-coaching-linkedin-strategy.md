@@ -1,8 +1,9 @@
 ---
-title: "LinkedIn Strategy for Executive Coaches: Position Yourself as the Go-To Authority"
+title: "LinkedIn for executive coaches"
 date: "2026-05-17"
 updated: 2026-09-24
-excerpt: "Master executive coaching LinkedIn strategy. Learn how to transform your profile, leverage inbound thought leadership, and execute outbound campaigns to attract high-ticket C-suite clients."
+excerpt: "Write about a decision a newly promoted leader needs to make. Give a colleague who recognises that situation something useful to forward."
+related: ["executive-coaching-lead-generation","executive-coaching-thought-leadership","scaling-linkedin"]
 ---
 
 ## Key Takeaways

@@ -1,88 +1,49 @@
 ---
-title: "Application Funnels for Coaches: How to Pre-Qualify High-Ticket Clients"
+title: "What to ask on a coaching application form"
 date: "2026-05-20"
-updated: 2026-09-24
-excerpt: "Stop wasting time on discovery calls with unqualified prospects. Learn how to architect a coaching application funnel that pre-qualifies every lead before they hit your calendar."
+updated: "2026-12-19"
+excerpt: "Keep a question if the answer changes who you speak to or how you prepare. Move detailed coaching history to a later conversation."
+related: ["qualify-coaching-prospects","coaching-booking-page-best-practices","increase-coaching-discovery-calls"]
 ---
 
-## The Tragedy of the Unqualified Discovery Call
+A new manager wants help giving feedback to a former teammate. She’s ready to book a call. The form asks for her company’s annual revenue. She doesn’t know it, and she can’t see why you’d need it.
 
-There is a silent epidemic in the high-ticket coaching industry: calendar burnout.
+If your fee is the same for every individual client, you can probably drop that field. If the employer might pay, a different question would help you prepare.
 
-Coaches spend thousands of dollars on advertising or hours on organic marketing, celebrating when their calendar finally fills up with discovery calls. But the celebration is short-lived. They get on Zoom, spend 45 minutes pouring out immense value and outlining a custom strategy, only to pitch their $10,000 package and hear the dreaded response: "I'd love to, but I have no money."
+## Start with the decision you need to make
 
-You cannot scale a coaching business if 80% of your time is spent speaking to people who cannot afford to hire you. If this is happening to you, you do not have a sales problem; you have a marketing filtration problem. You must stop wondering [why your funnel is leaking](/learn/why-funnel-leaking) and start building a dam.
+Take the last few introductory calls that went nowhere. Write down when you first knew the work wasn’t a fit. Look for a question you could have asked earlier that would have saved both of you the call.
 
-You need a **coaching application funnel**.
+Suppose a manager wanted you to run a workshop for 18 people. You work one to one. You can say that in the invitation before anyone opens a form. If you offer both services, ask which one they want and send them to the right calendar.
 
-## What is a Coaching Application Funnel?
+## An example for a leadership coach
 
-A coaching application funnel is a direct-response mechanism specifically designed for high-ticket services. Instead of allowing anyone with an email address to book a time on your calendar, you place a mandatory application form between the initial interest and the discovery call.
+For a coach who works with individuals and accepts employer funding, a short application could read like this.
 
-This system is non-negotiable if you are running [performance coaching](/coaches/performance-coaching) or elite executive consulting where your time is extremely valuable.
+**Where should I send the invitation?**
 
-The funnel functions on a simple psychological premise: **Inversion of the chase.** 
-When a prospect can easily book a call, they feel they hold the power. They view the call as a time for you to pitch them.
+Ask for an email address. If the calendar already collects it, skip it on the page before.
 
-When you require an application, the dynamic flips. You become the prize. The prospect must justify why *they* deserve *your* time. They are applying for the opportunity to work with you. This subtle shift in power drastically increases the conversion rate on the actual sales call.
+**What’s one situation you’d like to handle differently at work?**
 
-## The Architecture of the Application Funnel
+Give an example underneath. “I’m putting off a conversation about missed deadlines because I used to be on the same team.” A sentence is enough. Ask people to leave out names and confidential details.
 
-The structure of an application funnel is clean, aggressive, and highly effective.
+**Who would pay for the coaching?**
 
-### Step 1: The Pre-Frame (Traffic and Authority)
-An application funnel rarely works with ice-cold traffic. You cannot run a Facebook ad directly to an application form; cold prospects will not fill out a 10-question survey for a stranger.
+Offer “I would”, “My employer” and “I’m still figuring that out”. Ask only if the answer changes the conversation. For an employer-funded call, you might bring a sample proposal and explain what the sponsor would receive.
 
-The traffic must first pass through an authority-building mechanism. This is usually a Video Sales Letter (VSL), an automated webinar, or a deep-dive case study page.
+If your pricing is fixed, publish it beside the invitation. A visitor can decide whether the fee works before writing about a difficult situation at work.
 
-**The Pitch:** At the end of the VSL or webinar, the Call to Action (CTA) is specific: "If you are ready to achieve [Outcome], click the button below to fill out a brief application to see if you qualify for a free strategy session."
+## When a shorter form misses something
 
-### Step 2: The Application Form
-When they click the CTA, they land on the application page. This page should be distraction-free.
+On [our own application](/learn/compel-application-redesign), we used to ask for a website alone. That gave us the page to review. It left us looking for the person who wanted a reply. We added an email field because we needed it to respond.
 
-The application form itself is the engine of the pre-qualify coaching clients strategy. It must strike a balance: long enough to filter out the uncommitted, but short enough to avoid excessive drop-off.
+Apply that test to your form. If you usually wait until a client has hired you to read their career history, ask for it then.
 
-**Essential Application Questions:**
-1. **The Current State:** "Where are you currently at in your business/life?" (Identifies the baseline).
-2. **The Desired State:** "Where do you want to be in 12 months?" (Identifies the goal).
-3. **The Roadblock:** "What is the biggest obstacle stopping you from getting there on your own?" (Forces them to articulate their pain, crucial for your [coaching discovery call script](/learn/coaching-discovery-call-script)).
-4. **The Financial Qualifier:** "Investing in this program requires financial resources. Which of these best describes your current situation?" 
-    - *Option A:* "I have the funds ready to invest if this is the right fit."
-    - *Option B:* "I would need to find financing or use credit."
-    - *Option C:* "I do not have any capital to invest right now."
-5. **The Commitment Qualifier:** "On a scale of 1-10, how committed are you to fixing this problem right now?"
+## How to tell whether the change helped
 
-### Step 3: Conditional Logic Routing
-This is where automation becomes your best friend. Using advanced form software (like Typeform or specialized CRM forms), you set up conditional logic based on their answers.
+Keep the booking link and calendar availability the same while you change one field. For each version, count how many people started the form and how many went on to attend a call that fit your offer.
 
-- **The Qualified Route:** If they select "I have the funds" and answer the other questions favorably, the form automatically redirects them to your calendar booking page.
-- **The Disqualified Route:** If they select "I do not have any capital," the form terminates. They are redirected to a polite page saying, "Based on your answers, we aren't a fit right now, but here is a free resource/low-ticket course to help you get started."
+Imagine 40 people start each version. On the longer form, 12 finish and six attend a suitable call. On the shorter one, 20 finish and five attend a suitable call. Looking at completions alone, you’d pick the shorter form. You’d miss the drop from six suitable conversations to five.
 
-### Step 4: The Booking and "Homework" Page
-For the qualified prospects who reach the calendar and book a time, the final step is the confirmation page.
-
-Do not just say, "Thanks, see you on Tuesday." Use this page to reduce no-shows and increase intent. Provide a short video explaining exactly what will happen on the call, and assign "homework", a specific video or case study they must consume before speaking with you.
-
-## Maximizing the Economics: CPA and High-Ticket
-
-When you implement an application funnel, you will notice an immediate drop in the total *volume* of leads hitting your calendar. This terrifies some coaches. You must push through the fear.
-
-Volume is a vanity metric; revenue is the only metric that matters.
-
-By using an application funnel, you significantly improve your [CPA for high-ticket](/learn/cpa-high-ticket) offers (Cost Per Acquisition). While it might cost more to get a completed application than a simple email opt-in, your close rate on the subsequent calls will skyrocket. Instead of closing 10% of 40 unqualified calls, you will close 40% of 10 highly qualified calls. You make the same revenue, but you save 30 hours of your life.
-
-## Integrating with the Rest of Your Business
-
-The application funnel does not exist in a vacuum. It is the perfect backend to almost any front-end marketing strategy.
-
-If you are running a [retainer vs performance](/learn/retainer-vs-performance) model with your clients, the application form is where you vet their operational capacity. If you are [scaling on LinkedIn](/learn/scaling-linkedin) through outbound outreach, your setters should be driving interested prospects directly to the application page.
-
-Furthermore, the disqualified leads are not wasted. They remain on your email list. Over the next six to twelve months, your automated nurture sequences will continue to build value until their financial situation changes and they are finally ready to re-apply.
-
-## Scale Your High-Ticket Calendar with Zero Risk
-
-Building a rigorous application funnel requires a delicate touch. If the application is too demanding, you lose good prospects. If it is too weak, you let the tire-kickers through. The messaging, the conditional logic, and the bridge videos must be perfectly calibrated.
-
-If you are tired of playing the guessing game and want a proven system built for you, you need to partner with experts.
-
-Stop wasting your most valuable asset, your time, on people who will never buy. Let's build a funnel that protects your calendar and scales your revenue.
+Those are example numbers. One call can swing a small sample. Before keeping a change, review the reasons people dropped out and check whether the pattern holds with another group.

@@ -1,8 +1,9 @@
 ---
-title: "Coaching Page Copywriting: Frameworks That Turn Visitors Into Clients"
+title: "Writing a coaching page in your clients’ words"
 date: 2026-06-13
 updated: 2026-09-24
-excerpt: "Learn practical copywriting frameworks for explaining a coaching offer, answering objections, and inviting qualified visitors to book a call."
+excerpt: "Start with a decision your reader has been putting off. Show how that decision would come up in a session before describing your method."
+related: ["coaching-headline-formulas","coaching-landing-page-best-practices","coaching-landing-page-examples"]
 ---
 
 You can have the most beautiful website design in the world. You can have professional branding, a custom logo, and cinematic video production. But if your coaching page copywriting is weak, generic, or confusing, your calendar will remain empty.

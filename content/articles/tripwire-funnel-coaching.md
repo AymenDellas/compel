@@ -1,8 +1,9 @@
 ---
-title: "Tripwire Funnels for Coaching: How a $27 Offer Can Sell Your $5K Program"
+title: "When a small paid offer fits a coaching practice"
 date: "2026-05-14"
 updated: 2026-09-24
-excerpt: "Discover how tripwire funnels for coaching can liquidate your ad spend instantly while effortlessly upgrading buyers into high-ticket coaching programs."
+excerpt: "Make the first purchase useful on its own. Track how much support buyers need before treating it as a route to private coaching."
+related: ["coaching-passive-income","high-ticket-coaching-offer","coaching-lead-magnet-funnel"]
 ---
 
 ## The Psychology of the Tripwire Strategy for Coaches

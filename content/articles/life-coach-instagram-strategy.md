@@ -1,8 +1,9 @@
 ---
-title: "Instagram Marketing for Life Coaches: Grow Your Following and Book Calls"
+title: "Instagram for life coaches"
 date: "2026-05-11"
-updated: 2026-09-24
-excerpt: "Master Instagram marketing for life coaches. Learn how to convert passive followers into paying clients with a strategic content and funnel approach."
+updated: "2026-12-19"
+excerpt: "Give someone reading a post about a difficult decision an example of how they could explore it with you in a session."
+related: ["life-coach-niche-selection","coaching-instagram-marketing","life-coach-marketing-plan"]
 ---
 
 ## TL;DR: Key Takeaways
@@ -11,7 +12,7 @@ excerpt: "Master Instagram marketing for life coaches. Learn how to convert pass
 *   **Optimize your bio.** Your Instagram bio is a landing page. It must clearly state who you help, how you help them, and include a link to your funnel.
 *   **Content must solve problems.** Stop posting generic quotes. Use the Problem-Agitate-Solve framework to demonstrate authority.
 *   **DMs are for closing.** The real magic of Instagram happens in direct messages. Guide conversations from casual chat to a [discovery call](/learn/coaching-discovery-call-script).
-*   **Link out to a robust funnel.** Use a high-converting funnel, not a Linktree, to capture leads. Learn more about the [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
+*   **Link out to a robust funnel.** Use a high-converting funnel, not a Linktree, to capture leads. Learn more about the [coaching funnel template](/learn/coaching-funnel-template).
 
 ---
 
@@ -27,7 +28,7 @@ Most life coaches treat Instagram like a personal diary or a digital vision boar
 
 ### The Danger of Vanity Metrics
 
-Having 10,000 followers who never buy from you is infinitely less valuable than having 500 highly engaged followers who view you as the ultimate authority in your niche. When evaluating your Instagram marketing for life coaches, ignore the vanity metrics and focus intensely on your conversion metrics. If your funnel is getting traffic but not converting, you might want to investigate [/learn/why-funnel-leaking](/learn/why-funnel-leaking).
+Having 10,000 followers who never buy from you is infinitely less valuable than having 500 highly engaged followers who view you as the ultimate authority in your niche. When evaluating your Instagram marketing for life coaches, ignore the vanity metrics and focus intensely on your conversion metrics. If your funnel is getting traffic but not converting, you might want to investigate [why funnel leaking](/learn/why-funnel-leaking).
 
 ## Step 1: Optimize Your Profile for Conversions
 
@@ -43,7 +44,7 @@ Your bio has one job: to tell your ideal client exactly why they should follow y
 
 ### The Link in Bio
 
-Do not use a generic Linktree with ten different options. A confused mind never buys. Provide a single, compelling link that leads directly to your lead magnet opt-in page. This is the first step of your [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
+Do not use a generic Linktree with ten different options. A confused mind never buys. Provide a single, compelling link that leads directly to your lead magnet opt-in page. This is the first step of your [coaching funnel template](/learn/coaching-funnel-template).
 
 ## Step 2: A Content Strategy That Books Calls
 
@@ -51,9 +52,9 @@ Content is the fuel for your Instagram engine. But not all content is created eq
 
 ### The 3 Pillars of Conversion Content
 
-1.  **Authority Content (Educational):** Teach your audience something valuable. Break down complex problems, share frameworks, and provide actionable advice. This positions you as the expert, crucial for high-ticket sales as discussed in [/learn/cpa-high-ticket](/learn/cpa-high-ticket).
+1.  **Authority Content (Educational):** Teach your audience something valuable. Break down complex problems, share frameworks, and provide actionable advice. This positions you as the expert, crucial for high-ticket sales as discussed in [cpa high ticket](/learn/cpa-high-ticket).
 2.  **Connection Content (Personal):** Share your story, your struggles, and your values. People hire coaches they know, like, and trust. Show the human behind the brand.
-3.  **Conversion Content (Promotional):** Directly ask for the sale or the lead. Share client case studies, testimonials, and clear calls to action to book a call or download your lead magnet. For examples of what they should see after clicking, review [/learn/coaching-landing-page-examples](/learn/coaching-landing-page-examples).
+3.  **Conversion Content (Promotional):** Directly ask for the sale or the lead. Share client case studies, testimonials, and clear calls to action to book a call or download your lead magnet. For examples of what they should see after clicking, review [coaching landing page examples](/learn/coaching-landing-page-examples).
 
 ### Reels, Carousels, and Stories
 
@@ -72,7 +73,7 @@ If you want to excel at Instagram marketing for life coaches, you must master Di
 
 ### The DM to Discovery Call Transition
 
-The goal of the DM conversation is not to coach them for free. The goal is to identify if they have a problem you can solve and to transition them to a discovery call. Use a script similar to your [/learn/coaching-discovery-call-script](/learn/coaching-discovery-call-script) to guide the chat.
+The goal of the DM conversation is not to coach them for free. The goal is to identify if they have a problem you can solve and to transition them to a discovery call. Use a script similar to your [coaching discovery call script](/learn/coaching-discovery-call-script) to guide the chat.
 
 Example: "It sounds like you're really struggling with [Pain Point]. I actually have a framework specifically for that. Would you be open to hopping on a quick 15-minute call to see if I can point you in the right direction?"
 
@@ -82,11 +83,11 @@ You do not own your Instagram followers; the algorithm does. If your account get
 
 ### The Power of the Lead Magnet
 
-Promote your lead magnet relentlessly on your Stories and in your content. Offer a free resource, like a guide, checklist, or mini-course, that solves a specific problem for your ideal client. Once they opt-in, they enter your [/learn/coaching-email-nurture-sequence](/learn/coaching-email-nurture-sequence), allowing you to build trust entirely on autopilot.
+Promote your lead magnet relentlessly on your Stories and in your content. Offer a free resource, like a guide, checklist, or mini-course, that solves a specific problem for your ideal client. Once they opt-in, they enter your [coaching email nurture sequence](/learn/coaching-email-nurture-sequence), allowing you to build trust entirely on autopilot.
 
 ## Aligning Your Strategy with Broader Marketing Goals
 
-Instagram is just one piece of the puzzle. Depending on your specific coaching niche, you might find more leverage elsewhere. For example, if you focus on B2B clients, reviewing [/learn/scaling-linkedin](/learn/scaling-linkedin) might yield higher returns than Instagram.
+Instagram is just one piece of the puzzle. Depending on your specific coaching niche, you might find more leverage elsewhere. For example, if you focus on B2B clients, reviewing [scaling linkedin](/learn/scaling-linkedin) might yield higher returns than Instagram.
 
 ## Stop Posting and Praying
 

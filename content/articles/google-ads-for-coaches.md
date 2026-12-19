@@ -1,8 +1,9 @@
 ---
-title: "Google Ads for Coaches: Search Campaigns That Book Discovery Calls"
+title: "Google Ads for a coaching offer"
 date: "2026-05-29"
-updated: 2026-09-24
-excerpt: "Capture high-intent prospects actively searching for your services. Learn how to build profitable Google Ads search campaigns specifically for your coaching business."
+updated: "2026-12-19"
+excerpt: "Separate people looking to hire a coach from people looking to become one. Read the actual search terms before changing the page."
+related: ["paid-ads-for-coaches","cpa-high-ticket","coaching-website-conversion-rate"]
 ---
 
 When coaches decide to invest in paid advertising, they almost instinctively gravitate toward Facebook or Instagram. While those platforms are excellent for building awareness and interrupting passive scrollers, they miss a massive segment of the market: people who are actively, desperately searching for a solution *right now*.
@@ -53,7 +54,7 @@ Your ad copy must be highly relevant to the specific keyword the user typed in. 
 *   **Clear Call to Action:** "Book a Free Strategy Call Today" or "See Our Proprietary Framework."
 
 ### 3. The Landing Page Experience
-This is where 90% of coaches fail with Google Ads. Do not, under any circumstances, send expensive Google Ads traffic to your generic homepage. Your homepage is a digital brochure with too many distractions.
+Check that a booking confirmation is recorded once. A click on the calendar alone doesn’t count.
 
 You must send traffic to a dedicated, highly optimized landing page specifically designed for that exact ad campaign.
 

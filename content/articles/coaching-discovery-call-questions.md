@@ -1,8 +1,9 @@
 ---
-title: "27 [Discovery Call](/learn/coaching-discovery-call-script) Questions That Uncover If a Prospect Is Ready to Buy"
+title: "Discovery call questions for coaches"
 date: "2026-06-18"
 updated: 2026-09-24
-excerpt: "Stop wasting time on unqualified leads. Use these 27 psychological coaching discovery call questions to uncover true buying motivation and close more high-ticket clients."
+excerpt: "Choose a question that uncovers a recent example. Follow the answer before moving to the next item on your list."
+related: ["coaching-discovery-call-script","coaching-consultation-framework","qualify-coaching-prospects"]
 ---
 
 **TL;DR / Key Takeaways:**

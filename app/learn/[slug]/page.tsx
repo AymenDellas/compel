@@ -46,13 +46,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       publishedTime: article.date,
       modifiedTime: article.updated,
       authors: ['Compel'],
-      images: [{ url: 'https://getcompel.co/og-image.png' }],
+      images: [{ url: 'https://getcompel.co/opengraph-image' }],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: ['https://getcompel.co/twitter-image.png'],
+      images: ['https://getcompel.co/opengraph-image'],
     },
   };
 }
@@ -70,16 +70,25 @@ export default async function ArticlePage({ params }: Props) {
     notFound();
   }
 
-  // Get related articles for internal linking
-  const allArticles = getAllArticles();
-  const words = new Set(resolvedParams.slug.split('-').filter(word => word.length > 4));
-  const relatedArticles = allArticles
-    .filter((a: any) => a.slug !== resolvedParams.slug)
-    .sort((a, b) => {
-      const score = (slug: string) => slug.split('-').filter(word => words.has(word)).length;
-      return score(b.slug) - score(a.slug) || (b.date || '').localeCompare(a.date || '');
-    })
-    .slice(0, 3);
+  const articles = new Map(getAllArticles().map(item => [item.slug, item]));
+  const suggested: string[] = Array.isArray(article.related) ? article.related : [];
+  const relatedArticles = suggested.flatMap(slug => articles.get(slug) ?? []);
+  const isResearch = article.slug === 'discovery-call-length-and-cost';
+  const isCase = article.slug === 'compel-application-redesign';
+  const dataset = isResearch && {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: 'Discovery call length and cost on 11 coaching pages',
+    description: article.excerpt,
+    url: 'https://getcompel.co/learn/discovery-call-length-and-cost',
+    creator: { '@type': 'Organization', name: 'Compel', '@id': 'https://getcompel.co/#organization' },
+    datePublished: article.date,
+    distribution: {
+      '@type': 'DataDownload',
+      encodingFormat: 'text/csv',
+      contentUrl: 'https://getcompel.co/research/discovery-calls-2026-12.csv',
+    },
+  };
 
   const articleJsonLd = {
     '@context': 'https://schema.org',
@@ -107,7 +116,7 @@ export default async function ArticlePage({ params }: Props) {
       '@type': 'WebPage',
       '@id': `https://getcompel.co/learn/${resolvedParams.slug}`,
     },
-    image: 'https://getcompel.co/og-image.png',
+    image: 'https://getcompel.co/opengraph-image',
   };
 
   const breadcrumbJsonLd = {
@@ -146,6 +155,8 @@ export default async function ArticlePage({ params }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd).replace(/</g, '\\u003c') }}
       />
 
+      {dataset && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(dataset).replace(/</g, '\\u003c') }} />}
+
       <main id="main-content" className="studio-wrap public-content">
         <Breadcrumbs items={[
           { label: 'Home', href: '/' },
@@ -154,10 +165,13 @@ export default async function ArticlePage({ params }: Props) {
         ]} />
 
         <article className="mt-8">
-          <header className="mb-12 text-center">
-            <h1 className="text-4xl md:text-5xl font-extrabold text-gray-900 dark:text-white tracking-tight mb-4">
+          <header className="guide-heading">
+            <span>{isResearch || article.slug === 'executive-coaching-discovery-call-length' ? 'Research note' : isCase ? 'Inside Compel' : 'Coaching guide'}</span>
+            <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
               {article.title}
             </h1>
+            <p className="guide-summary">{article.excerpt}</p>
+            <div className="guide-meta"><a href="/about">Compel</a>
             {article.date && (
               <time dateTime={article.updated || article.date} className="text-lg text-gray-500 dark:text-zinc-400 font-medium">
                 {article.updated && article.updated !== article.date ? 'Updated ' : ''}
@@ -169,10 +183,16 @@ export default async function ArticlePage({ params }: Props) {
                 })}
               </time>
             )}
-            <p className="mt-3 text-sm text-gray-500 dark:text-zinc-400">
-              By <a className="underline hover:text-accent" href="/about">Compel</a>
-            </p>
+            </div>
           </header>
+
+          {isResearch && <figure className="study-chart">
+            <figcaption>What a visitor could see on the page</figcaption>
+            {[['Explicitly free', 7], ['Time stated', 6], ['Both details', 4]].map(([label, count]) =>
+              <div key={label}><span>{label}</span><meter aria-label={String(label)} min={0} max={11} value={Number(count)} /><strong>{count} of 11</strong></div>
+            )}
+            <small>Compel · 19 December 2026 · Counts overlap</small>
+          </figure>}
 
           <div
             className="prose prose-lg prose-blue dark:prose-invert mx-auto text-gray-800 dark:text-zinc-200 leading-relaxed mb-16"
@@ -180,18 +200,18 @@ export default async function ArticlePage({ params }: Props) {
           />
         </article>
 
-        {/* Related Articles — Internal Linking */}
+        <ArticleCTA />
         {relatedArticles.length > 0 && (
-          <section className="mt-16 pt-12 border-t border-zinc-200 dark:border-zinc-800">
+          <section className="mt-16 pt-12 border-t border-zinc-200 ">
             <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-8">
-              Continue Reading
+              Read next
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
               {relatedArticles.map((related: any) => (
                 <a
                   key={related.slug}
                   href={`/learn/${related.slug}`}
-                  className="group block p-5 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors"
+                  className="group block p-5 rounded-xl border border-zinc-200 hover:border-zinc-400 dark:hover:border-zinc-600 transition-colors"
                 >
                   <h3 className="text-sm font-semibold text-gray-900 dark:text-white group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors mb-2 line-clamp-2">
                     {related.title}
@@ -205,7 +225,6 @@ export default async function ArticlePage({ params }: Props) {
           </section>
         )}
 
-        <ArticleCTA />
       </main>
 
       <Footer />

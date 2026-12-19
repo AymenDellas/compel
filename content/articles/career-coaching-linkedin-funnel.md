@@ -1,16 +1,17 @@
 ---
-title: "The LinkedIn Funnel for Career Coaches: From Connection to Client"
+title: "A LinkedIn booking path for career coaches"
 date: "2026-05-31"
-updated: 2026-09-24
-excerpt: "Master the LinkedIn funnel for career coaches. Learn the exact system to turn passive connections into high-paying coaching clients on autopilot."
+updated: "2026-12-19"
+excerpt: "Use the Featured link to take a reader from a concrete example, such as a stalled job search, to the session that addresses it."
+related: ["career-coaching-lead-generation","scaling-linkedin","coaching-landing-page-examples"]
 ---
 
 ## TL;DR: Key Takeaways
 
 *   **LinkedIn is not a resume; it's a funnel.** Your profile must be optimized to capture leads, not just display your work history.
 *   **Content builds authority, DMs build pipelines.** You need a dual approach of high-value posts and strategic direct messaging to succeed.
-*   **Move connections off the platform.** The goal of a LinkedIn funnel for career coaches is to get prospects onto your email list and calendar ASAP. See our [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
-*   **Funnels must convert.** If you are getting profile views but no booked calls, your funnel is leaking. Read [/learn/why-funnel-leaking](/learn/why-funnel-leaking) to fix it.
+*   **Move connections off the platform.** The goal of a LinkedIn funnel for career coaches is to get prospects onto your email list and calendar ASAP. See our [coaching funnel template](/learn/coaching-funnel-template).
+*   **Funnels must convert.** If you are getting profile views but no booked calls, your funnel is leaking. Read [why funnel leaking](/learn/why-funnel-leaking) to fix it.
 
 ---
 
@@ -28,7 +29,7 @@ A successful LinkedIn strategy moves a prospect through four distinct stages:
 3.  **Desire (The Lead Magnet):** They leave LinkedIn to consume your specialized content.
 4.  **Action (The Call):** They book a [discovery call](/learn/coaching-discovery-call-script) to discuss working with you.
 
-If any of these stages are broken, the entire system fails. This is a common issue discussed in depth in our guide on [/learn/why-funnel-leaking](/learn/why-funnel-leaking).
+If any of these stages are broken, the entire system fails. This is a common issue discussed in depth in our guide on [why funnel leaking](/learn/why-funnel-leaking).
 
 ## Stage 1: Awareness (Traffic Generation)
 
@@ -38,7 +39,7 @@ You cannot build a funnel without traffic. On LinkedIn, you generate traffic thr
 
 Your ideal clients are scrolling LinkedIn looking for solutions to their career stagnation, toxic bosses, or interview anxiety. Your content must position you as the definitive expert who can solve these exact problems.
 
-*   **Case Studies:** "How I helped a Mid-Level Manager land a VP role and a 40% raise in 90 days." (These justify your high prices; learn more about pricing psychology in [/learn/cpa-high-ticket](/learn/cpa-high-ticket)).
+*   **Case Studies:** "How I helped a Mid-Level Manager land a VP role and a 40% raise in 90 days." (These justify your high prices; learn more about pricing psychology in [cpa high ticket](/learn/cpa-high-ticket)).
 *   **Contrarian Advice:** Challenge conventional career wisdom (e.g., "Why tweaking your resume is a waste of time").
 *   **Actionable Frameworks:** Give away 90% of your knowledge for free. People pay for implementation, not just information.
 
@@ -46,7 +47,7 @@ Your ideal clients are scrolling LinkedIn looking for solutions to their career 
 
 Content takes time to gain traction. To generate leads immediately, you must employ strategic outbound outreach. Do not use automated software that sends generic "I see we have mutual connections" messages.
 
-Identify your exact target audience (e.g., "Software Engineers in Seattle with 5+ years experience") and send highly personalized connection requests. For a masterclass on this, read our dedicated guide on [/learn/scaling-linkedin](/learn/scaling-linkedin).
+Identify your exact target audience (e.g., "Software Engineers in Seattle with 5+ years experience") and send highly personalized connection requests. For a masterclass on this, read our dedicated guide on [scaling linkedin](/learn/scaling-linkedin).
 
 ## Stage 2: Interest (Profile Optimization)
 
@@ -70,23 +71,23 @@ You need a reason for them to click the link in your Featured section. Offer a h
 *   *The 30-60-90 Day Plan for New Directors*
 *   *The Salary Negotiation Cheat Sheet*
 
-When they click the link, they should land on a highly optimized opt-in page. You can review some excellent [/learn/coaching-landing-page-examples](/learn/coaching-landing-page-examples) to see how this should look.
+When they click the link, they should land on a highly optimized opt-in page. You can review some excellent [coaching landing page examples](/learn/coaching-landing-page-examples) to see how this should look.
 
 ### The Nurture Sequence
 
-Once they hand over their email address, they enter your automated [/learn/coaching-email-nurture-sequence](/learn/coaching-email-nurture-sequence). This sequence bridges the gap between downloading a free PDF and booking a high-ticket discovery call. It should deliver immense value, share client success stories, and consistently invite them to speak with you directly.
+Once they hand over their email address, they enter your automated [coaching email nurture sequence](/learn/coaching-email-nurture-sequence). This sequence bridges the gap between downloading a free PDF and booking a high-ticket discovery call. It should deliver immense value, share client success stories, and consistently invite them to speak with you directly.
 
 ## Stage 4: Action (The Discovery Call)
 
 The ultimate goal of the LinkedIn funnel for career coaches is a booked appointment on your calendar. By the time a prospect books a call, they should have consumed your content, read your optimized profile, downloaded your lead magnet, and received several nurturing emails.
 
-They are no longer a cold lead; they are a warm prospect who understands your value. This drastically increases your close rate. To ensure you navigate this final step perfectly, utilize a proven [/learn/coaching-discovery-call-script](/learn/coaching-discovery-call-script).
+They are no longer a cold lead; they are a warm prospect who understands your value. This drastically increases your close rate. To ensure you navigate this final step perfectly, utilize a proven [coaching discovery call script](/learn/coaching-discovery-call-script).
 
 ## Avoiding the "Retainer Trap"
 
 Building and managing this entire ecosystem, content, outreach, lead magnets, landing pages, and email sequences, is a massive undertaking. Many career coaches outsource this to LinkedIn lead generation agencies.
 
-Be incredibly careful. Most of these agencies operate on a retainer model, charging thousands of dollars a month just to run automated, spammy outreach bots that can get your LinkedIn account banned. We strongly advise reading [/learn/retainer-vs-performance](/learn/retainer-vs-performance) before hiring any agency.
+Be incredibly careful. Most of these agencies operate on a retainer model, charging thousands of dollars a month just to run automated, spammy outreach bots that can get your LinkedIn account banned. We strongly advise reading [retainer vs performance](/learn/retainer-vs-performance) before hiring any agency.
 
 ## Stop Networking, Start Funneling
 

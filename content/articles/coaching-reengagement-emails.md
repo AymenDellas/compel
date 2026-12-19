@@ -1,12 +1,14 @@
 ---
-title: "Re-Engagement Emails for Coaches: Win Back Cold Subscribers"
+title: "How to reconnect with inactive coaching subscribers"
 date: "2026-06-05"
-excerpt: "Is your email list dying? Learn how to use a strategic re-engagement campaign to wake up cold leads and scrub dead weight from your list."
+updated: "2026-12-19"
+excerpt: "Offer a clear choice about future messages. Remove anyone who opted out before sending a reintroduction."
+related: ["coaching-email-segmentation","coaching-newsletter-strategy","coaching-email-subject-lines"]
 ---
 
 ## TL;DR: Waking Up the Dead
 
-- **The Problem:** Over time, 20-30% of your email list will go "cold" (they stop opening or clicking your emails). This hurts your deliverability and artificially inflates your software costs.
+- **Changing interests.** Readers who once needed your advice may have resolved the issue.
 - **The Solution:** A 4-part automated Re-Engagement (or "Win-Back") Sequence designed to force a reaction from unengaged subscribers.
 - **The Strategy:** Use curiosity, extreme value, and the threat of removal to get them to click a link and prove they are still alive.
 - **The Ultimate Goal:** It is a win-win. You either reactivate a warm lead, or you delete a cold lead. Both outcomes improve the health of your funnel.

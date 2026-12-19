@@ -1,8 +1,9 @@
 ---
-title: "Scaling Your Coaching Business Past Six Figures: The Operational Playbook"
+title: "Growing a coaching practice beyond a full calendar"
 date: "2026-05-19"
 updated: 2026-09-24
-excerpt: "Hitting six figures requires hustle; scaling past it requires systems. Discover the exact operational playbook for scaling your coaching business to multiple six and seven figures."
+excerpt: "Count the hours each engagement needs outside sessions. Compare the time you can free up with the support your clients actually use."
+related: ["business-coaching-scaling","coaching-group-vs-one-on-one","coaching-business-automation"]
 ---
 
 ## TL;DR: Key Takeaways on Scaling Your Coaching Business

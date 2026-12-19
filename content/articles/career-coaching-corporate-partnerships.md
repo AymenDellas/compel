@@ -1,7 +1,9 @@
 ---
-title: "Corporate Partnerships for Career Coaches: Land B2B Deals"
+title: "How career coaches work with employers"
 date: "2026-05-27"
-excerpt: "Unlock massive revenue through corporate partnerships for career coaches. Learn how to land lucrative B2B contracts and scale your coaching practice."
+updated: "2026-12-19"
+excerpt: "Give the HR buyer a clear scope for the engagement. Tell employees which updates their employer will receive before they enrol."
+related: ["executive-coaching-corporate-clients","career-coaching-group-program","qualify-coaching-prospects"]
 ---
 
 ## TL;DR: Key Takeaways
@@ -9,7 +11,7 @@ excerpt: "Unlock massive revenue through corporate partnerships for career coach
 *   **B2B beats B2C for scale.** Corporate partnerships offer larger contracts, higher retention, and more predictable revenue than individual client acquisition.
 *   **Companies have the budget.** Organizations are desperate to retain top talent and will pay premium rates for expert [/coaches/career-coaching](/coaches/career-coaching) and [/coaches/executive-coaching](/coaches/executive-coaching).
 *   **Pitch the ROI, not the coaching.** HR directors don't buy coaching; they buy increased retention, higher productivity, and leadership development.
-*   **LinkedIn is your B2B engine.** You must build a robust LinkedIn funnel to connect with decision-makers. Read [/learn/scaling-linkedin](/learn/scaling-linkedin).
+*   **LinkedIn is your B2B engine.** You must build a robust LinkedIn funnel to connect with decision-makers. Read [scaling linkedin](/learn/scaling-linkedin).
 
 ---
 
@@ -27,7 +29,7 @@ In the B2C world, you spend a significant amount of time convincing an individua
 
 ### Budgets vs. Personal Savings
 
-When you sell to a corporation, you are tapping into a pre-allocated budget. HR directors and L&D managers are literally *mandated* to spend money on employee development. Your job is not to convince them to spend money; it is to convince them that your coaching program is the best vehicle for that spend. This radically alters the Cost Per Acquisition (CPA) math. Check out [/learn/cpa-high-ticket](/learn/cpa-high-ticket) to understand why B2B contracts are so mathematically advantageous.
+When you sell to a corporation, you are tapping into a pre-allocated budget. HR directors and L&D managers are literally *mandated* to spend money on employee development. Your job is not to convince them to spend money; it is to convince them that your coaching program is the best vehicle for that spend. This radically alters the Cost Per Acquisition (CPA) math. Check out [cpa high ticket](/learn/cpa-high-ticket) to understand why B2B contracts are so mathematically advantageous.
 
 ### Scale and Predictability
 
@@ -60,11 +62,11 @@ Corporate decision-makers will not buy a $50,000 coaching package from a generic
 
 ### The Corporate Landing Page
 
-You must have a dedicated landing page specifically for corporate clients. Do not mix your B2C and B2B messaging. This page must highlight ROI, case studies of organizational impact, and clear metrics. If your current pages aren't converting, read [/learn/why-funnel-leaking](/learn/why-funnel-leaking) and review some [/learn/coaching-landing-page-examples](/learn/coaching-landing-page-examples) for B2B inspiration.
+You must have a dedicated landing page specifically for corporate clients. Do not mix your B2C and B2B messaging. This page must highlight ROI, case studies of organizational impact, and clear metrics. If your current pages aren't converting, read [why funnel leaking](/learn/why-funnel-leaking) and review some [coaching landing page examples](/learn/coaching-landing-page-examples) for B2B inspiration.
 
 ### The B2B Lead Magnet
 
-HR professionals and L&D directors are hungry for data and frameworks. Offer a high-value whitepaper, such as "The 2026 Guide to Retaining Millennial Talent Through Micro-Coaching" or a "Leadership Readiness Assessment Toolkit." This pulls them into your [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
+HR professionals and L&D directors are hungry for data and frameworks. Offer a high-value whitepaper, such as "The 2026 Guide to Retaining Millennial Talent Through Micro-Coaching" or a "Leadership Readiness Assessment Toolkit." This pulls them into your [coaching funnel template](/learn/coaching-funnel-template).
 
 ## Step 3: Outbound Prospecting on LinkedIn
 
@@ -80,9 +82,9 @@ Do not pitch the CEO of a Fortune 500 company. Look for titles like:
 
 ### The Outreach Strategy
 
-Your outreach must be highly personalized and value-driven. Do not pitch in the first message. Use a strategy of "Connect, Provide Value, Request a Call." For a comprehensive breakdown of this process, our guide on [/learn/scaling-linkedin](/learn/scaling-linkedin) is essential reading.
+Your outreach must be highly personalized and value-driven. Do not pitch in the first message. Use a strategy of "Connect, Provide Value, Request a Call." For a comprehensive breakdown of this process, our guide on [scaling linkedin](/learn/scaling-linkedin) is essential reading.
 
-Once you connect, move them into an automated [/learn/coaching-email-nurture-sequence](/learn/coaching-email-nurture-sequence) designed specifically to build authority with corporate buyers.
+Once you connect, move them into an automated [coaching email nurture sequence](/learn/coaching-email-nurture-sequence) designed specifically to build authority with corporate buyers.
 
 ## Step 4: Nailing the Corporate [Discovery Call](/learn/coaching-discovery-call-script)
 
@@ -92,11 +94,11 @@ A B2B discovery call is fundamentally different from a B2C call. You are not exp
 
 You must quantify the problem. If they are losing three top executives a year due to burnout, what is the cost of replacing them? (Usually 1.5x to 2x their salary). If your coaching program costs $40,000 but saves them $300,000 in turnover costs, the ROI is undeniable.
 
-Adapt your standard [/learn/coaching-discovery-call-script](/learn/coaching-discovery-call-script) to focus heavily on organizational metrics, KPIs, and bottom-line impact.
+Adapt your standard [coaching discovery call script](/learn/coaching-discovery-call-script) to focus heavily on organizational metrics, KPIs, and bottom-line impact.
 
 ## Step 5: Scaling Your B2B Outreach with the Right Partner
 
-Transitioning to B2B requires a sophisticated approach to outreach and funnel management. Many coaches attempt to hire traditional lead generation agencies that charge $3,000 to $5,000 per month in retainers just to send spammy LinkedIn messages. This rarely works and drains your capital. Read [/learn/retainer-vs-performance](/learn/retainer-vs-performance) to understand why the agency model is broken.
+Transitioning to B2B requires a sophisticated approach to outreach and funnel management. Many coaches attempt to hire traditional lead generation agencies that charge $3,000 to $5,000 per month in retainers just to send spammy LinkedIn messages. This rarely works and drains your capital. Read [retainer vs performance](/learn/retainer-vs-performance) to understand why the agency model is broken.
 
 ## Elevate Your Practice to the Enterprise Level
 

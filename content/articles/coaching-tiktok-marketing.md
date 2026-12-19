@@ -1,8 +1,9 @@
 ---
-title: "TikTok for Coaches: Short-Form Video Strategy for Client Acquisition"
+title: "Short videos that bring coaching questions to TikTok"
 date: "2026-04-27"
 updated: 2026-09-24
-excerpt: "Think TikTok is just for dancing teenagers? Think again. Discover the definitive coaching TikTok strategy to tap into the most powerful organic reach engine on the internet and acquire high-ticket clients."
+excerpt: "Demonstrate one decision in each clip. Give viewers who want the longer explanation a direct path to the relevant example."
+related: ["coaching-video-marketing","coaching-instagram-marketing","coaching-youtube-strategy"]
 ---
 
 ---

@@ -1,8 +1,9 @@
 ---
-title: "Video Marketing for Coaches: Loom, YouTube, and VSL Strategies"
+title: "Using video to explain a coaching offer"
 date: "2026-05-06"
 updated: 2026-09-24
-excerpt: "Text is ignored; video builds trust. Discover the ultimate coaching video marketing strategy, leveraging asynchronous Looms, long-form YouTube content, and high-converting VSLs to dominate your niche."
+excerpt: "Record the part of your explanation that is easier to hear than read. Keep the booking link available to people who skip the video."
+related: ["vsl-funnel-for-coaches","coaching-youtube-strategy","coaching-landing-page-best-practices"]
 ---
 
 ---

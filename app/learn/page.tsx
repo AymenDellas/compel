@@ -4,11 +4,11 @@ import Footer from '@/components/Footer';
 import { getAllArticles } from '@/lib/markdown';
 
 export const metadata: Metadata = {
-  title: 'Coaching Website and Discovery Call Guides | Compel',
+  title: 'How to Get Coaching Clients and Book More Discovery Calls | Compel',
   description: 'See examples of coaching websites and booking pages. Use Compel’s free calculator to find where enquiries stop turning into discovery calls.',
   alternates: { canonical: 'https://getcompel.co/learn' },
   openGraph: {
-    title: 'The Journal | Compel',
+    title: 'Coaching guides and original research | Compel',
     description: 'Practical thinking about the experience between interest and a coaching conversation.',
     url: 'https://getcompel.co/learn',
     type: 'website',
@@ -17,10 +17,10 @@ export const metadata: Metadata = {
 };
 
 const startingPoints = [
-  'executive-coaching-discovery-call-length',
-  'coaching-booking-page-best-practices',
-  'coaching-landing-page-examples',
-  'coaching-website-conversion-rate',
+  'how-to-get-coaching-clients-online',
+  'increase-coaching-discovery-calls',
+  'coaching-funnel-template',
+  'vsl-funnel-for-coaches',
 ];
 
 export default function LearnPage() {
@@ -48,18 +48,16 @@ export default function LearnPage() {
         </nav>
         <header className="public-intro">
           <p className="small-label">The journal</p>
-          <h1>From a coaching website<br /><em>to a booked discovery call</em></h1>
+          <h1>How to get coaching clients<br /><em>and book more calls</em></h1>
           <p>
-            Follow a referral from the link they open to the invitation in their inbox. Use the examples below to decide what to change on your own site.
+            Start with the part of your practice that needs attention. Find a first client, improve a booking page or follow up after a conversation.
           </p>
         </header>
 
-        <Link href="/tools/coaching-funnel-calculator" className="mb-16 block rounded-2xl border border-accent/40 bg-accent/10 p-6 transition-colors hover:border-accent sm:p-8">
-          <span className="font-mono text-xs uppercase tracking-[0.2em] text-accent">Free interactive tool</span>
-          <h2 className="mt-3 text-2xl font-semibold">Find the leaks in your coaching funnel</h2>
-          <p className="mt-3 max-w-2xl text-neutral-300">Enter your own visitor, lead, and booking numbers to calculate each conversion rate and see where to investigate next.</p>
-          <span className="mt-4 inline-block font-semibold text-accent">Use the funnel calculator →</span>
-        </Link>
+        <div className="guide-tools">
+          <Link href="/tools/discovery-call-calculator"><span>Direct bookings</span><strong>How many people leave your calendar?</strong>Check calendar opens against confirmed calls →</Link>
+          <Link href="/tools/coaching-funnel-calculator"><span>Applications</span><strong>Where do enquiries stop?</strong>Compare visits, applications and sales →</Link>
+        </div>
 
         <section aria-labelledby="start-here" className="mb-20">
           <h2 id="start-here" className="mb-6 text-2xl font-semibold">Start here</h2>
@@ -72,6 +70,13 @@ export default function LearnPage() {
               </Link>
             ))}
           </div>
+        </section>
+
+        <section className="study-links" aria-labelledby="field-notes">
+          <h2 id="field-notes">Original research and case studies</h2>
+          <Link href="/learn/discovery-call-length-and-cost">What 11 coaching pages reveal about call length and cost</Link>
+          <Link href="/learn/executive-coaching-discovery-call-length">How long is a discovery call? Our 22-page UK review</Link>
+          <Link href="/learn/compel-application-redesign">Why we added a field to Compel’s own application</Link>
         </section>
 
         <section aria-labelledby="all-guides">

@@ -1,8 +1,9 @@
 ---
-title: "What to Agree Before a Coaching Website Rebuild"
+title: "What to agree before a coaching website rebuild"
 date: "2026-06-25"
 updated: "2026-11-16"
-excerpt: "Clarify the scope, responsibilities, evidence and commercial terms before starting work on your coaching website."
+excerpt: "Keep a record of your starting numbers and who will own the finished pages. Agree on what counts as a qualified booking before work starts."
+related: ["retainer-vs-performance","coaching-website-conversion-rate","coaching-landing-page-best-practices"]
 ---
 
 A coaching website rebuild works best when both sides understand what is being improved and why. Before choosing a studio, look beyond the headline promise and ask how the proposed work fits your business.

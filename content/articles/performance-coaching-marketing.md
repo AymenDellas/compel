@@ -1,16 +1,17 @@
 ---
-title: "Marketing for Performance Coaches: Reach Athletes, Executives, and High-Performers"
+title: "How performance coaches explain their work"
 date: "2026-06-08"
-updated: 2026-09-24
-excerpt: "Dominate the high-end market. Discover the definitive guide to marketing for performance coaches and attract elite athletes, founders, and executives."
+updated: "2026-12-19"
+excerpt: "Choose an observable behaviour the client wants to improve under pressure. Show how you would review it together after the event."
+related: ["executive-coaching-brand-positioning","coaching-landing-page-best-practices","executive-coaching-roi"]
 ---
 
 ## TL;DR: Key Takeaways
 
 *   **High-performers buy speed and optimization.** They don't want "life coaching"; they want measurable improvements in output, recovery, and focus.
 *   **Your authority is everything.** Elite clients must respect your track record. Content must be highly technical, data-driven, and authoritative.
-*   **Referrals aren't enough for scale.** Even the best performance coaches need a predictable lead generation funnel. See our [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
-*   **LinkedIn is the battlefield for executives.** If your target is business performance, you must master the strategies in [/learn/scaling-linkedin](/learn/scaling-linkedin).
+*   **Referrals aren't enough for scale.** Even the best performance coaches need a predictable lead generation funnel. See our [coaching funnel template](/learn/coaching-funnel-template).
+*   **LinkedIn is the battlefield for executives.** If your target is business performance, you must master the strategies in [scaling linkedin](/learn/scaling-linkedin).
 
 ---
 
@@ -30,7 +31,7 @@ At the elite level, the difference between winning and losing is often a 1% marg
 *   **Instead of:** "I help you feel more balanced and less stressed."
 *   **Say:** "I optimize executive nervous systems to eliminate decision-fatigue and increase deep-work capacity by 40%."
 
-Notice the difference? The latter is highly specific, data-driven, and promises a tangible edge. This positioning allows you to charge premium prices. To understand the mathematics of acquiring high-ticket clients, review our guide on [/learn/cpa-high-ticket](/learn/cpa-high-ticket).
+Notice the difference? The latter is highly specific, data-driven, and promises a tangible edge. This positioning allows you to charge premium prices. To understand the mathematics of acquiring high-ticket clients, review our guide on [cpa high ticket](/learn/cpa-high-ticket).
 
 ## Strategy 1: Authority and "Proof of Work" Content
 
@@ -40,7 +41,7 @@ Elite clients will aggressively research you before ever reaching out. If your o
 
 Your content must demonstrate deep technical expertise. If you work with athletes, break down the biomechanics of a specific movement or the latest data on sleep latency. If you work with founders, analyze the cognitive load of rapid scaling.
 
-Publish detailed case studies outlining the specific protocols you used to achieve a result. This builds undeniable authority. This content is highly effective on LinkedIn (for executives and founders, see [/learn/scaling-linkedin](/learn/scaling-linkedin)) or YouTube and Twitter (for athletic performance).
+Publish detailed case studies outlining the specific protocols you used to achieve a result. This builds undeniable authority. This content is highly effective on LinkedIn (for executives and founders, see [scaling linkedin](/learn/scaling-linkedin)) or YouTube and Twitter (for athletic performance).
 
 ## Strategy 2: The "Frictionless" High-Ticket Funnel
 
@@ -53,11 +54,11 @@ The best funnel architecture for performance coaching is an Application Funnel.
 2.  **The VSL (Video Sales Letter):** A short, dense, high-production-value video that explains your unique methodology (e.g., "The Flow State Protocol"). 
 3.  **The Application:** A rigorous questionnaire that asks hard questions about their current metrics, their bottlenecks, and their financial readiness.
 
-This structure creates exclusivity. High-performers want to be vetted; it signals that your program is elite. You can review the architecture of this in our [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
+This structure creates exclusivity. High-performers want to be vetted; it signals that your program is elite. You can review the architecture of this in our [coaching funnel template](/learn/coaching-funnel-template).
 
 ### Optimizing for Conversion
 
-If elite prospects are visiting your landing page but bouncing, your messaging is likely off, or your page lacks credibility. Diagnosing this is critical. Read [/learn/why-funnel-leaking](/learn/why-funnel-leaking) and compare your assets to proven [/learn/coaching-landing-page-examples](/learn/coaching-landing-page-examples).
+If elite prospects are visiting your landing page but bouncing, your messaging is likely off, or your page lacks credibility. Diagnosing this is critical. Read [why funnel leaking](/learn/why-funnel-leaking) and compare your assets to proven [coaching landing page examples](/learn/coaching-landing-page-examples).
 
 ## Strategy 3: Strategic B2B Partnerships
 
@@ -73,13 +74,13 @@ Develop a specialized presentation or mini-workshop and use outbound strategies 
 
 When an elite performer gets on a discovery call, they will test you. They want to know if you are operating at their level.
 
-You must control the frame of the conversation. Do not be overly deferential just because they are famous or wealthy. You are the expert in human performance. Ask incisive questions that highlight the gaps in their current protocols. A highly structured [/learn/coaching-discovery-call-script](/learn/coaching-discovery-call-script) is essential to maintain authority and guide them toward the close.
+You must control the frame of the conversation. Do not be overly deferential just because they are famous or wealthy. You are the expert in human performance. Ask incisive questions that highlight the gaps in their current protocols. A highly structured [coaching discovery call script](/learn/coaching-discovery-call-script) is essential to maintain authority and guide them toward the close.
 
 ## Navigating Marketing Partnerships
 
 Because performance coaches operate in such a niche, high-ticket space, traditional marketing agencies rarely understand how to position them. Agencies often apply generic lead generation tactics that severely damage the coach's premium brand. Furthermore, these agencies usually demand massive monthly retainers.
 
-We highly recommend reviewing our analysis of [/learn/retainer-vs-performance](/learn/retainer-vs-performance) before outsourcing your marketing.
+We highly recommend reviewing our analysis of [retainer vs performance](/learn/retainer-vs-performance) before outsourcing your marketing.
 
 ## Build Your Elite Acquisition Engine
 

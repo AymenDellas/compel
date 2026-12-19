@@ -1,8 +1,9 @@
 ---
-title: "Thought Leadership for Executive Coaches: Build Authority That Attracts Inbound"
+title: "Writing for executives who might need coaching"
 date: "2026-05-29"
 updated: 2026-09-24
-excerpt: "Stop chasing clients. Discover how to build authentic thought leadership for executive coaches. Learn the frameworks to create magnetic content that positions you as the ultimate industry authority."
+excerpt: "Show how two leaders could make different choices in the same situation. Explain which detail would change your advice."
+related: ["executive-coaching-linkedin-strategy","executive-coaching-brand-positioning","coaching-thought-leadership"]
 ---
 
 ## Key Takeaways

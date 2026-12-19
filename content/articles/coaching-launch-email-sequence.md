@@ -1,7 +1,8 @@
 ---
-title: "Coaching Program Launch [Email Sequence](/learn/coaching-email-nurture-sequence): Fill Your Next Cohort Fast"
+title: "Emails for a coaching programme launch"
 date: "2026-06-03"
-excerpt: "Launching a new group coaching program or mastermind? Use this exact 10-day email sequence to generate hype, shatter objections, and sell out your next cohort."
+excerpt: "Work backwards from the real enrolment date. Tell a reader who has already applied when they’ll hear from you."
+related: ["coaching-email-nurture-sequence","coaching-email-subject-lines","coaching-challenge-funnel"]
 ---
 
 ## TL;DR: The Blueprint for a Sold-Out Coaching Launch

@@ -1,8 +1,9 @@
 ---
-title: "What a Coaching Landing Page Needs to Make Clear"
+title: "What belongs on a coaching landing page"
 date: "2026-06-03"
 updated: "2026-11-16"
-excerpt: "A considered review of your coaching offer, service routes, credibility and next step, without treating every practice as the same business."
+excerpt: "Show one situation the reader might bring to a call. Place the next step where they can see what accepting the invitation involves."
+related: ["coaching-landing-page-examples","coaching-page-copywriting","coaching-booking-page-best-practices"]
 ---
 
 A person visiting your coaching website may already be interested. They might have heard you speak, read your newsletter or received your name from someone they trust. Your page needs to help them understand whether working with you is relevant.

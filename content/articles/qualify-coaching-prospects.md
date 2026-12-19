@@ -1,8 +1,9 @@
 ---
-title: "How to Qualify Coaching Prospects Before They Ever Get on Your Calendar"
+title: "How to qualify coaching enquiries before a call"
 date: "2026-06-22"
 updated: 2026-09-24
-excerpt: "Tired of taking discovery calls with broke or uncommitted leads? Learn how to qualify coaching prospects automatically using advanced application funnels and screening systems."
+excerpt: "Ask what the prospect is trying to decide. Add another question only when it changes how you would handle the conversation."
+related: ["coaching-application-funnel","coaching-discovery-call-questions","coaching-booking-page-best-practices"]
 ---
 
 **TL;DR / Key Takeaways:**

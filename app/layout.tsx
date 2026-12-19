@@ -3,6 +3,7 @@ import localFont from 'next/font/local';
 import { hero } from '@/content/home';
 import './globals.css';
 import './studio.css';
+import './resources.css';
 import './landing.css';
 
 const manrope = localFont({ src: './fonts/Manrope-Variable.ttf', variable: '--font-manrope', weight: '200 800', display: 'swap' });

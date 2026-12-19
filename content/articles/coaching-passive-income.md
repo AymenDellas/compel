@@ -1,8 +1,9 @@
 ---
-title: "Passive Income for Coaches: Digital Products, Courses, and Membership Sites"
+title: "Selling self-paced resources alongside coaching"
 date: "2026-05-22"
 updated: 2026-09-24
-excerpt: "Unlock true financial freedom by building passive income for coaches. Learn how to launch profitable digital courses, membership sites, and digital products that sell while you sleep."
+excerpt: "Track support requests as well as purchases. A resource that needs personal feedback on every exercise changes the economics of the offer."
+related: ["coaching-revenue-streams","life-coach-online-program","tripwire-funnel-coaching"]
 ---
 
 ## TL;DR: Key Takeaways on Passive Income for Coaches

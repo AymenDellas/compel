@@ -1,58 +1,49 @@
 ---
-title: "A Practical Template for Your Coaching Enquiry Journey"
+title: "A sales funnel for coaches, from referral to paid work"
 date: "2026-05-02"
-updated: "2026-11-16"
-excerpt: "Map the experience from existing interest to a qualified conversation, then decide what each step needs to do."
+updated: "2026-12-19"
+excerpt: "Start with one real introduction. Give the prospect a relevant page and a clear way to talk, then add reminders where you see missed steps."
+related: ["how-to-get-coaching-clients-online","increase-coaching-discovery-calls","coaching-sales-funnel-stages"]
 ---
 
-Someone hears about your coaching through a referral, a LinkedIn post or a speaking engagement. They visit your website to find out more. What happens next?
+A coaching sales funnel is the route from hearing about a coach to deciding whether to hire them. For someone who already knows your work, one email and a conversation can cover most of it.
 
-This template helps you map that experience. It is a starting point for review, rather than a rule that every coaching business needs the same funnel.
+## When a simple introduction is enough
 
-## Start with the interest you already have
+Say a former client introduces you to a founder whose team keeps asking for approval. The founder replies with an example. You agree on a time, talk through the decision and email the scope of the work they asked about. You can manage that exchange by hand while you’re learning what potential clients need.
 
-Write down where people discover your work and which page they reach. Different sources can bring different levels of context. A personal referral may arrive knowing your name and offer. Someone reading an article may need more explanation.
+A separate landing page becomes useful when the same question keeps coming up before anyone will book. A reminder earns its place when people struggle to find the meeting details. You can add each piece when you have a reason to use it.
 
-Where possible, look at actual enquiries and ask new clients how they found you. Note where you have evidence and where you are making an assumption.
+## A referral template you can adapt
 
-## The landing page: help someone recognise the fit
+**The introduction**
 
-Your page should make it reasonably easy to answer:
+> I thought of you when you mentioned how many quotes still need your approval. Here’s the coach I mentioned. This page explains how she works with owners on handing decisions back to their teams.
 
-- Who is this coaching for?
-- What situations or decisions does it help with?
-- Which service is relevant to me?
-- What does working together involve?
-- Why should I trust this coach?
-- What is the appropriate next step?
+**The page the founder opens**
 
-For a single-offer practice, a focused page may be enough. For a coach serving individual leaders and organisations, separate routes can make the offer clearer. Relevant navigation can help visitors find what they need.
+> Your team has priced the job. The quote is sitting in your inbox because nobody’s sure who can approve it. Bring a recent example and we’ll look at where the decision came back to you.
 
-## The enquiry or booking: explain the next step
+**The invitation**
 
-Choose a next step that fits your work. It might be a short enquiry, an asynchronous fit check or a consultation booking.
+> Choose a time to discuss one decision. We’ll talk through what you’ve tried and decide together whether a coaching engagement makes sense.
 
-Explain who it is for, what information you need and what happens afterwards. Only ask questions that help you understand the person or prepare for the conversation. If you use scheduling software, check the experience on a phone as well as a desktop.
+Add your actual meeting length and fee, if any. Give a visitor a way to reply when none of your available times work.
 
-## The follow-up: continue the context
+**The follow-up**
 
-A confirmation should make it clear that the request or booking was received. Where useful, include preparation, meeting details, a reminder and a way to reschedule.
+> You wanted to review the scope with your co-founder. I’ve included what each of you would need to bring to the first session. Would it help to talk through the split in responsibilities together?
 
-If someone needs more time, any follow-up should have a relevant purpose. Avoid sending a long sequence simply because the software allows it.
+Use this version only if the caller raised that point. Otherwise use the next step you actually agreed on.
 
-## Put the steps on one page
+## Where to add screening
 
-Use a simple table for your review:
+If the calls are useful, keep the current form. If you often discover during the call that somebody wanted a different service, ask the question that would have revealed that sooner. For example, a coach who works directly with founders could ask who would be attending.
 
-| Step | What the visitor needs | What to inspect |
-|---|---|---|
-| Arrival | Recognition and context | Source, first headline, relevant service |
-| Evaluation | Understanding and confidence | Offer explanation, approved evidence, practical details |
-| Enquiry | A clear, appropriate next step | Invitation, questions, scheduling or contact process |
-| Preparation | Reassurance and useful context | Confirmation, preparation and reminders |
+For company-funded work, [separate the sponsor’s enquiry from the leader’s booking](/coaches/executive-coaching). The person approving the engagement may need to talk first.
 
-## Review what you can observe
+## Decide what to improve
 
-Use counts from the same period and source when comparing visits, enquiries and bookings. Consider the quality of conversations as well as their number. Small samples can be noisy, so combine the numbers with direct feedback.
+Write down last month’s introductions. Mark which people booked, attended and ultimately hired you. Leave pending decisions open. If several people reached the same step and stopped, read those exchanges before adding software.
 
-The [coaching funnel calculator](/tools/coaching-funnel-calculator) can help calculate rates from your own figures. It does not apply a generic benchmark or predict results.
+[Measure your current funnel](/tools/coaching-funnel-calculator) or [see which steps Compel can manage for you](/coaching-funnels).

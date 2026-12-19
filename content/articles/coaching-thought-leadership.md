@@ -1,8 +1,9 @@
 ---
-title: "Thought Leadership for Coaches: Position Yourself as the Industry Expert"
+title: "How coaches can publish a useful point of view"
 date: "2026-05-09"
 updated: 2026-09-24
-excerpt: "Stop competing on price and start competing on authority. Discover the ultimate coaching thought leadership strategy to elevate your positioning, command premium fees, and become the undisputed expert in your niche."
+excerpt: "Pick advice you would give one client but question for another. Explain the difference with an example that protects both people’s privacy."
+related: ["executive-coaching-thought-leadership","coaching-blog-seo-strategy","coaching-content-marketing-strategy"]
 ---
 
 ---

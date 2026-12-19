@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
+import { entryHeaders, entry } from '@/lib/search-entry';
 import Link from 'next/link';
 import { ArrowUpRight, LoaderCircle } from 'lucide-react';
 
@@ -21,7 +22,10 @@ export function WebsiteReviewForm({ compact = false }: { compact?: boolean }) {
   function trackReview(event: 'review_start' | 'generate_lead') {
     // Keep submitted URLs, query parameters and contact details out of analytics.
     try {
+      const context = entry();
       window.gtag?.('event', event, {
+        entry_page: context?.path,
+        entry_channel: context?.channel,
         lead_source: 'funnel_review',
         review_page: window.location.pathname,
         form_variant: compact ? 'compact' : 'full',
@@ -42,7 +46,7 @@ export function WebsiteReviewForm({ compact = false }: { compact?: boolean }) {
     try {
       const response = await fetch('/api/leads', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', ...entryHeaders() },
         body: JSON.stringify({ url: website, source: 'funnel-review' }),
       });
 

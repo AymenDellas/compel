@@ -1,12 +1,14 @@
 ---
-title: "Coaching Welcome [Email Sequence](/learn/coaching-email-nurture-sequence): First Impressions That Convert"
+title: "A welcome email sequence for new coaching subscribers"
 date: "2026-05-24"
-excerpt: "Your welcome sequence sets the tone for your entire coaching relationship. Learn how to write onboarding emails that turn new subscribers into high-paying clients."
+updated: "2026-12-19"
+excerpt: "Deliver the resource in the first email. Build the next message around the question a reader might have after trying it."
+related: ["coaching-email-subject-lines","coaching-email-nurture-sequence","coaching-email-segmentation"]
 ---
 
 ## TL;DR: Designing the Perfect Coaching Welcome Email Sequence
 
-- **The Opportunity:** Welcome emails boast the highest open rates (often 60-80%) of any campaign. If you aren't optimizing this critical window, you are leaving high-ticket clients on the table.
+- **The first message.** Deliver what the reader came for before inviting them to do anything else.
 - **The Core Purpose:** A welcome sequence isn't just about saying "hello." It's about establishing your authority, building an emotional connection, and defining the rules of engagement.
 - **The 5-Part Sequence:** 
   1. The Red Carpet Delivery

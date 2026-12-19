@@ -1,8 +1,9 @@
 ---
-title: "Coaching booking pages: what to put beside the calendar"
+title: "What to put on a coaching booking page"
 date: "2026-06-07"
 updated: "2026-12-19"
-excerpt: "Use this short checklist to explain your first call, ask useful questions and catch scheduling problems on mobile."
+excerpt: "Place the length of the call next to the invitation. Explain who will join and what happens after the visitor chooses a time."
+related: ["executive-coaching-discovery-call-length","coaching-abandoned-booking-emails","increase-coaching-discovery-calls"]
 ---
 
 Before someone picks a time, show **who they’ll speak with, how long the call lasts and what they can decide by the end**. If there’s a fee, state it before the visitor starts entering details.

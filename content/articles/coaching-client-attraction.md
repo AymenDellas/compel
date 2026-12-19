@@ -1,8 +1,9 @@
 ---
-title: "Client Attraction for Coaches: The Psychology Behind Why People Buy Coaching"
+title: "How prospective clients decide whether coaching fits"
 date: "2026-06-02"
 updated: 2026-09-24
-excerpt: "Stop selling your credentials and start selling the transformation. Understand the deep psychological triggers of coaching client attraction to effortlessly book more discovery calls."
+excerpt: "Read your offer through the eyes of someone comparing two coaches. A concrete first-session example can make the difference easier to see."
+related: ["coaching-landing-page-examples","coaching-page-copywriting","how-to-get-coaching-clients-online"]
 ---
 
 If you are struggling to attract high-paying clients to your coaching business, it is rarely a problem with your coaching skills. You likely have the certifications, the experience, and the genuine desire to help people.

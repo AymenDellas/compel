@@ -1,8 +1,9 @@
 ---
-title: "Brand Positioning for Executive Coaches: Stand Out in a Crowded Market"
+title: "Positioning an executive coaching practice"
 date: "2026-06-02"
 updated: 2026-09-24
-excerpt: "Stop blending in. Master executive coaching brand positioning to differentiate your practice, command premium fees, and effortlessly attract high-intent C-suite clients."
+excerpt: "Describe the leadership transition that prompts a referral. Make it easy for an HR partner to explain why the meeting would be useful."
+related: ["executive-coaching-lead-generation","executive-coaching-corporate-clients","executive-coaching-thought-leadership"]
 ---
 
 ## Key Takeaways

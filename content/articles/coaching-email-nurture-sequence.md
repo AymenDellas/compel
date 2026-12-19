@@ -1,8 +1,9 @@
 ---
-title: "Coaching Email Nurture Sequence: The 7-Email Framework That Books Calls"
+title: "A coaching email sequence that leads to a conversation"
 date: "2026-05-22"
 updated: 2026-09-24
-excerpt: "Stop letting leads go cold. Discover the exact 7-email coaching nurture sequence that turns skeptical prospects into booked discovery calls without being pushy."
+excerpt: "Use each email to resolve one reason a reader might hesitate. Take confirmed callers out of the invitation sequence."
+related: ["coaching-email-subject-lines","coaching-welcome-email-sequence","coaching-email-segmentation"]
 ---
 
 ## TL;DR: The Coaching Email Nurture Sequence That Converts

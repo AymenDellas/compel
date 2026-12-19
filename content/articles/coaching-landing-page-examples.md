@@ -1,8 +1,9 @@
 ---
-title: "15 coaching landing page examples and when to use each"
+title: "Coaching landing page examples for different buyers"
 date: "2026-06-01"
 updated: "2026-12-17"
-excerpt: "Compare 15 page ideas, including a worked example for a newly promoted director and a separate invitation for the HR sponsor."
+excerpt: "Compare invitations for a self-funded client and an employer. Each person needs different information before arranging a conversation."
+related: ["coaching-landing-page-best-practices","coaching-headline-formulas","executive-coaching-lead-generation"]
 ---
 
 The page a client forwards to a colleague should make sense without the introduction. Start with a situation the visitor recognises. Give them a first step they can picture taking. The examples below are fictional so you can adapt them to your practice.

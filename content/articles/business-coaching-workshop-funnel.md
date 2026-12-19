@@ -1,8 +1,9 @@
 ---
-title: "Workshop Funnels for Business Coaches: Sell Out Live Events Consistently"
+title: "Turn a coaching workshop into follow-up conversations"
 date: "2026-06-15"
-updated: 2026-09-24
-excerpt: "Live workshops are the ultimate conversion mechanism for high-ticket coaching. Learn the exact workshop funnel architecture to sell out live events and ascend attendees into your core programs."
+updated: "2026-12-19"
+excerpt: "Let owners leave with one decision made. Invite a private conversation about the part they couldn’t resolve in the room."
+related: ["coaching-webinar-funnel","coaching-call-follow-up","business-coaching-client-acquisition"]
 ---
 
 ## The Power of the Business Coaching Workshop Funnel
@@ -17,12 +18,12 @@ But selling out a workshop and, more importantly, converting those attendees int
 
 ## The Economics of the Paid Workshop
 
-Many coaches run free webinars. While free webinars can work, they often attract a low-intent audience (tire-kickers) and suffer from abysmal show rates (often below 20%).
+A paid workshop gives people a reason to consider the value of attending. A free event can work well when the audience is still exploring.
 
 For a true workshop funnel, you should charge a small entry fee, typically between $47 and $297.
 
 Charging for the workshop changes the economics and the psychology of the event completely:
-1. **The Show Rate Skyrockets:** When someone pays $97 for a ticket, they put it on their calendar and they show up. Show rates for paid workshops frequently exceed 80%.
+1. **Attendance.** Compare attendance with your own previous events before attributing a change to the price.
 2. **Buyer Psychology:** A buyer is a buyer. Even if they only spent $97, they have crossed the psychological threshold of giving you their credit card. Ascending a $97 buyer to a $10,000 coaching package is infinitely easier than ascending a free lead.
 3. **The Self-Liquidating Offer (SLO):** This is the magic of the workshop funnel. If it costs you $90 in Facebook ads to sell one $97 ticket, your front-end marketing costs are completely neutralized. You are acquiring highly qualified, paying leads for free. All back-end coaching sales are pure profit.
 
@@ -63,7 +64,7 @@ Drive all attendees to a specific URL to book a "Post-Workshop Strategy Call" wi
 
 ### Phase 4: The Post-Event Follow-Up (The Fortune is in the Follow-Up)
 
-Historically, 50% of your high-ticket sales will happen *at* the event. The other 50% will happen in the 7 days *following* the event.
+Follow up with participants who asked for details and note when they actually decide.
 
 If your funnel stops when the workshop ends, you are leaving hundreds of thousands of dollars on the table. You must trigger a highly aggressive post-event [coaching email nurture sequence](/learn/coaching-email-nurture-sequence).
 

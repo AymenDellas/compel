@@ -6,7 +6,6 @@ import path from 'node:path';
 import Module, { createRequire } from 'node:module';
 import ts from 'typescript';
 
-const require = createRequire(import.meta.url);
 const filename = path.resolve('app/api/leads/route.ts');
 const compiled = ts.transpileModule(fs.readFileSync(filename, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true } }).outputText;
 
@@ -24,11 +23,11 @@ function loadRoute(notion = false, storageError = null) {
       if (storageError) throw storageError;
       return { id: 'test' };
     } };
-  } } : require(id);
+  } } : createRequire(filename)(id);
   mod._compile(compiled, filename);
   if (originalKey === undefined) delete process.env.NOTION_API_KEY; else process.env.NOTION_API_KEY = originalKey;
   if (originalDb === undefined) delete process.env.NOTION_DATABASE_ID; else process.env.NOTION_DATABASE_ID = originalDb;
-  return { post: data => mod.exports.POST(new Request('http://localhost/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })), calls };
+  return { post: (data, headers = {}) => mod.exports.POST(new Request('http://localhost/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(data) })), calls };
 }
 
 const review = { source: 'funnel-review', name: 'Example Coach', email: 'coach@example.com', url: 'https://example.com', offer: 'Executive coaching for founders', context: 'Referrals and LinkedIn; 4 enquiries last month.' };
@@ -150,4 +149,19 @@ test('development saves review context and only approved case study fields in is
     if (originalMode === undefined) delete process.env.NODE_ENV; else process.env.NODE_ENV = originalMode;
     fs.rmSync(directory, { recursive: true, force: true });
   }
+});
+
+test('a valid public route permits a separate, initially unchecked qualification note', async () => {
+  const { post, calls } = loadRoute(true);
+  const headers = { 'x-compel-entry': '/learn/increase-coaching-discovery-calls', 'x-compel-channel': 'google', 'x-vercel-ip-country': 'GB' };
+  assert.equal((await post(application, headers)).status, 201);
+  const note = calls[0].children[0].to_do;
+  assert.equal(note.checked, false);
+  assert.equal(note.rich_text[0].text.content, 'Qualified enquiry · google · GB · /learn/increase-coaching-discovery-calls');
+  for (const bad of [{ 'x-compel-entry': '/watch/secret' }, { 'x-compel-channel': 'pii@example.com' }, { 'x-compel-entry': '/learn?q=private' }]) {
+    await post(application, { ...headers, ...bad });
+    assert.equal(calls.at(-1).children, undefined);
+  }
+  await post({ source: 'funnel-review', url: 'example.com' }, { ...headers, 'x-vercel-ip-country': 'FR' });
+  assert.match(calls.at(-1).children[0].to_do.rich_text[0].text.content, / · Other · /);
 });

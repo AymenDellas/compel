@@ -1,8 +1,9 @@
 ---
-title: "Business Coaching Marketing Plan: The Ultimate 90-Day Roadmap to a Full Calendar"
+title: "A marketing plan for a business coaching practice"
 date: "2026-05-22"
-updated: 2026-09-24
-excerpt: "Stop relying on sporadic referrals. Discover the systematic 90-day marketing roadmap for business coaches to generate predictable, high-ticket discovery calls and scale your practice."
+updated: "2026-12-19"
+excerpt: "Pick a specific type of owner and trace the last enquiry back to its source. Use that path to plan your next month of marketing."
+related: ["business-coaching-client-acquisition","business-coaching-content-strategy","organic-lead-generation-coaches"]
 ---
 
 ## The Anatomy of a High-Converting Business Coaching Marketing Plan
@@ -35,7 +36,7 @@ Ask yourself these questions to refine your ICP:
 
 When your marketing copy addresses these precise issues, prospects feel understood. And in high-ticket sales, the prospect who feels most understood is the one who buys.
 
-### Crafting Your Zero-Risk Value Proposition
+### Explain what you can commit to
 
 Business owners are pitched to constantly. To stand out, your value proposition must be irresistible. Instead of selling "coaching," sell the ultimate transformation.
 

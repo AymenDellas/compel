@@ -1,8 +1,9 @@
 ---
-title: "How to Create and Sell an Online Life Coaching Program"
+title: "How to plan an online life coaching programme"
 date: "2026-05-19"
-updated: 2026-09-24
-excerpt: "Scale your impact and revenue by learning how to create and sell an online life coaching program. Break free from the 1-on-1 time trap."
+updated: "2026-12-19"
+excerpt: "Decide which exercises participants can complete independently. Make it clear how they can reach you when they get stuck."
+related: ["coaching-passive-income","coaching-group-vs-one-on-one","coaching-package-structure"]
 ---
 
 ## TL;DR: Key Takeaways
@@ -10,7 +11,7 @@ excerpt: "Scale your impact and revenue by learning how to create and sell an on
 *   **1-on-1 coaching has a hard ceiling.** To scale beyond your personal time capacity, you must productize your knowledge into an online life coaching program.
 *   **Sell the destination, not the airplane.** Clients don't want "8 modules and 12 worksheets"; they want the transformation your program provides.
 *   **Validate before you build.** Pre-sell your program to ensure market demand before spending months recording videos.
-*   **Funnels are mandatory.** You cannot sell a digital coaching program effectively without a structured sales funnel. See our [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
+*   **Funnels are mandatory.** You cannot sell a digital coaching program effectively without a structured sales funnel. See our [coaching funnel template](/learn/coaching-funnel-template).
 
 ---
 
@@ -33,7 +34,7 @@ When you rely exclusively on 1-on-1 coaching, you face several critical vulnerab
 
 ### The Power of Productized Knowledge
 
-An online life coaching program allows you to package your core methodology, the frameworks and exercises you repeatedly teach every client, into a structured, consumable format. This gives you immense leverage. You build the asset once, and you can sell it infinitely. This fundamentally changes the economics of your business, drastically improving your potential Cost Per Acquisition (CPA). Read our deep dive on [/learn/cpa-high-ticket](/learn/cpa-high-ticket) to understand these mechanics.
+An online life coaching program allows you to package your core methodology, the frameworks and exercises you repeatedly teach every client, into a structured, consumable format. This gives you immense leverage. You build the asset once, and you can sell it infinitely. This fundamentally changes the economics of your business, drastically improving your potential Cost Per Acquisition (CPA). Read our deep dive on [cpa high ticket](/learn/cpa-high-ticket) to understand these mechanics.
 
 ## Step 1: Design the Transformation
 
@@ -64,7 +65,7 @@ This approach has massive advantages:
 2.  **Real-Time Feedback:** You build the program *with* your clients, ensuring the content is exactly what they need.
 3.  **Testimonials:** You generate powerful case studies before the "official" launch.
 
-If you struggle to close these beta clients on calls, ensure you are using a structured [/learn/coaching-discovery-call-script](/learn/coaching-discovery-call-script).
+If you struggle to close these beta clients on calls, ensure you are using a structured [coaching discovery call script](/learn/coaching-discovery-call-script).
 
 ## Step 3: Build the Sales Funnel
 
@@ -78,7 +79,7 @@ For an online life coaching program priced over $1,000, you will typically need 
 3.  **The Event:** A 20-40 minute video that shifts beliefs, demonstrates authority, and introduces your program.
 4.  **The Call to Action:** For high-ticket programs, the CTA should be to book a [discovery call](/learn/coaching-discovery-call-script), not to buy immediately.
 
-If your funnel isn't generating applications, you need to diagnose the bottleneck immediately. Our guide on [/learn/why-funnel-leaking](/learn/why-funnel-leaking) is required reading for this. You can also view successful [/learn/coaching-landing-page-examples](/learn/coaching-landing-page-examples) to benchmark your own pages.
+If your funnel isn't generating applications, you need to diagnose the bottleneck immediately. Our guide on [why funnel leaking](/learn/why-funnel-leaking) is required reading for this. You can also view successful [coaching landing page examples](/learn/coaching-landing-page-examples) to benchmark your own pages.
 
 ## Step 4: Automate the Nurture Process
 
@@ -86,7 +87,7 @@ Most people who watch your VSL or webinar will not book a call right away. They 
 
 ### The Indoctrination Sequence
 
-As soon as someone opts into your funnel, they should receive a meticulously crafted [/learn/coaching-email-nurture-sequence](/learn/coaching-email-nurture-sequence). This sequence should:
+As soon as someone opts into your funnel, they should receive a meticulously crafted [coaching email nurture sequence](/learn/coaching-email-nurture-sequence). This sequence should:
 *   Overcome common objections.
 *   Share powerful client case studies.
 *   Provide immense value and "aha" moments.
@@ -94,9 +95,9 @@ As soon as someone opts into your funnel, they should receive a meticulously cra
 
 ## Step 5: Choose the Right Marketing Partner
 
-Scaling an online life coaching program requires significant traffic. While organic strategies (like those detailed in [/learn/scaling-linkedin](/learn/scaling-linkedin)) are great, paid ads are usually necessary for massive scale.
+Scaling an online life coaching program requires significant traffic. While organic strategies (like those detailed in [scaling linkedin](/learn/scaling-linkedin)) are great, paid ads are usually necessary for massive scale.
 
-Many coaches burn thousands of dollars hiring traditional marketing agencies that charge high monthly retainers regardless of performance. We strongly advise against this. Read our breakdown on [/learn/retainer-vs-performance](/learn/retainer-vs-performance) to understand the risks.
+Many coaches burn thousands of dollars hiring traditional marketing agencies that charge high monthly retainers regardless of performance. We strongly advise against this. Read our breakdown on [retainer vs performance](/learn/retainer-vs-performance) to understand the risks.
 
 ## Stop Trading Time for Money
 

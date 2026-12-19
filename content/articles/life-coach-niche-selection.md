@@ -1,17 +1,18 @@
 ---
-title: "[Life Coach](/coaches/life-coaching) Niche Selection: How to Pick a Profitable Specialty"
+title: "Choosing a life coaching niche"
 date: "2026-05-15"
-updated: 2026-09-24
-excerpt: "Master life coach niche selection. Learn how to pick a profitable specialty, stand out in a saturated market, and attract high-ticket clients effortlessly."
+updated: "2026-12-19"
+excerpt: "Listen for a shared decision your clients are facing. A job title or demographic on its own may tell you little about why they booked."
+related: ["life-coach-marketing-plan","coaching-client-attraction","coaching-personal-brand"]
 ---
 
 ## TL;DR: Key Takeaways
 
 *   **Generalists starve; specialists scale.** If you are for everyone, you are for no one. A specific life coach niche is critical for survival and growth.
 *   **The Three Pillars of a Profitable Niche:** High Pain, High Purchasing Power, High Reachability.
-*   **Your niche dictates your pricing.** Specialized problem solvers command premium prices. Read more about this in our guide on [/learn/cpa-high-ticket](/learn/cpa-high-ticket).
+*   **Your niche dictates your pricing.** Specialized problem solvers command premium prices. Read more about this in our guide on [cpa high ticket](/learn/cpa-high-ticket).
 *   **Don't overthink, validate.** You don't need a perfect niche on day one; you need a hypothesis to test in the market.
-*   **Your funnel needs your niche.** A highly specific niche allows for laser-targeted landing pages and copy. Check out [/learn/why-funnel-leaking](/learn/why-funnel-leaking) to see how broad copy kills conversions.
+*   **Your funnel needs your niche.** A highly specific niche allows for laser-targeted landing pages and copy. Check out [why funnel leaking](/learn/why-funnel-leaking) to see how broad copy kills conversions.
 
 ---
 
@@ -27,14 +28,14 @@ Before you build a website, write a single post, or design a funnel, you must kn
 
 ### The "Generalist Penalty"
 
-When you market yourself as a general life coach, you are competing on price. You are forced to convince prospects that they need life coaching in the first place, rather than convincing them that *you* are the right coach for their specific problem. This leads to endless free consultations, low close rates, and a race to the bottom in terms of pricing. For a deeper understanding of acquisition economics, review [/learn/cpa-high-ticket](/learn/cpa-high-ticket).
+When you market yourself as a general life coach, you are competing on price. You are forced to convince prospects that they need life coaching in the first place, rather than convincing them that *you* are the right coach for their specific problem. This leads to endless free consultations, low close rates, and a race to the bottom in terms of pricing. For a deeper understanding of acquisition economics, review [cpa high ticket](/learn/cpa-high-ticket).
 
 ### The "Specialist Premium"
 
 Specialists, on the other hand, are highly sought after. Think about the medical field: a brain surgeon earns significantly more than a general practitioner because they solve a very specific, high-stakes problem. When you nail your life coach niche selection, you:
 1.  **Cut through the noise:** Your marketing speaks directly to the pain of a specific group.
 2.  **Command higher fees:** People pay for solutions, not time.
-3.  **Shorten the sales cycle:** Prospects arrive on your [discovery call](/learn/coaching-discovery-call-script) already believing you have the answer. If you need help with these calls, review a proven [/learn/coaching-discovery-call-script](/learn/coaching-discovery-call-script).
+3.  **Shorten the sales cycle:** Prospects arrive on your [discovery call](/learn/coaching-discovery-call-script) already believing you have the answer. If you need help with these calls, review a proven [coaching discovery call script](/learn/coaching-discovery-call-script).
 
 ## The Framework for Profitable Life Coach Niche Selection
 
@@ -59,7 +60,7 @@ Does this demographic have the financial resources to pay $3,000 to $10,000+ for
 
 Can you easily find and target this group online? If your niche is "introverted stay-at-home moms who secretly want to write poetry," how do you target them with Facebook ads? How do you find them on LinkedIn?
 
-Your niche must congregate in identifiable spaces. For instance, B2B professionals are easily found on LinkedIn. If you choose a B2B niche, read our guide on [/learn/scaling-linkedin](/learn/scaling-linkedin).
+Your niche must congregate in identifiable spaces. For instance, B2B professionals are easily found on LinkedIn. If you choose a B2B niche, read our guide on [scaling linkedin](/learn/scaling-linkedin).
 
 ## How to Brainstorm Your Niche
 
@@ -85,13 +86,13 @@ Once you have a hypothesis for your niche, you must test it. The worst thing you
 
 ### Creating a Laser-Targeted Landing Page
 
-Your funnel is the ultimate validation tool. Build a simple opt-in page speaking directly to your new niche. Offer a lead magnet that solves a micro-problem for them. For structural guidance, use our [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
+Your funnel is the ultimate validation tool. Build a simple opt-in page speaking directly to your new niche. Offer a lead magnet that solves a micro-problem for them. For structural guidance, use our [coaching funnel template](/learn/coaching-funnel-template).
 
-If you drive traffic to this page and no one opts in, you either have a messaging problem or you have picked a poor niche. Broad, generic copy is the number one reason funnels leak. Read [/learn/why-funnel-leaking](/learn/why-funnel-leaking) for a deep dive into conversion optimization.
+If you drive traffic to this page and no one opts in, you either have a messaging problem or you have picked a poor niche. Broad, generic copy is the number one reason funnels leak. Read [why funnel leaking](/learn/why-funnel-leaking) for a deep dive into conversion optimization.
 
 ### Developing Your [Email Sequence](/learn/coaching-email-nurture-sequence)
 
-Once they opt-in, your nurture sequence must speak exclusively to the nuances of their specific problem. A generic "10 tips for a better life" email will lead to unsubscribes. Instead, use a highly targeted [/learn/coaching-email-nurture-sequence](/learn/coaching-email-nurture-sequence) designed for your specific avatar.
+Once they opt-in, your nurture sequence must speak exclusively to the nuances of their specific problem. A generic "10 tips for a better life" email will lead to unsubscribes. Instead, use a highly targeted [coaching email nurture sequence](/learn/coaching-email-nurture-sequence) designed for your specific avatar.
 
 ## The Financial Mechanics of a Profitable Niche
 

@@ -1,8 +1,9 @@
 ---
-title: "Executive Coaching Marketing Strategy: Attracting Elite C-Suite Clients Predictably"
+title: "Marketing an executive coaching practice"
 date: "2026-05-05"
 updated: 2026-09-24
-excerpt: "Stop relying solely on word-of-mouth. Discover a predictable, high-ROI executive coaching marketing strategy designed to attract, nurture, and close C-suite leaders and top-tier corporate executives."
+excerpt: "Separate enquiries from leaders paying for themselves and introductions from employers. Track which route leads to a first conversation."
+related: ["executive-coaching-brand-positioning","executive-coaching-lead-generation","executive-coaching-corporate-clients"]
 ---
 
 ## Key Takeaways

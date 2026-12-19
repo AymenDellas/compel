@@ -1,8 +1,9 @@
 ---
-title: "Coaching Pricing Strategy: How to Set Prices That Attract Premium Clients"
+title: "How to price a coaching package"
 date: "2026-05-01"
 updated: 2026-09-24
-excerpt: "Stop undercharging for your coaching services. Learn the exact coaching pricing strategies to structure high-ticket packages and scale your income without working more hours."
+excerpt: "Count the time you spend between calls before comparing fees. Include preparation and the support you’ve promised in writing."
+related: ["coaching-package-structure","executive-coaching-pricing-strategy","coaching-group-vs-one-on-one"]
 ---
 
 ## TL;DR: Key Takeaways on Coaching Pricing Strategy

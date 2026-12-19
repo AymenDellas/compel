@@ -1,8 +1,9 @@
 ---
-title: "Inbound Marketing for Coaches: Attract Clients Who Are Already Looking For You"
+title: "Inbound marketing for independent coaches"
 date: "2026-06-04"
 updated: 2026-09-24
-excerpt: "Stop chasing cold leads. Discover how to build an inbound marketing engine for your coaching business that attracts highly qualified, ready-to-buy clients on autopilot."
+excerpt: "Answer one question someone asks just before contacting you. Offer a direct route from that answer to the relevant coaching page."
+related: ["coaching-blog-seo-strategy","coaching-content-marketing-strategy","how-to-get-coaching-clients-online"]
 ---
 
 The traditional model of coaching client acquisition is exhausting. You send hundreds of cold DMs on LinkedIn, you attend awkward networking events, and you try to convince skeptical strangers that they need your help. This is outbound marketing, and while it can work, it positions you as a salesperson rather than a highly sought-after authority.

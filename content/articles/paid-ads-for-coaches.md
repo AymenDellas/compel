@@ -1,8 +1,9 @@
 ---
-title: "Paid Advertising for Coaches: Which Platforms Actually Work"
+title: "When to use paid ads for coaching"
 date: "2026-05-25"
 updated: 2026-09-24
-excerpt: "Stop wasting budget on the wrong platforms. Discover the ultimate guide to paid ads for coaches, including which platforms drive the highest quality discovery calls."
+excerpt: "Separate people who click from people who attend a useful call. Estimate what you can spend using your own costs and sales."
+related: ["cpa-high-ticket","facebook-ads-coaching-business","google-ads-for-coaches"]
 ---
 
 Every successful coach eventually hits an income ceiling with organic marketing. You can only post so many LinkedIn articles, record so many TikToks, and send so many DMs before you run out of hours in the day. To break through the 6-figure and 7-figure barriers, you need to detach your lead generation from your personal time.

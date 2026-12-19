@@ -1,8 +1,9 @@
 ---
-title: "How to Create a High-Ticket Coaching Offer That Sells Itself"
+title: "What to include in a high-ticket coaching offer"
 date: "2026-05-04"
 updated: 2026-09-24
-excerpt: "Discover the exact framework to build a high-ticket coaching offer that commands premium prices, delivers massive client transformations, and makes selling effortless."
+excerpt: "Explain which decisions clients can bring to you between sessions. That detail helps buyers compare the level of support they’re considering."
+related: ["coaching-package-structure","coaching-pricing-strategy","high-ticket-coaching-funnel"]
 ---
 
 ## TL;DR: Key Takeaways on High-Ticket Coaching Offers

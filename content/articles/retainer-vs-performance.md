@@ -1,8 +1,9 @@
 ---
-title: "How to Assess a Coaching Website Proposal"
+title: "How to compare coaching website proposals"
 date: "2026-06-25"
 updated: "2026-11-16"
-excerpt: "Assess the thinking, deliverables, responsibilities and measures behind a proposed coaching website engagement."
+excerpt: "Ask each provider to walk through one enquiry from the first click to the confirmation email. Identify who owns each step after launch."
+related: ["zero-upfront-model","coaching-website-conversion-rate","coaching-funnel-template"]
 ---
 
 A proposal should help you understand the work you are considering. For an established coaching business, the most useful starting point is the experience between someone becoming interested and having a qualified conversation with you.

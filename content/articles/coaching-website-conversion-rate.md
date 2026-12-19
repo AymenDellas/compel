@@ -1,8 +1,9 @@
 ---
-title: "Coaching website conversion rate: how to measure booked calls"
+title: "How to calculate a coaching website’s booking rate"
 date: "2026-06-05"
 updated: "2026-12-17"
-excerpt: "Calculate bookings per visitor and compare referrals with other sources. Includes a worked example for coaches who use a form or a direct calendar link."
+excerpt: "Divide unique visitors who confirmed a call by all unique visitors to that offer. Keep the source and time window consistent."
+related: ["increase-coaching-discovery-calls","coaching-discovery-call-conversion-rate","ab-testing-coaching-funnel"]
 ---
 
 Your **website booking rate** is the number of unique visitors who book a discovery call divided by the number of unique visitors to the offer page, multiplied by 100. If 8 of 400 visitors book, your rate is 2%.

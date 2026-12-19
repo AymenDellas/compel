@@ -1,8 +1,9 @@
 ---
-title: "Lead Magnet Funnels for Coaches: From Freebie to Paying Client"
+title: "How to turn a coaching download into a conversation"
 date: "2026-05-12"
-updated: 2026-09-24
-excerpt: "Stop giving away PDFs that collect digital dust. Learn how to design a coaching lead magnet funnel that actively drives high-ticket discovery calls."
+updated: "2026-12-19"
+excerpt: "Give the reader a useful result before suggesting a call. A natural next step is to discuss the part they couldn’t resolve alone."
+related: ["coaching-lead-magnet-ideas","coaching-opt-in-page-design","coaching-welcome-email-sequence"]
 ---
 
 ## The Problem with Most Coaching Lead Magnets
@@ -48,7 +49,7 @@ Also known as a squeeze page, this is where the transaction happens. You are tra
 - Keep the form fields minimal. Name and Email are usually sufficient.
 
 ### Stage 2: The Critical Thank You Page (The Bridge)
-This is where 95% of coaches fail. When someone opts in, they are redirected to a page that simply says, "Thanks! Check your email." This is a massive wasted opportunity.
+A download is the start of the exchange. Deliver the resource promptly and explain how to use it.
 
 The Thank You page is the moment of highest intent. You have their attention right now. You must utilize the "Bridge Strategy."
 
@@ -91,8 +92,8 @@ Your funnel requires consistent traffic to function. Because a lead magnet is a 
 ## Elevating Your Funnel Performance
 
 Building a successful coaching lead magnet funnel requires testing and optimization. You must monitor key metrics:
-- **Landing Page Conversion Rate:** Aim for 30% to 50%. If it's lower, your hook is weak or your page design is poor.
-- **Email Open Rates:** Aim for 30%+. Write compelling, curiosity-driven subject lines.
+- **Landing page conversion.** Compare signups per visitor from the same source.
+- **Email response.** Track replies that lead to useful conversations.
 - **Call Booking Rate:** Track how many leads ultimately book a discovery call.
 
 Optimizing these metrics requires constant iteration, tweaking headlines, testing new bridge videos, and rewriting email copy.

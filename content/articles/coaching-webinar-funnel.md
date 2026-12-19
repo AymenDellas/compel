@@ -1,8 +1,9 @@
 ---
-title: "Webinar Funnels for Coaches: The Ultimate Playbook for Filling Live Events"
+title: "How to follow up after a coaching webinar"
 date: "2026-05-06"
-updated: 2026-09-24
-excerpt: "Stop presenting to empty rooms. Learn the exact coaching webinar funnel framework to consistently pack your live events with highly qualified, high-ticket prospects."
+updated: "2026-12-19"
+excerpt: "Give attendees a way to act on the exercise they completed. Send people who missed the session a separate route to the recording."
+related: ["business-coaching-workshop-funnel","coaching-launch-email-sequence","coaching-email-segmentation"]
 ---
 
 ## The Power of the Coaching Webinar Funnel
@@ -37,7 +38,7 @@ Keep the opt-in form simple: Name, Email, and optionally, Phone Number (for SMS 
 
 ### 2. The Indoctrination Sequence
 
-Getting someone to register is only 20% of the battle. The industry average show-up rate for webinars is hovering around 15-20%. Your goal should be 30% or higher. You achieve this through an indoctrination sequence.
+After registration, send a clear confirmation and a calendar link.
 
 This is a series of emails (and SMS texts, if you collected phone numbers) sent between the moment they register and the moment you go live.
 

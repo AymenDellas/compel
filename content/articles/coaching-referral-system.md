@@ -1,8 +1,9 @@
 ---
-title: "How to Build a Referral System for Your Coaching Business"
+title: "How to ask for a coaching referral"
 date: "2026-05-31"
 updated: 2026-09-24
-excerpt: "Stop waiting for word-of-mouth to happen accidentally. Learn how to engineer a predictable, automated coaching referral system that generates highly qualified discovery calls."
+excerpt: "Give a past client a short note they can forward privately. Let the person receiving it decide whether to contact you."
+related: ["business-coaching-client-acquisition","executive-coaching-lead-generation","how-to-get-coaching-clients-online"]
 ---
 
 Ask any successful coach where their best clients come from, and the answer is almost always the same: "Referrals."

@@ -1,8 +1,9 @@
 ---
-title: "Podcasting for Coaches: How to Turn Episodes Into Discovery Calls"
+title: "How podcast listeners become coaching clients"
 date: "2026-04-21"
-updated: 2026-09-24
-excerpt: "Stop recording episodes that only your mom listens to. Discover how to leverage a coaching podcast for high-ticket lead generation, build unshakeable authority, and turn passive listeners into booked discovery calls."
+updated: "2026-12-19"
+excerpt: "Give listeners a short page address they can remember. Open that page with the example you discussed on the episode."
+related: ["coaching-content-marketing-strategy","coaching-thought-leadership","increase-coaching-discovery-calls"]
 ---
 
 ## TL;DR: Key Takeaways
@@ -67,7 +68,7 @@ A solo episode is just you, a microphone, and a deep-dive into your unique frame
 *   **Myth Busting/Contrarian Takes:** Why the common advice in your industry is completely wrong (and what your framework does differently). 
 *   **The "Behind the Scenes":** Showing exactly how you run your own life or business, proving that you practice what you preach.
 
-Solo episodes should make up at least 50% of your **podcast for coaches**. They are your digital salespeople, working tirelessly to educate your prospects on your specific methodology.
+Use a solo episode to work through one decision in detail.
 
 ---
 
@@ -134,7 +135,7 @@ Stop obsessing over total downloads. A comedy podcast needs 100,000 downloads to
 
 Instead of total downloads, track these KPIs:
 1.  **Unique Listeners in the First 7 Days:** This tells you the size of your hardcore, engaged audience. 
-2.  **Listener Retention (Apple/Spotify Analytics):** Are people listening to 80%+ of the episode, or are they dropping off at minute 5? 
+2. **Listener retention.** Check when listeners leave relative to the example and invitation.
 3.  **Opt-Ins from Audio URLs:** Create specific tracking links or URLs mentioned *only* on the podcast to see exactly how many leads the show is generating. 
 4.  **Discovery Call Source:** Always ask on your intake form, *"How did you hear about us?"* If the podcast is working, you will see it mentioned repeatedly.
 

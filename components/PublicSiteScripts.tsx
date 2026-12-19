@@ -1,9 +1,14 @@
 "use client";
 import { usePathname } from 'next/navigation';
+import { useEffect } from 'react';
+import { entry } from '@/lib/search-entry';
 import Script from 'next/script';
 import { isPrivateSitePath } from '@/lib/private-site-path';
 export function PublicSiteScripts() {
   const pathname = usePathname();
+  useEffect(() => {
+    if (!isPrivateSitePath(pathname)) entry();
+  }, [pathname]);
   if (isPrivateSitePath(pathname)) return null;
   return <>
         <Script id="microsoft-clarity" strategy="afterInteractive" type="text/javascript">

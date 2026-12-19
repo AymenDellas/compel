@@ -1,8 +1,9 @@
 ---
-title: "Personal Branding for Coaches: Build a Brand That Attracts Premium Clients"
+title: "How to make a coaching practice easy to refer"
 date: "2026-05-12"
 updated: 2026-09-24
-excerpt: "Your logo is not your brand. Discover the definitive coaching personal brand strategy to build magnetic trust, differentiate yourself in a saturated market, and attract high-ticket clients effortlessly."
+excerpt: "Ask a colleague to describe your work in a sentence. If they can name the right person to introduce, keep those words close to the offer."
+related: ["coaching-referral-system","executive-coaching-brand-positioning","business-coaching-online-presence"]
 ---
 
 ---

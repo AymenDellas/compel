@@ -1,8 +1,9 @@
 ---
-title: "Executive Coaching Pricing: How to Price Your Programs for Maximum Revenue"
+title: "Pricing an executive coaching engagement"
 date: "2026-05-13"
 updated: 2026-09-24
-excerpt: "Stop charging by the hour. Discover the optimal executive coaching pricing strategy to transition to high-ticket, value-based retainers that reflect the true ROI of your expertise."
+excerpt: "Specify which meetings involve the sponsor and what reporting is included. These commitments affect the time required beyond coaching sessions."
+related: ["executive-coaching-roi","executive-coaching-corporate-clients","coaching-pricing-strategy"]
 ---
 
 ## Key Takeaways

@@ -3,9 +3,10 @@ import Link from 'next/link';
 export default function Footer() {
   return (
     <footer className="studio-wrap studio-footer">
-      <nav className="studio-footer-guides" aria-label="Website redesign and resources">
-        <Link href="/coaches/executive-coaching">Website redesign for executive coaches</Link>
-        <Link href="/coaches/business-coaching">Website redesign for business coaches</Link>
+      <nav className="studio-footer-guides" aria-label="Coaching services and resources">
+        <Link href="/coaching-funnels">Coaching funnels</Link>
+        <Link href="/coaches/executive-coaching">Executive coaches</Link>
+        <Link href="/coaches/business-coaching">Business coaches</Link>
         <Link href="/learn">Coaching guides</Link>
         <Link href="/tools/coaching-funnel-calculator">Funnel calculator</Link>
       </nav>

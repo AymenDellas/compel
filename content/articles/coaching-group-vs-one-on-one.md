@@ -1,7 +1,8 @@
 ---
-title: "Group Coaching vs. One-on-One: Which Model Scales Better?"
+title: "Group coaching or private sessions"
 date: "2026-05-16"
-excerpt: "Should you launch a group coaching program or stick to high-ticket 1:1? We break down the pros, cons, and economics of group coaching vs one-on-one models for scaling your practice."
+excerpt: "Identify the work clients can safely practise together. Keep sensitive decisions private when designing a group offer."
+related: ["business-coaching-group-programs","career-coaching-group-program","coaching-package-structure"]
 ---
 
 ## TL;DR: Group Coaching vs One-on-One

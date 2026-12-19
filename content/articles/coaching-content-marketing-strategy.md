@@ -1,8 +1,9 @@
 ---
-title: "Content Marketing for Coaches: The Ultimate Strategy Guide to Attract High-Ticket Clients"
+title: "Content marketing for a coaching practice"
 date: "2026-04-15"
-updated: 2026-09-24
-excerpt: "Stop wasting time on generic posts. Discover the ultimate coaching content marketing strategy designed to position you as an authority, capture qualified leads, and effortlessly book more discovery calls."
+updated: "2026-12-19"
+excerpt: "Turn a recurring objection into an example a prospect can use. Link it to the service that solves the same problem."
+related: ["coaching-blog-seo-strategy","business-coaching-content-strategy","coaching-thought-leadership"]
 ---
 
 ---
@@ -82,7 +83,7 @@ One 20-minute YouTube video can be turned into:
 By focusing all your creative energy on one high-quality piece of macro content and then systematically breaking it down, you ensure that every platform is fed with highly valuable, cohesive messaging.
 
 ### Phase 3: The Distribution and Promotion Engine
-Creating the content is only 30% of the battle. Distribution is the other 70%. Your **coaching content plan** must include a strategy for getting eyeballs on your assets. 
+Plan how the people you’re writing for will find the piece.
 *   **Organic Distribution:** Engage with other large accounts in your niche, participate in relevant communities, and optimize your profiles for search.
 *   **Paid Amplification:** Once you have a piece of content that is organically generating discovery calls, put money behind it. Use Retargeting ads to show your best content to people who have visited your website or engaged with your social profiles.
 *   **Email Marketing:** Your email list is the only audience you truly own. Drive all your social traffic to an email opt-in, and use a structured [coaching email nurture sequence](/learn/coaching-email-nurture-sequence) to continue delivering value until they are ready to buy.

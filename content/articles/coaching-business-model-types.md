@@ -1,8 +1,9 @@
 ---
-title: "Coaching Business Models: 7 Ways to Structure Your Practice for Profit"
+title: "Coaching business models and how clients buy"
 date: "2026-05-10"
 updated: 2026-09-24
-excerpt: "Explore the top 7 coaching business models to scale your income. Discover which structure aligns with your goals, from 1:1 high-ticket consulting to leveraged group programs and digital products."
+excerpt: "Work backwards from the support a client needs between sessions. That commitment changes how many people you can serve at once."
+related: ["coaching-group-vs-one-on-one","coaching-revenue-streams","coaching-package-structure"]
 ---
 
 ## TL;DR: Key Takeaways on Coaching Business Models

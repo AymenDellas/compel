@@ -1,8 +1,9 @@
 ---
-title: "Unfinished coaching bookings: when to send a follow-up email"
+title: "Follow-up emails for unfinished coaching bookings"
 date: "2026-05-30"
 updated: "2026-12-17"
-excerpt: "Two examples for people who asked about a coaching call but haven’t booked. Includes a check for duplicate reminders and anonymous visitors."
+excerpt: "Check that a booking is actually missing before you write. Offer a way to reply if none of the available times worked."
+related: ["coaching-booking-page-best-practices","coaching-pre-call-sequence","coaching-email-nurture-sequence"]
 ---
 
 A calendar click tells you someone opened the scheduler. It doesn’t tell you who they are or why they left. If a visitor went straight from a public page to a calendar without sharing contact details, improve the page itself.

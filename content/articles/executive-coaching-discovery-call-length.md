@@ -2,7 +2,8 @@
 title: "How long is an executive coaching discovery call? A review of 22 pages"
 date: "2026-12-17"
 updated: "2026-12-17"
-excerpt: "Thirteen pages gave a time for an introductory conversation. See the source pages and compare the invitations with your own."
+excerpt: "Thirteen of the 22 pages reviewed gave a length for the introductory conversation. The study includes the sources and the counting rules."
+related: ["coaching-booking-page-best-practices","executive-coaching-lead-generation","increase-coaching-discovery-calls"]
 ---
 
 On **13 of 22 coaching pages** we found a stated length for a first conversation. Ten of those pages gave 30 minutes as the only introductory length we found. One offered different times for individuals and teams. The other two specified 15 and 45 minutes.

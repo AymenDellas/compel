@@ -1,8 +1,9 @@
 ---
-title: "How business coaches can turn website enquiries into client calls"
+title: "How business coaches get clients through referrals"
 date: "2026-05-26"
 updated: "2026-12-17"
-excerpt: "Follow a business owner from a recommendation to a first call. Use a single fit question to prepare for the right conversation."
+excerpt: "Give a past client a short introduction they can forward to an owner who still approves every quote. Send that owner straight to the relevant offer."
+related: ["coaching-referral-system","how-to-get-coaching-clients-online","increase-coaching-discovery-calls"]
 ---
 
 Pick one decision your best-fit client keeps postponing. Use it to connect the advice they’ve already heard from you with the conversation they can book.

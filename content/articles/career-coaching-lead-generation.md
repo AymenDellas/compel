@@ -1,16 +1,17 @@
 ---
-title: "Lead Generation for Career Coaches: Where Your Clients Are Searching"
+title: "How to find clients for career coaching"
 date: "2026-05-23"
-updated: 2026-09-24
-excerpt: "Master lead generation for career coaches. Stop waiting for referrals and build a predictable system to attract high-paying professionals."
+updated: "2026-12-19"
+excerpt: "Make the next step match the job seeker’s deadline. Someone with an interview on Friday needs to see your availability immediately."
+related: ["career-coaching-linkedin-funnel","how-to-get-coaching-clients-online","coaching-booking-page-best-practices"]
 ---
 
 ## TL;DR: Key Takeaways
 
 *   **Referrals are not a scalable strategy.** You need a predictable lead generation engine to grow your career coaching business.
-*   **LinkedIn is your goldmine.** Professionals actively look for career advancement on LinkedIn; you must dominate this platform. See [/learn/scaling-linkedin](/learn/scaling-linkedin).
+*   **LinkedIn is your goldmine.** Professionals actively look for career advancement on LinkedIn; you must dominate this platform. See [scaling linkedin](/learn/scaling-linkedin).
 *   **Lead magnets build trust.** Offer actionable assets (resume templates, interview guides) in exchange for email addresses.
-*   **Funnels convert traffic to calls.** Don't just send people to a homepage. Use a dedicated funnel to capture leads. Check out our [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
+*   **Funnels convert traffic to calls.** Don't just send people to a homepage. Use a dedicated funnel to capture leads. Check out our [coaching funnel template](/learn/coaching-funnel-template).
 
 ---
 
@@ -26,7 +27,7 @@ Most career coaches approach marketing backwards. They build a beautiful, brochu
 
 This approach fails for two reasons:
 1.  **Lack of Traffic:** A beautiful website does not magically attract visitors.
-2.  **Lack of Conversion:** When visitors do arrive, a static website offers no compelling reason to take immediate action. This is why funnels leak. Read more about this critical issue in [/learn/why-funnel-leaking](/learn/why-funnel-leaking).
+2.  **Lack of Conversion:** When visitors do arrive, a static website offers no compelling reason to take immediate action. This is why funnels leak. Read more about this critical issue in [why funnel leaking](/learn/why-funnel-leaking).
 
 To succeed, you must shift from passive presence to active lead generation.
 
@@ -43,11 +44,11 @@ Your LinkedIn profile should not read like a CV; it should read like a sales pag
 *   **Featured Section:** Link directly to your lead magnet or booking funnel. 
 *   **About Section:** Focus on the pain points of your target audience and introduce your unique methodology as the solution.
 
-For a comprehensive breakdown on automating this process, read our deep dive on [/learn/scaling-linkedin](/learn/scaling-linkedin).
+For a comprehensive breakdown on automating this process, read our deep dive on [scaling linkedin](/learn/scaling-linkedin).
 
 ### Content That Converts Professionals
 
-Professionals on LinkedIn are looking for actionable insights, industry trends, and contrarian perspectives. Share case studies of clients who successfully negotiated massive raises. Break down common interview mistakes. Provide frameworks for managing difficult bosses. This builds immense authority, which is essential for justifying high-ticket prices (learn more about pricing dynamics in [/learn/cpa-high-ticket](/learn/cpa-high-ticket)).
+Professionals on LinkedIn are looking for actionable insights, industry trends, and contrarian perspectives. Share case studies of clients who successfully negotiated massive raises. Break down common interview mistakes. Provide frameworks for managing difficult bosses. This builds immense authority, which is essential for justifying high-ticket prices (learn more about pricing dynamics in [cpa high ticket](/learn/cpa-high-ticket)).
 
 ## Strategy 2: High-Converting Lead Magnets
 
@@ -60,7 +61,7 @@ Offer a highly specific, immediately actionable resource in exchange for their e
 *   *The 5-Step Salary Negotiation Script for Tech Leaders.*
 *   *The "First 90 Days" Checklist for Newly Promoted Directors.*
 
-This lead magnet serves as the entry point to your [/learn/coaching-funnel-template](/learn/coaching-funnel-template).
+This lead magnet serves as the entry point to your [coaching funnel template](/learn/coaching-funnel-template).
 
 ## Strategy 3: The Email Nurture Sequence
 
@@ -70,11 +71,11 @@ Once you capture a career coach lead, the real work begins. Professionals are bu
 
 Your automated [email sequence](/learn/coaching-email-nurture-sequence) must consistently deliver value while softly pitching a [discovery call](/learn/coaching-discovery-call-script). Share stories of past clients who were in the exact same frustrating position and explain how your coaching helped them break through.
 
-If you aren't sure how to structure these emails, review the principles of a highly effective [/learn/coaching-email-nurture-sequence](/learn/coaching-email-nurture-sequence).
+If you aren't sure how to structure these emails, review the principles of a highly effective [coaching email nurture sequence](/learn/coaching-email-nurture-sequence).
 
 ### Closing on the Discovery Call
 
-When a lead finally books a call, you must handle it professionally. They are evaluating you as a strategic investment in their career. Utilize a structured [/learn/coaching-discovery-call-script](/learn/coaching-discovery-call-script) to guide the conversation, diagnose their professional roadblocks, and position your coaching as the ultimate ROI positive investment.
+When a lead finally books a call, you must handle it professionally. They are evaluating you as a strategic investment in their career. Utilize a structured [coaching discovery call script](/learn/coaching-discovery-call-script) to guide the conversation, diagnose their professional roadblocks, and position your coaching as the ultimate ROI positive investment.
 
 ## Strategy 4: Strategic Partnerships and B2B Opportunities
 
@@ -88,7 +89,7 @@ Build relationships with executive search firms and HR consultants. When a recru
 
 As you scale your career coaching marketing, you will likely consider hiring external help. The marketing industry is flooded with agencies promising the world but requiring massive monthly retainers.
 
-For career coaches, this is a dangerous game. You must protect your cash flow. We highly recommend reviewing our analysis of [/learn/retainer-vs-performance](/learn/retainer-vs-performance) before signing any agency contracts.
+For career coaches, this is a dangerous game. You must protect your cash flow. We highly recommend reviewing our analysis of [retainer vs performance](/learn/retainer-vs-performance) before signing any agency contracts.
 
 ## Build Your Predictable Pipeline
 
