@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import { ArrowRight, ArrowUpRight, Plus } from 'lucide-react';
@@ -18,6 +19,8 @@ export function Navbar() {
   const nav = useRef<HTMLElement>(null);
   const toggle = useRef<HTMLButtonElement>(null);
   const prefix = pathname === '/' ? '' : '/';
+  // Same-page anchors use the home page's motion. Other pages mount it via the router.
+  const ApplyLink = pathname === '/' ? 'a' : Link;
 
   useEffect(() => {
     if (!open) return;
@@ -51,9 +54,9 @@ export function Navbar() {
         <a href={prefix || '#beginning'} className="studio-wordmark" onClick={() => setOpen(false)} aria-label="Compel home">
           <CompelLogo dark width={117} />
         </a>
-        <a href={prefix + '#application'} className="nav-apply" onClick={() => setOpen(false)}>
+        <ApplyLink href={prefix + '#application'} className="nav-apply" onClick={() => setOpen(false)}>
           Apply for free <ArrowUpRight size={16} aria-hidden="true" />
-        </a>
+        </ApplyLink>
         <button ref={toggle} type="button" className="nav-toggle" aria-expanded={open} aria-controls="chapters"
           aria-label={open ? 'Close navigation' : 'Open navigation'} onClick={() => setOpen(!open)}>
           <Plus size={21} aria-hidden="true" />

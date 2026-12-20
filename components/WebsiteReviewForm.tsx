@@ -50,8 +50,8 @@ export function WebsiteReviewForm({ compact = false }: { compact?: boolean }) {
         body: JSON.stringify({ url: website, source: 'funnel-review' }),
       });
 
-      if (!response.ok) {
-        const result = await response.json().catch(() => null);
+      const result = await response.json().catch(() => null);
+      if (response.status !== 201 || result?.success !== true) {
         setError(response.status === 400 && typeof result?.error === 'string'
           ? result.error
           : 'We couldn’t save your request. Try again or email us.');

@@ -4,9 +4,10 @@ import path from "path";
 import searchEntries from "../../../lib/search-entry.json";
 import { Client } from "@notionhq/client";
 
-// Initialize Notion client (will be undefined if keys are missing)
-const notion = process.env.NOTION_API_KEY ? new Client({ auth: process.env.NOTION_API_KEY }) : null;
-const databaseId = process.env.NOTION_DATABASE_ID;
+const key = process.env.NOTION_API_KEY?.trim();
+const databaseId = process.env.NOTION_DATABASE_ID?.trim();
+// Never log applicant values, and don't replay a possibly completed write.
+const notion = key ? new Client({ auth: key, logger: () => {}, timeoutMs: 12000, retry: false }) : null;
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 function parseWebsite(value: unknown) {
@@ -28,12 +29,12 @@ function fieldError(field: 'email' | 'url', error: string) {
   return NextResponse.json({ error, field }, { status: 400 });
 }
 
-function answer(label: string, value: string) {
+function answer(label: string, value: string, asLink = false) {
   return {
     object: 'block' as const,
     paragraph: { rich_text: [
       { type: 'text' as const, text: { content: label } },
-      { type: 'text' as const, text: { content: value } },
+      { type: 'text' as const, text: { content: value, ...(asLink ? { link: { url: value } } : {}) } },
     ] },
   };
 }
@@ -42,9 +43,31 @@ function saveError() {
   return NextResponse.json({ error: 'We couldn’t save your details. Please try again.' }, { status: 500 });
 }
 
+// A browser can submit the form before React has attached its handler.
 export async function POST(request: Request) {
+  if (!request.headers.get('content-type')?.startsWith('application/x-www-form-urlencoded')) {
+    return saveLead(request, await request.json().catch(() => null));
+  }
+
+  const form = await request.formData().catch(() => null);
+  const result = await saveLead(request, {
+    source: 'case-study', email: form?.get('email'), url: form?.get('url'),
+  });
+  if (result.status === 201) {
+    return new Response(null, { status: 303, headers: { Location: '/thank-you' } });
+  }
+  const message = result.status === 400
+    ? 'Enter a valid email address and a link to your coaching offer.'
+    : 'We couldn’t confirm your application. Try again or email aymen@getcompel.co.';
+  return new Response(`<!doctype html><html lang="en"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Check your application | Compel</title><main style="max-width:32em;margin:12vh auto;padding:1em;font:18px/1.6 system-ui">
+    <p>${message}</p><a href="/#application">Return to the application</a></main></html>`, {
+    status: result.status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' },
+  });
+}
+
+async function saveLead(request: Request, data: any) {
   try {
-    let data = await request.json().catch(() => null);
     if (!data || typeof data !== 'object' || Array.isArray(data)) {
       return NextResponse.json({ error: 'Please submit a valid form.' }, { status: 400 });
     }
@@ -70,22 +93,28 @@ export async function POST(request: Request) {
       if (typeof data.name !== 'string' || !data.name.trim() || data.name.length > 150 || typeof data.email !== 'string' || data.email.length > 254) {
         return NextResponse.json({ error: 'Please provide your name and email.' }, { status: 400 });
       }
-      try {
-        const website = new URL(data.url);
-        if (!['https:', 'http:'].includes(website.protocol) || data.url.length > 2000) throw new Error('Invalid website');
-      } catch {
-        return NextResponse.json({ error: 'Please provide a valid website URL.' }, { status: 400 });
-      }
+      const website = parseWebsite(data.url);
+      if (!website) return fieldError('url', 'Please provide a valid website URL.');
+      data.url = website.href;
       if (typeof data.offer !== 'string' || !data.offer.trim() || data.offer.length > 2000 || (data.context !== undefined && (typeof data.context !== 'string' || data.context.length > 2000))) {
         return NextResponse.json({ error: 'Please describe your coaching offer in up to 2,000 characters.' }, { status: 400 });
       }
+    } else {
+      if (data.url !== undefined) {
+        const website = parseWebsite(data.url);
+        if (!website) return fieldError('url', 'Please provide a valid website URL.');
+        data.url = website.href;
+      }
+      if (data.source !== undefined && (typeof data.source !== 'string' || data.source.length > 100)) {
+        return NextResponse.json({ error: 'Invalid source.' }, { status: 400 });
+      }
     }
-    
-    if (!websiteOnlyReview && !isApplication && !data.name) {
+
+    if (!websiteOnlyReview && !isApplication && (typeof data.name !== 'string' || !data.name.trim() || data.name.length > 150)) {
       return NextResponse.json({ error: "Name is required" }, { status: 400 });
     }
 
-    if (!websiteOnlyReview && (!data.email || !emailRegex.test(data.email))) {
+    if (!websiteOnlyReview && (typeof data.email !== 'string' || data.email.length > 254 || !emailRegex.test(data.email))) {
       return NextResponse.json({ error: "A valid email is required" }, { status: 400 });
     }
 
@@ -98,9 +127,6 @@ export async function POST(request: Request) {
 
       if (!websiteOnlyReview) {
         properties["Email"] = { email: data.email };
-      }
-      if (data.url) {
-        properties["URL"] = { url: data.url };
       }
       if (data.calls) {
         properties["Monthly Calls"] = { number: parseInt(data.calls, 10) || 0 };
@@ -127,12 +153,17 @@ export async function POST(request: Request) {
         if (data.context) children.push(answer('Existing interest and baseline: ', data.context));
       }
 
-      await notion.pages.create({
+      // The live database has no URL property. Save the full path and query as
+      // a clickable link in the same write, after the optional qualification box.
+      if (data.url) children.push(answer(isApplication ? 'Coaching offer: ' : 'Website: ', data.url, true));
+
+      const saved = await notion.pages.create({
         parent: { database_id: databaseId },
         properties,
         ...(children.length ? { children } : {}),
       });
 
+      if (!saved?.id) return saveError();
       return NextResponse.json({ success: true }, { status: 201 });
     }
 
@@ -167,7 +198,9 @@ export async function POST(request: Request) {
     return NextResponse.json(websiteOnlyReview || isApplication ? { success: true } : { success: true, lead }, { status: 201 });
 
   } catch (error) {
-    console.error("Error saving lead:", error instanceof Error ? error.name : 'Unknown error');
+    const code = error instanceof Error && 'code' in error && typeof error.code === 'string' &&
+      /^[a-z_]+$/.test(error.code) ? error.code : 'unknown';
+    console.error('Lead storage failed', code);
     return saveError();
   }
 }

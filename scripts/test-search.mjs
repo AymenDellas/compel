@@ -85,3 +85,19 @@ test('the published dataset and study agree on observations and sources', () => 
   assert.ok(report.includes('"@type":"Dataset"'));
   assert.ok(links(report).includes('/research/discovery-calls-2026-12.csv'));
 });
+
+test('every public Apply link targets the actual two-field homepage form', () => {
+  const home = html('/');
+  assert.equal((home.match(/\bid="application"/g) || []).length, 1);
+  const tag = home.match(/<form\b[^>]*\bid="application"[^>]*>/)?.[0] || '';
+  assert.match(tag, /\bmethod="post"/);
+  assert.match(tag, /\baction="\/api\/leads"/);
+  const form = home.match(/<form\b[^>]*\bid="application"[\s\S]*?<\/form>/)[0];
+  assert.deepEqual([...form.matchAll(/<input\b[^>]*\bname="([^"]+)"/g)].map(m => m[1]), ['email','url']);
+  for (const page of [...pages, '/thank-you']) {
+    const link = html(page).match(/<a\b[^>]*class="nav-apply"[^>]*>/)?.[0];
+    assert.ok(link, page);
+    const target = new URL(links(link)[0], 'https://getcompel.co' + page);
+    assert.equal(target.href, 'https://getcompel.co/#application', page);
+  }
+});

@@ -104,7 +104,7 @@ export default function CompelLanding() {
         <Questions />
       </section>
 
-      <section className="apply light-field grain" id="application" aria-labelledby="apply-title">
+      <section className="apply light-field grain" aria-labelledby="apply-title">
         <div className="studio-wrap">
           <header>
             <h2 id="apply-title">{application.heading}</h2>

@@ -9,7 +9,7 @@ import ts from 'typescript';
 const filename = path.resolve('app/api/leads/route.ts');
 const compiled = ts.transpileModule(fs.readFileSync(filename, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true } }).outputText;
 
-function loadRoute(notion = false, storageError = null) {
+function loadRoute(notion = false, storageError = null, receipt = { id: 'test' }) {
   const originalKey = process.env.NOTION_API_KEY, originalDb = process.env.NOTION_DATABASE_ID;
   const calls = [];
   if (notion) { process.env.NOTION_API_KEY = 'test-only'; process.env.NOTION_DATABASE_ID = 'test-db'; }
@@ -21,13 +21,26 @@ function loadRoute(notion = false, storageError = null) {
     pages = { create: async args => {
       calls.push(args);
       if (storageError) throw storageError;
-      return { id: 'test' };
+      // Reject made-up columns exactly as the live lead database does.
+      for (const key of Object.keys(args.properties)) {
+        if (!['Name', 'Email', 'Source', 'Monthly Calls'].includes(key)) {
+          throw new Error(key + ' is not a property that exists.');
+        }
+      }
+      return receipt;
     } };
   } } : createRequire(filename)(id);
   mod._compile(compiled, filename);
   if (originalKey === undefined) delete process.env.NOTION_API_KEY; else process.env.NOTION_API_KEY = originalKey;
   if (originalDb === undefined) delete process.env.NOTION_DATABASE_ID; else process.env.NOTION_DATABASE_ID = originalDb;
-  return { post: (data, headers = {}) => mod.exports.POST(new Request('http://localhost/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(data) })), calls };
+  return { submit: mod.exports.POST, post: (data, headers = {}) => mod.exports.POST(new Request('http://localhost/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(data) })), calls };
+}
+
+function assertLink(record, expected) {
+  assert.equal(record.properties.URL, undefined);
+  const text = record.children.at(-1).paragraph.rich_text[1].text;
+  assert.equal(text.content, expected);
+  assert.equal(text.link.url, expected);
 }
 
 const review = { source: 'funnel-review', name: 'Example Coach', email: 'coach@example.com', url: 'https://example.com', offer: 'Executive coaching for founders', context: 'Referrals and LinkedIn; 4 enquiries last month.' };
@@ -43,20 +56,20 @@ test('case study applications save only email, offer link and source in Notion',
   assert.deepEqual(await response.json(), { success: true });
   assert.equal(calls.length, 1);
   const { properties, children } = calls[0];
-  assert.deepEqual(Object.keys(properties).sort(), ['Email', 'Name', 'Source', 'URL']);
+  assert.deepEqual(Object.keys(properties).sort(), ['Email', 'Name', 'Source']);
   assert.equal(properties.Name.title[0].text.content, 'example.com');
   assert.equal(properties.Email.email, application.email);
-  assert.equal(properties.URL.url, application.url);
+  assert.equal(children.length, 1);
   assert.equal(properties.Source.rich_text[0].text.content, application.source);
-  assert.equal(children, undefined);
+  assertLink(calls[0], application.url);
 });
 
 test('case study applications require no name or written answers', async () => {
   const { post, calls } = loadRoute(true);
   assert.equal((await post(application)).status, 201);
   assert.equal(calls[0].properties.Email.email, application.email);
-  assert.equal(calls[0].properties.URL.url, application.url);
-  assert.equal(calls[0].children, undefined);
+  assertLink(calls[0], application.url);
+  assert.equal(calls[0].children.length, 1);
 });
 
 test('invalid case study applications identify the field and never reach Notion', async () => {
@@ -92,10 +105,10 @@ test('website-only reviews are saved without inventing contact details', async (
   const response = await post({ source: 'funnel-review', url: 'example.com/coaching' });
   assert.equal(response.status, 201);
   assert.equal(calls.length, 1);
-  assert.equal(calls[0].properties.URL.url, 'https://example.com/coaching');
+  assertLink(calls[0], 'https://example.com/coaching');
   assert.equal(calls[0].properties.Name.title[0].text.content, 'example.com');
   assert.equal(calls[0].properties.Email, undefined);
-  assert.equal(calls[0].children, undefined);
+  assert.equal(calls[0].children.length, 1);
 });
 
 test('website-only reviews reject malformed and non-web addresses', async () => {
@@ -111,7 +124,7 @@ test('a review reaches the existing Notion database with its full context', asyn
   assert.equal((await post(review)).status, 201);
   assert.equal(calls.length, 1);
   assert.equal(calls[0].parent.database_id, 'test-db');
-  assert.equal(calls[0].properties.URL.url, review.url);
+  assertLink(calls[0], new URL(review.url).href);
   assert.equal(calls[0].properties.Source.rich_text[0].text.content, 'funnel-review');
   assert.equal(calls[0].children[0].paragraph.rich_text[1].text.content, review.offer);
   assert.equal(calls[0].children[1].paragraph.rich_text[1].text.content, review.context);
@@ -121,7 +134,7 @@ test('legacy lead payloads keep the existing fields and storage format', async (
   const { post, calls } = loadRoute(true);
   assert.equal((await post({ name: 'Example', email: 'coach@example.com', source: 'cta', url: 'https://example.com', calls: '12' })).status, 201);
   assert.equal(calls[0].properties['Monthly Calls'].number, 12);
-  assert.equal(calls[0].children, undefined);
+  assert.equal(calls[0].children.length, 1);
 });
 
 test('incomplete reviews, invalid email and unsafe URLs never reach Notion', async () => {
@@ -160,8 +173,45 @@ test('a valid public route permits a separate, initially unchecked qualification
   assert.equal(note.rich_text[0].text.content, 'Qualified enquiry · google · GB · /learn/increase-coaching-discovery-calls');
   for (const bad of [{ 'x-compel-entry': '/watch/secret' }, { 'x-compel-channel': 'pii@example.com' }, { 'x-compel-entry': '/learn?q=private' }]) {
     await post(application, { ...headers, ...bad });
-    assert.equal(calls.at(-1).children, undefined);
+    assert.equal(calls.at(-1).children.length, 1);
+    assertLink(calls.at(-1), application.url);
   }
   await post({ source: 'funnel-review', url: 'example.com' }, { ...headers, 'x-vercel-ip-country': 'FR' });
   assert.match(calls.at(-1).children[0].to_do.rich_text[0].text.content, / · Other · /);
+});
+
+test('normalised offer links keep their path, query and fragment alongside attribution', async () => {
+  const { post, calls } = loadRoute(true);
+  const url = 'example.com/offer?plan=1&from=home#book';
+  const result = await post({ ...application, url }, { 'x-compel-entry': '/', 'x-compel-channel': 'google' });
+  assert.equal(result.status, 201);
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].children[0].to_do.checked, false);
+  assertLink(calls[0], 'https://' + url);
+});
+
+test('a storage response without an ID cannot display a receipt', async () => {
+  const { post } = loadRoute(true, null, {});
+  assert.equal((await post(application)).status, 500);
+});
+
+test('native form submission works before hydration and only redirects after saving', async () => {
+  const send = (handler, values) => handler(new Request('https://getcompel.co/api/leads', {
+    method: 'POST', body: new URLSearchParams(values),
+  }));
+  const { submit, calls } = loadRoute(true);
+  const fields = { email: application.email, url: application.url };
+  const bad = await send(submit, { ...fields, url: 'invalid' });
+  assert.equal(bad.status, 400);
+  assert.equal(calls.length, 0);
+  const saved = await send(submit, fields);
+  assert.equal(saved.status, 303);
+  assert.equal(saved.headers.get('location'), '/thank-you');
+  assert.equal(calls.length, 1);
+  assert.equal(calls[0].properties.Email.email, fields.email);
+  assertLink(calls[0], fields.url);
+  const failed = await send(loadRoute(true, new Error('private')).submit, fields);
+  assert.equal(failed.status, 500);
+  assert.equal(failed.headers.get('location'), null);
+  assert.doesNotMatch(await failed.text(), /private|example.com/);
 });

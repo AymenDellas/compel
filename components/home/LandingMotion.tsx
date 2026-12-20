@@ -2,6 +2,44 @@
 
 import { useEffect } from 'react';
 
+// Native fragments can resolve before fonts or the home route finish mounting.
+// Correct only a missed landing. Don't steal scroll or keyboard focus from a visitor.
+function settleApplicationLink() {
+  let frame = 0;
+  let cancelled = false;
+  const abort = new AbortController();
+  const stop = () => {
+    cancelled = true;
+    cancelAnimationFrame(frame);
+    abort.abort();
+  };
+  function align() {
+    if (cancelled || location.hash !== '#application') return;
+    const panel = document.getElementById('application');
+    if (!panel) return;
+    const box = panel.getBoundingClientRect();
+    if (box.top >= 0 && box.bottom <= innerHeight) return;
+    panel.scrollIntoView({
+      block: box.height < innerHeight ? 'center' : 'start',
+      behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+    });
+  }
+  function schedule() {
+    if (cancelled) return;
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(align);
+  }
+  for (const event of ['pointerdown', 'wheel', 'touchstart', 'keydown', 'popstate']) {
+    window.addEventListener(event, stop, { passive: true, signal: abort.signal });
+  }
+  schedule();
+  document.fonts.ready.then(schedule);
+  if (document.readyState !== 'complete') {
+    window.addEventListener('load', schedule, { once: true, signal: abort.signal });
+  }
+  return stop;
+}
+
 // Smooth section links and distinct wheel steps. Keep precision gestures,
 // keyboard scrolling, zoom and form controls native.
 function easePageScroll() {
@@ -37,7 +75,9 @@ function easePageScroll() {
     const start = window.scrollY;
     const padding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
     const max = document.documentElement.scrollHeight - innerHeight;
-    const end = Math.max(0, Math.min(max, start + section.getBoundingClientRect().top - padding));
+    const rect = section.getBoundingClientRect();
+    const offset = section.id === 'application' ? Math.max(padding, (innerHeight - rect.height) / 2) : padding;
+    const end = Math.max(0, Math.min(max, start + rect.top - offset));
     const distance = end - start;
     const duration = Math.min(850, 300 + Math.sqrt(Math.abs(distance)) * 7);
     const began = performance.now();
@@ -159,6 +199,7 @@ export function LandingMotion() {
   useEffect(() => {
     const page = document.querySelector<HTMLElement>('main.landing');
     if (!page) return;
+    const stopLanding = location.hash === '#application' ? settleApplicationLink() : undefined;
     const motion = matchMedia('(prefers-reduced-motion: no-preference)');
     let dispose: (() => void) | undefined;
     function sync() {
@@ -184,6 +225,7 @@ export function LandingMotion() {
     sync();
     motion.addEventListener('change', sync);
     return () => {
+      stopLanding?.();
       motion.removeEventListener('change', sync);
       dispose?.();
     };

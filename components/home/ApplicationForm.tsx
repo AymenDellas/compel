@@ -54,7 +54,7 @@ function FieldControl({ field, error, busy, onEdit }: {
 function Receipt() {
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => { heading.current?.focus(); }, []);
-  return <div className="application-panel receipt" role="status">
+  return <div id="application" className="application-panel receipt" role="status">
     <div className="saved" aria-hidden="true">
       <Tick />
       {Array.from({length: 24}, (_, i) => {
@@ -113,7 +113,7 @@ export function ApplicationForm() {
       if (response.status === 400 && application.fields.some(({ key }) => key === result.field)) {
         return showErrors({ [result.field]: result.error });
       }
-      if (!response.ok || result.success !== true) throw new Error('Unable to save');
+      if (response.status !== 201 || result.success !== true) throw new Error('Unable to save');
     } catch {
       setState('failed');
       return;
@@ -123,7 +123,7 @@ export function ApplicationForm() {
   }
 
   if (state === 'saved') return <Receipt />;
-  return <form method="post" action="/api/leads" className="application-panel" data-clarity-mask="true" noValidate
+  return <form id="application" aria-labelledby="apply-title" method="post" action="/api/leads" className="application-panel" data-clarity-mask="true" noValidate
     onInput={() => {
       if (!started.current) { started.current = true; trackLead('application_start', 'case_study'); }
     }}
@@ -132,7 +132,7 @@ export function ApplicationForm() {
       {application.fields.map(field => <FieldControl key={field.key} field={field} busy={busy} error={errors[field.key]}
         onEdit={() => { if (errors[field.key]) setErrors(prev => ({ ...prev, [field.key]: undefined })); }} />)}
     </div>
-    {state === 'failed' && <p className="field-error" role="alert">We couldn’t save your application. Try again or <a href="mailto:aymen@getcompel.co">email Compel</a>.</p>}
+    {state === 'failed' && <p className="field-error" role="alert">We couldn’t confirm your application. Try again or <a href="mailto:aymen@getcompel.co">email Compel</a>.</p>}
     <button type="submit" className="studio-button" disabled={busy}>
       <span key={state} aria-live="polite">{busy ? 'Sending application…' : state === 'failed' ? 'Try again' : application.action}</span>
       {busy ? <LoaderCircle className="review-spinner" size={18} aria-hidden="true" /> : <ArrowUpRight size={19} aria-hidden="true" />}
