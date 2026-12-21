@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { programme } from '@/content/programme';
 import DiscoveryResearch from '../DiscoveryResearch';
 import { ArrowDown, ArrowUpRight, CalendarX2, ClipboardList, MessageCircleQuestion, Clock4, MailMinus, Sparkle } from 'lucide-react';
 import { hero, problem, system, study, processSteps, faq, application } from '@/content/home';
@@ -82,6 +83,7 @@ export default function CompelLanding() {
             </div>
             <div className="ticket-right">
               {study.terms.map(term => <p key={term}>{term}</p>)}
+              <p><Link className="underline underline-offset-4" href={programme.termsPath}>Read the case study terms</Link></p>
               <a className="studio-button" href="#application">{study.action}<ArrowUpRight size={18} aria-hidden="true" /></a>
               <p className="fine">{study.note}</p>
             </div>

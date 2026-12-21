@@ -1,91 +1,40 @@
 ---
 title: "Group coaching or private sessions"
 date: "2026-05-16"
+updated: "2026-12-21"
 excerpt: "Identify the work clients can safely practise together. Keep sensitive decisions private when designing a group offer."
 related: ["business-coaching-group-programs","career-coaching-group-program","coaching-package-structure"]
 ---
 
-## TL;DR: Group Coaching vs One-on-One
+Choose the format by asking what the client will actually do during a session. A group can give someone several chances to practise a difficult conversation. A private session gives them room to decide whether to have it at all.
 
-- **1:1 Coaching is for cash flow, Group Coaching is for scale**: Start with 1:1 to validate your framework and generate immediate cash; transition to group coaching when your calendar maxes out.
-- **The economics heavily favor group models**: Group coaching allows you to decouple your time from your income, drastically increasing your effective hourly rate.
-- **Client results don't have to suffer in groups**: When structured correctly with peer accountability and a solid curriculum, group clients often achieve *better* results than 1:1 clients.
-- **Marketing requirements shift dramatically**: Selling a group program requires higher lead volume and a much more sophisticated marketing funnel compared to closing a few high-ticket 1:1 clients.
-- **The ultimate solution is the Hybrid Model**: Combine digital curriculum, group Q&A, and limited 1:1 access for the most profitable, scalable coaching business.
+## Try the same problem in two formats
 
-## The Bottleneck of the Successful Coach
+Take a new manager who needs to give a colleague feedback.
 
-Every successful coach eventually hits the exact same wall. You spend months or years grinding to fill your roster. You optimize your messaging, you start generating consistent leads, and suddenly, you have a waitlist.
+- **Group session.** Give everyone the same fictional scenario. In pairs, each manager rehearses the opening sentence. The listener explains what they heard and what they would ask next. Switch roles and try again.
+- **Private session.** Work through what happened with the actual colleague, what the manager has already tried and what outcome they can reasonably ask for. Decide together what should stay out of any group exercise.
 
-At first, this feels like victory. But very quickly, the reality sets in: you are completely maxed out. Your income has a hard ceiling dictated by the number of hours in your week, and the threat of burnout is imminent.
+A [career coach](/coaches/career-coaching) might offer group interview practice and a private conversation about a specific job offer. In [executive coaching](/coaches/executive-coaching), a leadership team could rehearse delegation together while a sponsor and coach agree separately on what progress can be reported.
 
-This is the critical inflection point in any coaching business, whether you specialize in [career coaching](/coaches/career-coaching) or [executive coaching](/coaches/executive-coaching). You must make the pivot from trading time for money to a leveraged delivery system. This brings us to the ultimate industry debate: **Group Coaching vs One-on-One.**
+## Compare the hours before you compare the fees
 
-Which model is actually better? Let’s break down the economics, the fulfillment, and the marketing requirements of both.
+Imagine six private clients each have a one-hour session and need 15 minutes of preparation. That totals seven and a half hours.
 
-## The Case for One-on-One Coaching
+Now imagine a 90-minute workshop with an hour of preparation and a 20-minute individual review for each of six people. The total is four and a half hours. If only three people enrol, it takes three and a half hours. Three private appointments would take three hours and 45 minutes.
 
-One-on-one coaching is the traditional bedrock of the industry. It involves deep, highly personalized, bespoke consulting with a single client.
+Those are illustrative workloads. Add your own time for recruitment, questions between sessions and administration. Compare the fees you would actually collect at each attendance level with the [cost of acquiring those clients](/learn/cpa-high-ticket).
 
-### The Pros of 1:1 Coaching
-*   **High-Ticket Pricing:** Because of the exclusive access, 1:1 commands the highest price points. You can easily charge $5,000, $10,000, or even $50,000 for a deep-dive engagement. 
-*   **Low Lead Volume Required:** To make $20,000 a month at a $5,000 price point, you only need to close 4 clients. You don't need a massive audience or complex ad strategies; you just need a few highly qualified conversations.
-*   **Deep Client Connection:** You are intimately involved in the nuances of the client's business or life, which is highly rewarding and often leads to profound transformations.
+## Put the choice on your booking page
 
-### The Cons of 1:1 Coaching
-*   **The Time Trap:** Your income is completely tied to your calendar. If you take a month off, your income stops.
-*   **Repetitive Delivery:** You will find yourself teaching the exact same foundational concepts over and over again to different clients, which is an inefficient use of your expertise.
+A visitor should be able to recognise which conversation to request. Try giving each option a concrete starting point.
 
-## The Case for Group Coaching
+### Practise with other managers
 
-Group coaching shifts the dynamic from "Coach to Client" to "Coach to Community." You guide a cohort of individuals through a structured curriculum simultaneously.
+Bring a situation you can describe without identifying a colleague. We’ll use a shared example and you’ll leave with a line you’ve rehearsed twice.
 
-### The Pros of Group Coaching
-*   **Infinite Scalability:** It takes the exact same amount of time to run a 60-minute Q&A call for 5 people as it does for 50 people. This completely decouples your time from your revenue.
-*   **Community Dynamics:** Often, clients learn as much from the questions and experiences of their peers as they do from you. The network effect of a strong group container is a massive value-add.
-*   **Higher Effective Hourly Rate:** Even if you charge less per person for a group program, the aggregate revenue per hour of your time skyrockets.
+### Work through a private decision
 
-### The Cons of Group Coaching
-*   **Marketing Complexity:** To fill a group cohort with 20 people, you need a high volume of leads and a highly optimized funnel. If you don't understand [why your funnel is leaking](/learn/why-funnel-leaking), a group launch will fail miserably.
-*   **Less Personalization:** You cannot dive into the hyper-specific nuances of every individual's situation. The curriculum must be robust enough to carry the weight.
-*   **Requires Facilitation Skills:** Managing group dynamics, ensuring quieter voices are heard, and keeping "energy vampires" from dominating calls requires a different skill set than 1:1 coaching.
+Bring a decision you’re facing. We’ll look at what you can share, who needs to be involved and how to start the conversation.
 
-## The Economics: Group Coaching vs One-on-One
-
-Let's look at a practical breakdown of the math, assuming a goal of generating $30,000 per month.
-
-**The 1:1 Scenario:**
-*   Price: $3,000 per client
-*   Clients needed: 10 per month
-*   Time investment: Assuming 4 hours of calls/prep per client per month = 40 hours of fulfillment. 
-*   *Result: Manageable, but you are approaching capacity.*
-
-**The Group Coaching Scenario:**
-*   Price: $1,500 per client
-*   Clients needed: 20 per month
-*   Time investment: One 90-minute group call per week + 2 hours of community management = 14 hours of fulfillment.
-*   *Result: Same revenue, but you just bought back 26 hours of your time.*
-
-This economic reality is why understanding [CPA and high-ticket economics](/learn/cpa-high-ticket) is so vital. With a group model, your margins become wide enough to aggressively invest in paid acquisition.
-
-## The Verdict: The Hybrid Coaching Model
-
-So, in the battle of group coaching vs one-on-one, who wins?
-
-The answer is neither. The most profitable and scalable coaching businesses utilize a **Hybrid Model**.
-
-The Hybrid Model takes the best elements of both and eliminates the weaknesses. Here is how it works:
-
-1.  **Digital Curriculum (The Foundation):** All the repetitive teaching you used to do 1:1 is recorded into high-production video modules. Clients consume this *before* they ever get on a call with you.
-2.  **Group Coaching (The Application):** You host weekly group calls where clients bring their questions based on the curriculum. You provide "hot seat" coaching, allowing everyone to learn from the application of the material.
-3.  **1:1 Access (The Premium Tier):** You reserve 1:1 access for high-level strategy, either as brief monthly check-ins or via asynchronous Voxer/Slack support.
-
-This model allows you to charge premium [business coaching](/coaches/business-coaching) or [performance coaching](/coaches/performance-coaching) rates while serving dozens, or hundreds, of clients simultaneously without burning out.
-
-## When to Make the Transition
-
-Do not launch a group program on day one.
-
-You must earn the right to scale. You should only transition to a group or hybrid model after you have successfully taken 10 to 20 clients through your 1:1 process. The 1:1 trenches are where you test your frameworks, discover where clients get stuck, and gather the case studies needed to sell a group program at scale.
-
-Once your calendar is 80% full with 1:1 clients, it is time to package your methodology and pivot to a leveraged model.
+Publish the meeting dates, group size, fees and what can be handled privately before inviting applications. Ask which option feels closer to the visitor’s needs. If several people choose the wrong route, keep their explanations and use them to [revise the booking page](/learn/why-funnel-leaking).

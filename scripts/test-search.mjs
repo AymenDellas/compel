@@ -149,3 +149,13 @@ test('relevant guides link to managed implementation in the actual article', () 
     assert.doesNotMatch(html(path), />retainer vs performance(?: models)?<\/a>/i, path);
   }
 });
+
+test('articles keep editorial copy available for snippets and isolate only the recurring offer', () => {
+  assert.ok(links(html('/')).includes('/coaching-funnels#case-study-terms'));
+  for (const path of guides) {
+    const page = html(path);
+    assert.doesNotMatch(page.split('</article>')[0], /data-nosnippet/, path);
+    assert.match(page, /<\/article>\s*<div data-nosnippet="">\s*<aside class="public-review">[\s\S]*?<\/aside>\s*<\/div>/, path);
+    assert.match(page, /"date(?:Modified|Published)":"\d{4}-\d{2}-\d{2}"/, path);
+  }
+});

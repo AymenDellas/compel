@@ -212,7 +212,9 @@ export default async function ArticlePage({ params }: Props) {
           />
         </article>
 
-        <ArticleCTA />
+        <div data-nosnippet="">
+          <ArticleCTA />
+        </div>
         {relatedArticles.length > 0 && (
           <section className="mt-16 pt-12 border-t border-zinc-200 ">
             <h2 className="text-2xl font-bold text-gray-900 dark:text-white mb-8">
