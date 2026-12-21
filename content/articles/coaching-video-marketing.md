@@ -1,7 +1,7 @@
 ---
 title: "Using video to explain a coaching offer"
 date: "2026-05-06"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Record the part of your explanation that is easier to hear than read. Keep the booking link available to people who skip the video."
 related: ["vsl-funnel-for-coaches","coaching-youtube-strategy","coaching-landing-page-best-practices"]
 ---
@@ -27,7 +27,7 @@ A **coaching Loom strategy** allows you to demonstrate extreme competence and pe
 ### The "Free Audit" Loom Framework
 This strategy works exceptionally well for B2B coaches, consultants, and anyone whose clients have publicly visible assets (a website, a LinkedIn profile, a sales funnel).
 
-1.  **The Hook (0:00 - 0:15):** Start the video on *their* website or LinkedIn profile, not your face. The thumbnail they see in the email will be their own business. This guarantees a click.
+1.  **The Hook (0:00 - 0:15):** Start the video on *their* website or LinkedIn profile, not your face. The thumbnail they see in the email will be their own business. This gives the recipient context before they choose whether to watch.
     *   *Script:* "Hey [Name], I was looking at your company's hiring page and noticed two critical bottlenecks that are probably costing you top talent."
 2.  **The Value Drop (0:15 - 2:00):** Do not pitch yourself yet. Actually diagnose the problem. Show them on screen exactly what is broken and provide the solution. Prove that you are an expert.
 3.  **The Soft Pitch (2:00 - 2:30):** Pivot to the call to action, but keep it low-pressure. 

@@ -1,7 +1,7 @@
 ---
 title: "How to get executive coaching clients through referrals"
 date: "2026-05-09"
-updated: "2026-12-17"
+updated: "2026-12-21"
 excerpt: "Give the person making the introduction a note they can forward. Let the leader and the sponsor choose their own next step."
 related: ["executive-coaching-corporate-clients","executive-coaching-discovery-call-length","coaching-referral-system"]
 ---
@@ -31,3 +31,9 @@ See [two examples of how to present these options](/coaches/executive-coaching).
 Keep a simple record of introductions you know about and whether each led to a conversation. Count a forwarded page as a visit only when you actually observe a visit. Someone may also contact you directly.
 
 If people accept the introduction but don’t book, ask a past client what they expected to find after clicking. Compare their answer to your page and calendar before changing the invitation.
+
+## A note a sponsor can forward
+
+> I thought of you when we discussed the move into leadership. This page explains what the first call covers and how you and the coach agree on what stays private. You can contact the coach directly if you want to explore it.
+
+Include the actual link and check its wording against your agreement with the sponsor. If you need help connecting those routes, see [how Compel manages enquiries and follow-up](/coaching-funnels).

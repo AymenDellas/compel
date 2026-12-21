@@ -1,7 +1,7 @@
 ---
 title: "How to show evidence on a coaching website"
 date: "2026-05-03"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Place a relevant example beside the claim it supports. Let the reader see the starting situation and what the client did differently."
 related: ["coaching-case-study-format","coaching-testimonial-page","coaching-landing-page-examples"]
 ---
@@ -115,4 +115,4 @@ When your **coaching social proof** strategy is dialed in, traditional sales tac
 Build the systems to capture raw screenshots, structured data, and emotional video interviews. Weave that proof into every single touchpoint of your marketing.
 
 ### Stop Hiding Your Best Results
-You are doing incredible work for your clients. But if your funnel is weak, your prospects will never see the proof, and they will never book a call. Many coaches fall victim to the trap of paying high fees for nice websites that simply do not convert. Learn more about the dangers of the traditional model in our [retainer vs performance](/learn/retainer-vs-performance) breakdown.
+Put one approved example beside the invitation it supports. State the starting point, what the coach did, the time period and what changed. Use [this case study outline](/learn/coaching-case-study-format) to separate observations from claims.

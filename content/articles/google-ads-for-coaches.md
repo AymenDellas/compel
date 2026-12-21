@@ -1,7 +1,7 @@
 ---
 title: "Google Ads for a coaching offer"
 date: "2026-05-29"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Separate people looking to hire a coach from people looking to become one. Read the actual search terms before changing the page."
 related: ["paid-ads-for-coaches","cpa-high-ticket","coaching-website-conversion-rate"]
 ---
@@ -19,7 +19,7 @@ In this definitive guide, we will explore how to build highly profitable search 
 *   **Intent is Everything:** Google Ads capture people actively looking for a coach, making them the highest-converting leads on the internet.
 *   **Keywords Over Demographics:** Success on Google relies on understanding exactly what your ideal client is typing into the search bar. 
 *   **Direct-to-Call Funnels Work Here:** Because search intent is so high, you can often bypass the "free lead magnet" and drive traffic directly to a [discovery call](/learn/coaching-discovery-call-script) booking page.
-*   **Don't Settle for Retainers:** When looking for help with Google Ads, understand the massive difference between [retainer vs performance](/learn/retainer-vs-performance) pricing models.
+* **Separate the costs.** Ask what you’ll pay for media, management and landing page changes. [Compare the scope of each proposal](/learn/retainer-vs-performance) before you decide.
 *   **Omnichannel Scale:** Once you master Google Ads, combine it with [scaling on LinkedIn](/learn/scaling-linkedin) to dominate both search and social.
 
 ## The Difference Between Google Ads and Facebook Ads

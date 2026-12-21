@@ -1,7 +1,7 @@
 ---
 title: "How to compare coaching website proposals"
 date: "2026-06-25"
-updated: "2026-11-16"
+updated: "2026-12-21"
 excerpt: "Ask each provider to walk through one enquiry from the first click to the confirmation email. Identify who owns each step after launch."
 related: ["zero-upfront-model","coaching-website-conversion-rate","coaching-funnel-template"]
 ---
@@ -9,6 +9,16 @@ related: ["zero-upfront-model","coaching-website-conversion-rate","coaching-funn
 A proposal should help you understand the work you are considering. For an established coaching business, the most useful starting point is the experience between someone becoming interested and having a qualified conversation with you.
 
 Discuss commercial terms directly alongside the proposed project scope. The considerations below help you assess the work itself.
+
+## Compare the fee and the work it buys
+
+- **Fixed project fee.** Ask which pages and integrations are included, how many revisions you get and who fixes a broken booking link after handover.
+- **Monthly retainer.** Ask which changes are included each month, how you’ll see the work, when you can cancel and what happens to your accounts.
+- **Success fee.** Agree on the baseline, time period and exact event that triggers payment. Decide how to treat a duplicate booking, a cancellation or a call with someone outside your practice.
+
+Suppose a calendar shows eight bookings. Two people cancel, one misses the call and three of the five attendees fit your practice. A proposal that counts bookings would use eight. One that counts qualified attendees would use three. Ask each provider to price that same example.
+
+These are ways to compare quotes. For Compel’s [current case study programme](/coaching-funnels#case-study-terms), selected coaches pay no fee for the rebuild or 60 days of management after launch, regardless of bookings.
 
 ## Look for an understanding of your business
 

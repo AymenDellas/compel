@@ -1,7 +1,7 @@
 ---
 title: "When a small paid offer fits a coaching practice"
 date: "2026-05-14"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Make the first purchase useful on its own. Track how much support buyers need before treating it as a route to private coaching."
 related: ["coaching-passive-income","high-ticket-coaching-offer","coaching-lead-magnet-funnel"]
 ---
@@ -91,12 +91,6 @@ Send a sequence attempting to sell them the tripwire they missed, or provide mor
 **For Buyers (The Golden List):**
 These are your hottest leads. Treat them like VIPs. Send an onboarding sequence checking in on their progress with the tripwire product. Once they have experienced the value, transition into a pitch for a discovery call. Share high-level case studies showing what happens when clients move from the basic tools (the tripwire) to full implementation (your coaching).
 
-## Connecting the Funnel Ecosystem
+## Give each buyer a relevant next step
 
-A tripwire funnel is incredibly powerful, but it requires technical precision. From the checkout integrations to the conditional email logic and the one-click upsell routing, the complexity can be overwhelming.
-
-When transitioning from low-ticket sales to high-ticket closing, the positioning must remain premium. You don't want to be viewed as the "$27 ebook guru." You want to be viewed as the premium coach who offers accessible entry points. This requires immaculate copy and branding, whether you are operating a [retainer vs performance](/learn/retainer-vs-performance) model or a standard high-ticket package.
-
-If you want the benefits of a highly profitable funnel without the headaches of building it, you need a performance partner.
-
-Stop relying on free leads who never convert. Let's build a tripwire funnel that liquidates your ad spend and fills your calendar with proven buyers.
+Send the resource first. Once someone has used it, ask which step they still find difficult. Offer a call when the answer fits your work. Stop promotional follow-up when a buyer declines.

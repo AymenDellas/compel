@@ -77,7 +77,7 @@ This is where the energy peaks. Your tone should be excited, confident, and dire
 **Focus:** Transitioning from emotion to logic. 
 - The initial hype is over; now, the logical buyers are analyzing the details. 
 - Address the most common questions: "How much time does this take?", "Will this work for my specific niche?", "What is the format?"
-- Reiterate the core guarantee or [retainer vs performance](/learn/retainer-vs-performance) structure if applicable.
+- State the fee, what it covers and any cancellation terms before asking someone to join.
 
 ---
 

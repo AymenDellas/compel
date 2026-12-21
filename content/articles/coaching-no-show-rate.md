@@ -1,7 +1,7 @@
 ---
 title: "How to reduce missed coaching discovery calls"
 date: "2026-06-14"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Separate cancellations from missed calls. Check the time zone and meeting link in the confirmation before adding another reminder."
 related: ["coaching-pre-call-sequence","coaching-booking-page-best-practices","coaching-discovery-call-conversion-rate"]
 ---
@@ -25,6 +25,12 @@ Make a booking using a second email address. Open the calendar invite on your ph
 > We’re meeting tomorrow at [time and time zone]. Here’s the link to join [link]. Bring one decision you’re still weighing. If the time no longer works, you can move the call here [link].
 
 Replace each bracketed item and send the message only to someone with a current booking. A client who can’t attend should be able to release the slot without explaining why.
+
+## When someone reschedules
+
+> I’ve moved our conversation to [new date, time and time zone]. Please use this meeting link [link]. You can delete the old invitation.
+
+Cancel the previous calendar event and its reminders before sending the update. If missed meetings persist, check [how to manage confirmation and follow-up](/coaching-funnels) across the full booking process.
 
 ## After a missed call
 

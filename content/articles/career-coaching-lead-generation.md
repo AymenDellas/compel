@@ -1,7 +1,7 @@
 ---
 title: "How to find clients for career coaching"
 date: "2026-05-23"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Make the next step match the job seeker’s deadline. Someone with an interview on Friday needs to see your availability immediately."
 related: ["career-coaching-linkedin-funnel","how-to-get-coaching-clients-online","coaching-booking-page-best-practices"]
 ---
@@ -87,9 +87,9 @@ Build relationships with executive search firms and HR consultants. When a recru
 
 ## Evaluating Your Marketing ROI
 
-As you scale your career coaching marketing, you will likely consider hiring external help. The marketing industry is flooded with agencies promising the world but requiring massive monthly retainers.
+Compare the time you invest in introductions, writing and speaking with the enquiries each produces.
 
-For career coaches, this is a dangerous game. You must protect your cash flow. We highly recommend reviewing our analysis of [retainer vs performance](/learn/retainer-vs-performance) before signing any agency contracts.
+For each channel, compare how many applicants fit your practice and how many took up coaching. If you’re hiring help, [compare proposals against the work included](/learn/retainer-vs-performance).
 
 ## Build Your Predictable Pipeline
 

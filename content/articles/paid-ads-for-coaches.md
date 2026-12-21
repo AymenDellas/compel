@@ -1,7 +1,7 @@
 ---
 title: "When to use paid ads for coaching"
 date: "2026-05-25"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Separate people who click from people who attend a useful call. Estimate what you can spend using your own costs and sales."
 related: ["cpa-high-ticket","facebook-ads-coaching-business","google-ads-for-coaches"]
 ---
@@ -19,7 +19,7 @@ In this comprehensive guide, we are going to dissect the coaching advertising la
 *   **Paid Ads Amplify, They Don't Fix:** If your offer doesn't convert organically, paid ads will only help you lose money faster.
 *   **Intent vs. Interruption:** Google Ads target high intent (people searching for a coach), while Facebook/LinkedIn target interruption (putting an offer in front of passive scrollers). Both require vastly different strategies.
 *   **The Funnel is More Important Than the Ad:** A great ad sending traffic to a bad landing page will fail. Your backend funnel must be optimized.
-*   **Beware of the Retainer:** When hiring an agency, understand the risks of the [retainer vs performance](/learn/retainer-vs-performance) models.
+* **Define the result.** Agree how to count duplicate enquiries, missed calls and qualified attendees. Keep advertising spend separate from service fees.
 
 ## The Prerequisite for Coaching Ads
 
@@ -104,6 +104,4 @@ You can run the best Facebook ad in the world, but if your landing page loads sl
 
 Navigating the complexities of Facebook Business Manager, Google Keyword Planner, and multi-step VSL funnels is a full-time job. As a coach, you should be spending your time coaching, not managing ad spend.
 
-Traditionally, the solution was to hire a marketing agency. But most agencies charge a $3,000 - $5,000 monthly retainer just to manage your ads, *plus* you have to pay for the ad spend itself. If they don't deliver, you are out thousands of dollars.
-
-If you are ready to scale with paid ads but refuse to gamble your hard-earned money on broken agency models, let's talk.
+Before you pay for more visits, check the [route from your offer page to a confirmed booking](/learn/why-funnel-leaking). Track qualified attendance alongside ad spend.

@@ -1,7 +1,7 @@
 ---
 title: "How to structure a coaching package"
 date: "2026-05-07"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Describe what changes between the first meeting and the last. Spell out what a client can ask for between sessions."
 related: ["coaching-pricing-strategy","coaching-group-vs-one-on-one","high-ticket-coaching-offer"]
 ---
@@ -75,7 +75,7 @@ As you build out your offers, be careful to avoid these common pitfalls that cau
 
 1.  **Over-stuffing the package:** Adding 50 hours of video content and 100 worksheets doesn't increase value; it increases overwhelm. Clients want the *shortest* path to the result, not the most comprehensive one.
 2.  **Lack of clear boundaries:** If your package doesn't clearly define what is *not* included, scope creep will devour your profit margins and your sanity.
-3.  **Hiding the price:** If your packages are structured correctly around value, you should be confident in your pricing. If you are interested in innovative pricing structures, consider the differences between [retainer vs performance models](/learn/retainer-vs-performance).
+3. **Leaving the price unclear.** Explain what the fee covers, how payment works and what a client would need to budget for separately.
 
 ## How to Present Your Packages on a [Discovery Call](/learn/coaching-discovery-call-script)
 

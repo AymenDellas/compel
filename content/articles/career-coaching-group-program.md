@@ -1,7 +1,7 @@
 ---
 title: "Group career coaching for people at the same stage"
 date: "2026-06-04"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Someone choosing a new career needs different exercises from someone negotiating an offer. Build your group around one shared decision."
 related: ["coaching-group-vs-one-on-one","career-coaching-corporate-partnerships","coaching-package-structure"]
 ---
@@ -93,7 +93,7 @@ Even for a group program, high-ticket sales usually require a phone call. This i
 
 Once your group career coaching program is validated, filling it becomes an exercise in mathematics. How many leads do you need to generate X number of applications to yield Y number of enrolled clients?
 
-Many coaches turn to marketing agencies to drive this traffic, often getting locked into expensive monthly retainers. When you are trying to launch cohorts on a specific schedule, paying a retainer with no guarantee of performance is incredibly risky. Review the economics of this in [retainer vs performance](/learn/retainer-vs-performance).
+For example, if six of your last 12 suitable applicants enrolled, filling six places at the same rate would take 12 suitable applications. Check that each applicant can attend the scheduled cohort before offering a call.
 
 ## Break the Time Barrier
 

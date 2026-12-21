@@ -1,7 +1,7 @@
 ---
 title: "How to choose a scheduling tool for coaching calls"
 date: "2026-06-12"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Book from a phone in another time zone, then reschedule. Check both calendars before committing to a scheduling tool."
 related: ["coaching-booking-page-best-practices","coaching-pre-call-sequence","coaching-no-show-rate"]
 ---
@@ -99,10 +99,8 @@ Never, ever send a prospect a naked Calendly link (e.g., `calendly.com/yourname/
 
 Instead, embed your booking tool into a dedicated landing page on your own domain (e.g., `yourdomain.com/apply`). This allows you to surround the booking widget with video sales letters (VSLs), client testimonials, and compelling copywriting. This pre-frames the call, increasing both the booking rate and the show rate.
 
-## Build a Booking Funnel That Actually Converts
+## Test the whole booking sequence
 
-You can have the most expensive, advanced **coaching call booking system** in the world, but if the traffic hitting your page isn't qualified and nurtured, nobody is going to click a time slot.
+Make a test booking in your own calendar. Move it, then cancel. Check the time zone, which emails arrive, and whether your contact record reflects the final state. Compare [calendar opens with confirmed calls](/tools/discovery-call-calculator) before replacing a tool.
 
-Too many coaches waste months trying to duct-tape Calendly, Zapier, ClickFunnels, and ActiveCampaign together, only to end up with a leaky funnel that converts at 1%.
-
-Are you sick of playing IT support for your own business? Are you tired of [paying agency retainers](/learn/retainer-vs-performance) for funnels that look pretty but don't book calls?
+If you want someone to maintain these steps, see [what Compel manages after launch](/coaching-funnels).

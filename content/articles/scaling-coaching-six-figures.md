@@ -1,7 +1,7 @@
 ---
 title: "Growing a coaching practice beyond a full calendar"
 date: "2026-05-19"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Count the hours each engagement needs outside sessions. Compare the time you can free up with the support your clients actually use."
 related: ["business-coaching-scaling","coaching-group-vs-one-on-one","coaching-business-automation"]
 ---
@@ -50,7 +50,7 @@ You need to audit your entire client journey. Are people landing on your site bu
 ### Building Predictable Traffic Engines
 Once your funnel is tight, you must build predictable traffic engines. For B2B coaches (like [business coaching](/coaches/business-coaching) and [performance coaching](/coaches/performance-coaching)), this often means mastering outbound systems. Learning the intricacies of [scaling with LinkedIn](/learn/scaling-linkedin) can provide a virtually limitless supply of high-ticket leads when automated correctly.
 
-Simultaneously, you must understand the math of paid acquisition. When you grasp [CPA and high-ticket economics](/learn/cpa-high-ticket), spending money on ads ceases to be an expense and becomes a predictable investment with a guaranteed ROI.
+Compare [your acquisition cost](/learn/cpa-high-ticket) with the revenue left after delivery. Include the cost of unsuccessful enquiries. Past results can help you set a spending limit, but future returns are uncertain.
 
 ## Phase 3: Building Your Team (The Delegation Shift)
 
@@ -69,6 +69,6 @@ As revenue scales, complexity scales. If you aren't tracking your metrics, you c
 ### Maximize Customer Lifetime Value (LTV)
 The easiest money to make is from people who have already paid you. Instead of constantly chasing new leads, you must develop backend offers.
 
-If a client completes your 90-day core program, what is next? You must have a continuity offer, a high-level mastermind, a monthly advisory retainer, or an alumni community. (For a deep dive on pricing models, explore the differences between [retainer vs performance models](/learn/retainer-vs-performance)).
+When a programme finishes, ask what the client still needs. If they would value help applying a specific skill, offer a defined period of support and agree on a review date.
 
 Ascending 20% of your current clients into a $1,500/month backend offer can easily add an extra six figures to your bottom line with zero additional marketing spend.

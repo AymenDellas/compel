@@ -1,7 +1,7 @@
 ---
 title: "How to qualify coaching enquiries before a call"
 date: "2026-06-22"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Ask what the prospect is trying to decide. Add another question only when it changes how you would handle the conversation."
 related: ["coaching-application-funnel","coaching-discovery-call-questions","coaching-booking-page-best-practices"]
 ---
@@ -61,8 +61,8 @@ The final tier of qualification happens *after* they book the call but *before* 
 
 Send an automated [email sequence](/learn/coaching-email-nurture-sequence) that requires them to consume a specific piece of content (like a Video Sales Letter or a case study) and reply to an email. If they cannot commit 10 minutes to watching a video that explains how you can solve their biggest problem, they will not commit the time or money required to be a good client.
 
-## Stop Babysitting Your Funnel
+## Try one question before adding another
 
-Building an advanced **coaching lead qualification** system is technically complex. It requires linking custom landing pages to dynamic forms (like Typeform or Jotform), routing the answers through Zapier, applying tags in your CRM (like ActiveCampaign), and triggering conditional logic based on their financial capacity.
+For a coach helping owners delegate, ask “Who prepares the proposals you approve today?” An owner with a team may be ready to discuss handovers. A solo founder looking for their first hire might need recruiting support instead. Explain the distinction before offering an appointment.
 
-If you try to build this yourself, you will spend months fighting with software bugs. If you hire a traditional marketing agency, they will charge you thousands of dollars in monthly retainers just to maintain the system, whether it actually works or not.
+Check a few recent conversations against that question. If the answer wouldn’t change your next step, remove it. See [how Compel sets up the page, application and follow-up](/coaching-funnels).

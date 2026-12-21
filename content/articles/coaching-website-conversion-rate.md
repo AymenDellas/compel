@@ -1,7 +1,7 @@
 ---
 title: "How to calculate a coaching website’s booking rate"
 date: "2026-06-05"
-updated: "2026-12-17"
+updated: "2026-12-21"
 excerpt: "Divide unique visitors who confirmed a call by all unique visitors to that offer. Keep the source and time window consistent."
 related: ["increase-coaching-discovery-calls","coaching-discovery-call-conversion-rate","ab-testing-coaching-funnel"]
 ---
@@ -40,3 +40,5 @@ If you only had 20 visitors, one extra booking moves the rate by five percentage
 If referrals reach the calendar but leave, look at the invitation and the next available times. If few visitors ever reach it, compare your first paragraph with the words a client used to recommend you.
 
 See how we’d adapt the invitation for [an executive coach working with HR sponsors](/coaches/executive-coaching) or [a business coach working with owners](/coaches/business-coaching).
+
+For a direct booking route, [compare calendar opens with confirmed bookings](/tools/discovery-call-calculator). For an application first, count submitted forms separately. Six bookings from 30 calendar opens and six from 12 applications describe different steps, even if the same 200 visitors saw each offer.

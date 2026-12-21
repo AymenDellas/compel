@@ -1,7 +1,7 @@
 ---
 title: "How coaches can publish a useful point of view"
 date: "2026-05-09"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Pick advice you would give one client but question for another. Explain the difference with an example that protects both people’s privacy."
 related: ["executive-coaching-thought-leadership","coaching-blog-seo-strategy","coaching-content-marketing-strategy"]
 ---
@@ -106,5 +106,6 @@ You can write the most profound, paradigm-shifting book or publish a brilliant d
 
 Your thought leadership must act as the ultimate top-of-funnel mechanism, pulling prospects into a highly engineered sales environment.
 
-### Why the Traditional Agency Model Fails Thought Leaders
-Many thought leaders hire expensive PR firms or marketing agencies on massive monthly retainers to "build their brand." These agencies charge $5,000/month to post nice graphics, but take zero accountability for actually generating revenue. This misalignment is toxic. If you are tired of this, you must understand the difference between [retainer vs performance](/learn/retainer-vs-performance) models.
+### Follow the question beyond the post
+
+When someone asks about the example you shared, point them to a [specific coaching invitation](/learn/coaching-landing-page-examples). Track how many readers start conversations that fit your practice.

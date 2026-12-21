@@ -1,7 +1,7 @@
 ---
 title: "Coaching headline examples for specific client problems"
 date: 2026-06-15
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Name a situation clients recognise before they have a label for it. A manager’s first difficult review is more concrete than leadership potential."
 related: ["coaching-page-copywriting","coaching-landing-page-examples","executive-coaching-brand-positioning"]
 ---
@@ -18,7 +18,7 @@ In this tactical guide, we are giving you the exact 11 coaching headline formula
 *   **The Power of 'Without':** The most effective coaching headlines promise a massive result *without* the pain usually associated with achieving it.
 *   **Numbers create trust:** Using specific data points (e.g., "$10,345" instead of "more money") forces the brain to pay attention because it implies precision and proof.
 *   **Curiosity must be balanced:** A purely curiosity-driven headline feels like clickbait. You must anchor curiosity to a tangible benefit.
-*   **The hook dictates the CPA:** A strong headline drastically lowers your ad costs. This is the secret to scaling and beating the traditional [retainer vs performance](/learn/retainer-vs-performance) agency traps.
+* **Check the promise against the page.** Compare the headline that brought someone in with [the invitation beside the calendar](/learn/coaching-booking-page-best-practices).
 
 ## The Psychology of a Scroll-Stopping Headline
 

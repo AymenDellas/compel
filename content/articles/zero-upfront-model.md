@@ -1,7 +1,7 @@
 ---
 title: "What to agree before a coaching website rebuild"
 date: "2026-06-25"
-updated: "2026-11-16"
+updated: "2026-12-21"
 excerpt: "Keep a record of your starting numbers and who will own the finished pages. Agree on what counts as a qualified booking before work starts."
 related: ["retainer-vs-performance","coaching-website-conversion-rate","coaching-landing-page-best-practices"]
 ---
@@ -44,3 +44,5 @@ Use measures that are appropriate to your business and the available evidence. A
 Keep traffic sources and changes to the coaching offer in mind. A website rebuild does not create traffic by itself, and no individual page can guarantee a particular commercial outcome.
 
 For a practical way to map the experience, read the [coaching funnel template](/learn/coaching-funnel-template).
+
+For the current Compel programme, see [what the free case study covers and what happens after 60 days](/coaching-funnels#case-study-terms).

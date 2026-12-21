@@ -1,7 +1,7 @@
 ---
 title: "How to grow a business coaching practice at capacity"
 date: "2026-05-30"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Count preparation and follow-up alongside session time. That shows how much room you have for another private client or a group."
 related: ["scaling-coaching-six-figures","business-coaching-group-programs","coaching-business-automation"]
 ---
@@ -51,7 +51,7 @@ This shift immediately opens up your capacity. You can handle 50, 100, or even 2
 
 ## Step 3: Automating Client Acquisition
 
-You now have the capacity to handle 100 clients. But how do you actually get them? This is where 90% of business coaches fail when attempting to scale.
+Suppose you have room for six new clients this quarter. If two of your last eight suitable calls led to a sale, filling six places at that same rate would take 24 suitable calls. Treat this as a planning example and check the numbers against your own referrals.
 
 You cannot fill a 7-figure hybrid program with sporadic referrals and manual LinkedIn outreach. You need an industrial-strength client acquisition engine. You need an automated sales funnel.
 
@@ -72,14 +72,6 @@ When you scale, marketing becomes an exercise in mathematics. You must know your
 
 Understanding your CPA (Cost Per Acquisition) is the key to scaling via paid traffic. If you know that every $500 spent on ads results in a $10,000 coaching client, you don't have a marketing budget, you have a money-printing machine. Dive deep into the economics of high-ticket sales in our guide on [CPA for high-ticket coaching](/learn/cpa-high-ticket).
 
-## The Dangers of Scaling Too Fast with the Wrong Partners
+## Check capacity before increasing demand
 
-As you attempt to build these automated systems, you will inevitably be approached by dozens of marketing agencies promising you the moon. They will ask for $5,000 to $10,000 per month in retainers, plus ad spend, to build your funnel.
-
-This is a massive risk during the scaling phase. If the agency fails to deliver (which is statistically likely), you burn through cash and lose precious momentum.
-
-## Conclusion: The Path to 7 Figures
-
-Scaling a business coaching practice from a solo operation to a 7-figure enterprise is not about working more hours. It is about working with far greater leverage.
-
-Productize your intellectual property. Shift to a highly scalable hybrid delivery model. And most importantly, build a mathematically predictable, automated client acquisition funnel that fills your calendar with qualified prospects.
+Include preparation, delivery and follow-up when you count the hours each new client needs. If the real constraint is time between sessions, adding leads may make it worse. Test the [route from a referral to a discovery call](/learn/coaching-funnel-template) with one source before expanding.

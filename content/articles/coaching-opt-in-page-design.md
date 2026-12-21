@@ -1,7 +1,7 @@
 ---
 title: "How to design a coaching opt-in page"
 date: 2026-06-09
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Show part of the resource before asking for an email address. Make the delivery method and future emails clear next to the form."
 related: ["coaching-lead-magnet-funnel","coaching-lead-magnet-ideas","coaching-email-list-building"]
 ---
@@ -23,7 +23,7 @@ However, prospects have become fiercely protective of their inboxes. They will n
 Before we look at the high-converting layouts, we must address why most coaches fail at email capture.
 
 1. **The Ask is Too Broad:** "Join my list for weekly tips and inspiration." This is a terrible value proposition. Prospects do not want more emails; they want solutions to their problems. 
-2. **The Page is Cluttered:** If your opt-in form is buried in the sidebar of a busy blog post, it will convert at 0.5%. You need dedicated landing pages for your lead magnets.
+2. **The form is hard to find.** Open the post on a phone. Can someone see what they’ll receive and where to sign up? Compare completed opt-ins per visitor before and after moving the form.
 3. **No Urgency or Curiosity:** If the user feels they can come back and get the resource anytime, they will leave. You must inject curiosity (e.g., "The 3 hidden reasons your agency isn't scaling") to force immediate action.
 
 ## 4 High-Converting Coaching Opt-In Page Designs

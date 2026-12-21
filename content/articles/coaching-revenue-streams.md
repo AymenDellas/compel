@@ -1,7 +1,7 @@
 ---
 title: "Choosing a second revenue stream for a coaching business"
 date: "2026-05-13"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Find a request you hear repeatedly outside sessions. Estimate delivery hours before offering a workshop or a self-paced resource."
 related: ["coaching-passive-income","coaching-group-vs-one-on-one","scaling-coaching-six-figures"]
 ---
@@ -56,7 +56,7 @@ This should be the primary engine of your coaching revenue. This is where you de
 What happens when a client successfully completes your high-ticket program? If you don't have a backend offer, you are leaving hundreds of thousands of dollars on the table.
 
 *   **The Mastermind:** An exclusive, application-only group for advanced clients. The value shifts from *you teaching* to *peer-to-peer networking* and high-level strategy.
-*   **Retainers & Advisory Roles:** Transitioning from a structured coaching container to a monthly advisory role. (Read more about the benefits of [retainer vs performance](/learn/retainer-vs-performance) pricing).
+* **Monthly advisory work.** Agree on the kinds of decisions you’ll review, the time included and how either party can end the arrangement.
 
 ## Ancillary Revenue Streams for Coaches
 

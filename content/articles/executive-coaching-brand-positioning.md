@@ -1,7 +1,7 @@
 ---
 title: "Positioning an executive coaching practice"
 date: "2026-06-02"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Describe the leadership transition that prompts a referral. Make it easy for an HR partner to explain why the meeting would be useful."
 related: ["executive-coaching-lead-generation","executive-coaching-corporate-clients","executive-coaching-thought-leadership"]
 ---
@@ -93,8 +93,6 @@ Your free content must reinforce your positioning. If you are the coach for post
 
 If your messaging is misaligned across these touchpoints, executives will experience cognitive dissonance and abandon the process. If you have traffic but no conversions, you are likely suffering from a positioning misalignment. Learn how to diagnose this in our article on [why your funnel is leaking](/learn/why-funnel-leaking).
 
-## The Danger of Generic Agency Retainers
+## Put the positioning to a practical test
 
-Transforming your brand positioning and embedding it into a high-converting digital funnel is complex, nuanced work. It requires deep understanding of corporate psychology, elite copywriting, and sophisticated technical architecture.
-
-Many coaches realize their brand is weak and turn to traditional marketing agencies. They pay $5,000+ a month in retainers for an agency to run their social media or redesign their website. However, most generalist agencies do not understand the highly specific, nuanced world of B2B executive coaching. They deliver pretty websites with the same generic "Sea of Sameness" copy, failing to generate any actual ROI. The agency gets paid their retainer regardless of whether your calendar fills up. We detail the fundamental flaws of this setup in our [retainer vs performance](/learn/retainer-vs-performance) analysis.
+Give a leader and an HR sponsor the same link. Ask each to identify a relevant next step. [Compare these two sample invitations](/coaches/executive-coaching) before deciding whether you need separate pages.

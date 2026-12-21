@@ -1,7 +1,7 @@
 ---
 title: "LinkedIn for executive coaches"
 date: "2026-05-17"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Write about a decision a newly promoted leader needs to make. Give a colleague who recognises that situation something useful to forward."
 related: ["executive-coaching-lead-generation","executive-coaching-thought-leadership","scaling-linkedin"]
 ---
@@ -97,8 +97,6 @@ Your featured section should link directly to a high-friction, high-value lead m
 
 Once they are on your list, your automated email nurture sequence takes over. This sequence continues to build trust, share case studies, and consistently offer the opportunity to book a [discovery call](/learn/coaching-discovery-call-script). If you are getting traffic but no opt-ins or calls, read our analysis on [why your funnel is leaking](/learn/why-funnel-leaking).
 
-## Escaping the Content Treadmill
+## Follow the introduction
 
-Executing a high-level LinkedIn strategy requires significant time and energy. You have to write compelling copy, manage Sales Navigator, engage in the comments, and track conversations. For many successful coaches, this digital marketing workload detracts from their core competency: coaching.
-
-Often, coaches will hire traditional marketing agencies to run their LinkedIn. These agencies typically charge $3,000 to $5,000 a month in retainers. They might increase your follower count or post generic articles on your behalf, but they rarely tie their fees to the only metric that matters: booked discovery calls with qualified executives. If they fail to generate ROI, you still pay their retainer. This flawed dynamic is why we strongly advise understanding the difference between [retainer vs performance](/learn/retainer-vs-performance) models.
+Tag referral visits separately from post traffic. A director might need a private conversation, while HR needs to understand reporting. [Give each reader an appropriate next step](/coaches/executive-coaching) and use [qualified attendance](/tools/coaching-funnel-calculator) to evaluate the result.

@@ -1,7 +1,7 @@
 ---
 title: "A LinkedIn booking path for career coaches"
 date: "2026-05-31"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Use the Featured link to take a reader from a concrete example, such as a stalled job search, to the session that addresses it."
 related: ["career-coaching-lead-generation","scaling-linkedin","coaching-landing-page-examples"]
 ---
@@ -83,12 +83,6 @@ The ultimate goal of the LinkedIn funnel for career coaches is a booked appointm
 
 They are no longer a cold lead; they are a warm prospect who understands your value. This drastically increases your close rate. To ensure you navigate this final step perfectly, utilize a proven [coaching discovery call script](/learn/coaching-discovery-call-script).
 
-## Avoiding the "Retainer Trap"
+## Check the transition from a message to a meeting
 
-Building and managing this entire ecosystem, content, outreach, lead magnets, landing pages, and email sequences, is a massive undertaking. Many career coaches outsource this to LinkedIn lead generation agencies.
-
-Be incredibly careful. Most of these agencies operate on a retainer model, charging thousands of dollars a month just to run automated, spammy outreach bots that can get your LinkedIn account banned. We strongly advise reading [retainer vs performance](/learn/retainer-vs-performance) before hiring any agency.
-
-## Stop Networking, Start Funneling
-
-LinkedIn is a goldmine for career coaches, but only if you have the right machinery in place to extract the value. Stop randomly connecting with people and hoping for referrals. Build a structured LinkedIn funnel that systematically turns strangers into high-paying clients.
+If someone asks for help with a final interview, send them straight to the page about interview preparation. Check that the invitation explains what to bring. Use a [career coaching page](/coaches/career-coaching) that makes the next step easy to recognise.

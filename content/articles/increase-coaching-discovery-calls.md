@@ -1,7 +1,7 @@
 ---
 title: "How to book more discovery calls as a coach"
 date: "2026-06-08"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Count who opens your calendar and who confirms a time. The gap tells you where to start testing, even if your visitor count stays the same."
 related: ["coaching-booking-page-best-practices","coaching-abandoned-booking-emails","coaching-no-show-rate"]
 ---
@@ -45,3 +45,5 @@ Say the next comparable group also has 200 visitors and 30 calendar opens. Nine 
 Check how many of those people attended and were a fit for the service. With small numbers, a single introduction can change the result. Repeat the comparison before crediting the edit.
 
 [Check your own calendar completion rate](/tools/discovery-call-calculator) or see [what Compel manages for independent coaches](/coaching-funnels).
+
+In the example above, if four of the six people attend and two fit your offer, you have one qualified attendee per 100 visitors. Use the [full funnel calculator](/tools/coaching-funnel-calculator) when you collect applications and can follow the same people through attendance and sales.

@@ -1,7 +1,7 @@
 ---
 title: "Coaching landing page examples for different buyers"
 date: "2026-06-01"
-updated: "2026-12-17"
+updated: "2026-12-21"
 excerpt: "Compare invitations for a self-funded client and an employer. Each person needs different information before arranging a conversation."
 related: ["coaching-landing-page-best-practices","coaching-headline-formulas","executive-coaching-lead-generation"]
 ---
@@ -83,3 +83,5 @@ Put the decisions side by side. A leader dealing with a private situation can ch
 ## Check your choice
 
 Ask someone unfamiliar with your work to describe the call they expect after reading the page. Then open the calendar together. If those two descriptions differ, fix the discrepancy before testing a new layout. Use the [website booking rate](/learn/coaching-website-conversion-rate) to track what happens next.
+
+Starting from an existing coaching website? See [what a managed rebuild includes](/coaching-funnels) and how we check the booking process after launch.

@@ -1,7 +1,7 @@
 ---
 title: "How prospective clients decide whether coaching fits"
 date: "2026-06-02"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Read your offer through the eyes of someone comparing two coaches. A concrete first-session example can make the difference easier to see."
 related: ["coaching-landing-page-examples","coaching-page-copywriting","how-to-get-coaching-clients-online"]
 ---
@@ -20,7 +20,7 @@ In this comprehensive guide on **client attraction for coaches**, we are going t
 *   **The Power of the 'Gap':** Your entire marketing strategy should focus on illuminating the gap between their current painful reality and their desired future state.
 *   **Status is the Ultimate Driver:** High-ticket purchases are almost always tied to an increase in perceived or actual social/professional status.
 *   **Eliminate Risk:** High-ticket buyers are terrified of making a bad decision. You must utilize risk reversal, such as guarantees or a [high-ticket CPA model](/learn/cpa-high-ticket).
-*   **Avoid the Retainer Trap:** When hiring help for client attraction, understand why the [retainer vs performance](/learn/retainer-vs-performance) agency model matters to your bottom line.
+* **Check the first introduction.** Give past clients a [short note they can forward](/learn/coaching-referral-system) to someone facing a problem you coach on.
 
 ## The Illusion of the "Coaching" Product
 

@@ -1,7 +1,7 @@
 ---
 title: "How to structure a coaching consultation"
 date: "2026-06-24"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Open by agreeing on what the caller wants to decide. Leave room at the end for them to say they need more time."
 related: ["coaching-discovery-call-script","coaching-discovery-call-questions","coaching-call-follow-up"]
 ---
@@ -20,7 +20,7 @@ High-ticket sales are not random. They are the result of a highly engineered, ps
 
 When you charge premium prices ($5,000 to $25,000+), your prospect expects a premium experience. They do not want to lead the call. They want an authoritative expert to grab them by the hand, diagnose their deepest issues, and present a logical, undeniable path to their desired outcome.
 
-In this comprehensive guide, we are going to break down the exact **coaching enrollment call** framework used by the top 1% of coaches to close deals with ease and conviction.
+For a 30-minute example, spend five minutes agreeing on the decision, 15 exploring a recent situation, five discussing fit and five agreeing on a next step. If the person needs time, ask when they would welcome a follow-up.
 
 ## What is a Coaching Consultation Framework?
 

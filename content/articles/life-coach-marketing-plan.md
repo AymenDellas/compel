@@ -1,7 +1,7 @@
 ---
 title: "A marketing plan for life coaches"
 date: "2026-05-07"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Choose one situation a prospective client can describe in their own words. Try one referral source and follow enquiries through to attendance."
 related: ["life-coach-niche-selection","life-coach-instagram-strategy","how-to-get-coaching-clients-online"]
 ---
@@ -113,7 +113,7 @@ When a lead finally books, your job isn't done. The discovery call is where the 
 
 ## Step 5: Leveraging the Right Business Model
 
-Many coaches struggle with cash flow because they use outdated pricing models. The debate between retainers and performance models is ongoing. Read our breakdown of [retainer vs performance](/learn/retainer-vs-performance) to understand the pros and cons.
+Set a monthly budget for the time and tools you can sustain. Compare each source of enquiries by the number of suitable clients who start, allowing time for people to decide.
 
 ## Key Metrics to Track in Your Marketing Plan
 
@@ -132,7 +132,7 @@ Once your baseline life coach marketing plan is functioning and profitable, it's
 
 ### Strategic Partnerships
 
-Partnering with complementary businesses can provide a massive influx of warm leads. If you are a life coach focusing on stress management, partner with high-end gyms, functional medicine doctors, or even [/coaches/career-coaching](/coaches/career-coaching) professionals who have clients struggling with burnout.
+Partnering with complementary businesses can provide a massive influx of warm leads. If you are a life coach focusing on stress management, partner with high-end gyms, functional medicine doctors, or even [career coaches](/coaches/career-coaching) who have clients struggling with burnout.
 
 ### Group Coaching Models
 

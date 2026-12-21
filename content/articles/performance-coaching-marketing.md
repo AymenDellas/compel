@@ -1,7 +1,7 @@
 ---
 title: "How performance coaches explain their work"
 date: "2026-06-08"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Choose an observable behaviour the client wants to improve under pressure. Show how you would review it together after the event."
 related: ["executive-coaching-brand-positioning","coaching-landing-page-best-practices","executive-coaching-roi"]
 ---
@@ -78,9 +78,9 @@ You must control the frame of the conversation. Do not be overly deferential jus
 
 ## Navigating Marketing Partnerships
 
-Because performance coaches operate in such a niche, high-ticket space, traditional marketing agencies rarely understand how to position them. Agencies often apply generic lead generation tactics that severely damage the coach's premium brand. Furthermore, these agencies usually demand massive monthly retainers.
+A team manager arranging support for a season needs different information from an athlete preparing for one event.
 
-We highly recommend reviewing our analysis of [retainer vs performance](/learn/retainer-vs-performance) before outsourcing your marketing.
+Ask a potential partner to demonstrate the athlete and team routes separately. Use the [website proposal checklist](/learn/retainer-vs-performance) to verify who will maintain them.
 
 ## Build Your Elite Acquisition Engine
 

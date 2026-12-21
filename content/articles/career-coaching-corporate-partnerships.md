@@ -1,7 +1,7 @@
 ---
 title: "How career coaches work with employers"
 date: "2026-05-27"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Give the HR buyer a clear scope for the engagement. Tell employees which updates their employer will receive before they enrol."
 related: ["executive-coaching-corporate-clients","career-coaching-group-program","qualify-coaching-prospects"]
 ---
@@ -98,7 +98,7 @@ Adapt your standard [coaching discovery call script](/learn/coaching-discovery-c
 
 ## Step 5: Scaling Your B2B Outreach with the Right Partner
 
-Transitioning to B2B requires a sophisticated approach to outreach and funnel management. Many coaches attempt to hire traditional lead generation agencies that charge $3,000 to $5,000 per month in retainers just to send spammy LinkedIn messages. This rarely works and drains your capital. Read [retainer vs performance](/learn/retainer-vs-performance) to understand why the agency model is broken.
+Ask your contact to forward a short outline to HR. Include who the programme serves, what you report to the sponsor and how employees can start a private conversation. [See an example of separate sponsor and participant invitations](/coaches/executive-coaching).
 
 ## Elevate Your Practice to the Enterprise Level
 

@@ -104,7 +104,7 @@ You must be able to visually map out a prospect's journey.
 ### 3. Native Calendar Integration
 Your email software must talk to your calendar (Calendly, Acuity, etc.). When a prospect books a [discovery call](/learn/coaching-discovery-call-script), the calendar software must immediately ping the email software to apply a `Call Booked` tag. This tag should automatically pull the prospect out of any promotional sequences so you don't pitch someone who is already scheduled to speak with you.
 
-When you are structuring [retainer vs performance](/learn/retainer-vs-performance) deals, this level of professionalism and tracking is required to justify premium pricing.
+Try a test booking while the email sequence is active. The next invitation should stop. Move the appointment and check that only the new time appears in the reminder. If you want someone to maintain these rules, see [how Compel manages follow-up](/coaching-funnels).
 
 ## Conclusion: Don't Let Tech Kill Your Momentum
 

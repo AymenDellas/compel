@@ -1,12 +1,18 @@
 ---
 title: "How to get coaching clients online, from first enquiry to referral"
 date: "2026-05-17"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "If you’re starting out, begin with a conversation about a specific problem. If people already find you, check what happens after the introduction."
 related: ["increase-coaching-discovery-calls","coaching-referral-system","executive-coaching-lead-generation"]
 ---
 
 Think about the last person who asked what you do. If you can’t remember one, start by finding someone who recognises the problem you coach on. If several people come to mind, follow the most recent conversation to the point where it stopped.
+
+## Start with the part that needs attention
+
+- Nobody has asked about your coaching yet. Try [one introduction a past colleague can forward](/learn/coaching-referral-system).
+- People open your page but leave without booking. Check [where the booking process stalls](/learn/why-funnel-leaking).
+- People book but few are a fit. Test [one screening question](/learn/qualify-coaching-prospects) before adding more slots.
 
 ## Getting your first coaching client
 

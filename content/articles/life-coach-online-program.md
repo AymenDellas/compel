@@ -1,7 +1,7 @@
 ---
 title: "How to plan an online life coaching programme"
 date: "2026-05-19"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Decide which exercises participants can complete independently. Make it clear how they can reach you when they get stuck."
 related: ["coaching-passive-income","coaching-group-vs-one-on-one","coaching-package-structure"]
 ---
@@ -97,7 +97,7 @@ As soon as someone opts into your funnel, they should receive a meticulously cra
 
 Scaling an online life coaching program requires significant traffic. While organic strategies (like those detailed in [scaling linkedin](/learn/scaling-linkedin)) are great, paid ads are usually necessary for massive scale.
 
-Many coaches burn thousands of dollars hiring traditional marketing agencies that charge high monthly retainers regardless of performance. We strongly advise against this. Read our breakdown on [retainer vs performance](/learn/retainer-vs-performance) to understand the risks.
+Before outsourcing a launch, ask for a demonstration of what a visitor sees, what happens after enrolment and how to change the follow-up emails yourself.
 
 ## Stop Trading Time for Money
 

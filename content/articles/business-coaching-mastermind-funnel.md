@@ -1,7 +1,7 @@
 ---
 title: "How to fill a business coaching mastermind"
 date: "2026-06-11"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Describe a decision a member could bring to the room. Explain how you handle competing businesses before asking someone to apply."
 related: ["business-coaching-group-programs","qualify-coaching-prospects","business-coaching-workshop-funnel"]
 ---
@@ -48,7 +48,7 @@ This application must be intimidating. If it only asks for name and email, you a
 - What is your superpower that you will bring to the group?
 - Are you prepared to invest $X,XXX today to solve this problem?
 
-This friction does two things: it guarantees you only speak to highly qualified leads, and it psychologically positions you as the prize. The prospect is now trying to prove their worth to you.
+Use a question that helps you decide whether the group can support the applicant. Compare suitable attendees before and after adding it, since a longer application may also deter good candidates.
 
 ### Step 3: The "Fit" Interview (Not a Sales Call)
 

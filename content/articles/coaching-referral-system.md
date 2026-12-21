@@ -1,7 +1,7 @@
 ---
 title: "How to ask for a coaching referral"
 date: "2026-05-31"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Give a past client a short note they can forward privately. Let the person receiving it decide whether to contact you."
 related: ["business-coaching-client-acquisition","executive-coaching-lead-generation","how-to-get-coaching-clients-online"]
 ---
@@ -97,3 +97,5 @@ A true system runs without your constant intervention. You need to build referra
 
 1.  **The Welcome Packet:** In your new client onboarding document, state clearly: "Our business grows through word-of-mouth. If we deliver exceptional results for you, we will ask for a referral at the end of our first 90 days." You are setting the expectation on day one.
 2.  **The [Email Sequence](/learn/coaching-email-nurture-sequence):** Set up an automated email in your CRM that triggers 60 days into a client engagement, asking them for feedback. If they rate their experience highly, an automated follow-up email provides the exact referral templates mentioned above.
+
+If you offer a reward for introductions, tell both people what the referrer receives. Track those introductions separately from unpaid recommendations so you can compare the quality of the resulting calls.

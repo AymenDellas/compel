@@ -1,7 +1,7 @@
 ---
 title: "How to follow up after a coaching webinar"
 date: "2026-05-06"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Give attendees a way to act on the exercise they completed. Send people who missed the session a separate route to the recording."
 related: ["business-coaching-workshop-funnel","coaching-launch-email-sequence","coaching-email-segmentation"]
 ---
@@ -116,7 +116,7 @@ Run ads to people who registered but didn't show up, pointing them directly to t
 
 ## Aligning Webinars with Your Greater Business Strategy
 
-A webinar is not an isolated tactic; it must integrate with your entire business model. Whether you are running a [retainer vs performance](/learn/retainer-vs-performance) coaching model, the goal of the webinar is to position you as the premium, undeniable choice in your market.
+Give attendees a next step tied to the question they came to answer. If you taught a way to delegate a decision, ask what they want to hand over before offering a discovery call.
 
 Webinars are particularly effective for selling high-ticket masterminds, group coaching, and one-on-one consulting. Because of the length of the medium, you have the necessary time to build the immense trust required for someone to wire you five figures.
 

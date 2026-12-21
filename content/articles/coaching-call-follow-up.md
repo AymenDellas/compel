@@ -1,7 +1,7 @@
 ---
 title: "How to follow up after a coaching discovery call"
 date: "2026-06-20"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Use the prospect’s own words for the decision they’re weighing. Send what you agreed to send and confirm who will follow up."
 related: ["coaching-consultation-framework","coaching-email-subject-lines","coaching-crm-tools"]
 ---
@@ -122,10 +122,12 @@ Your follow-up strategy will fail if you have a [leaky funnel](/learn/why-funnel
 
 Furthermore, if you are relying heavily on organic channels like [scaling with LinkedIn](/learn/scaling-linkedin), your follow-up shouldn't just be in their email inbox. It should be in their feed. When they are in the "maybe" phase, seeing you post a highly authoritative, viral piece of content on LinkedIn can often be the exact trigger that pushes them to buy.
 
-## Automating Your Coaching Call Follow-Up System
+## Three next steps to agree before you hang up
 
-Do not try to manage this in a spreadsheet. If you do, leads will fall through the cracks.
+**They need a sponsor’s approval.** “I’ll send you the one-page outline today. You mentioned you’re meeting HR on Thursday. Would Friday be a useful time to check in?”
 
-You must use a CRM to automate these touchpoints. However, building these automations, writing the copy, and tracking the data is a full-time job.
+**They’re unsure about timing.** “Would you like me to check back after your team changes in March, or would you prefer to get in touch yourself?”
 
-Most coaches don't have the technical skills to build this out, and traditional marketing agencies charge massive, unjustified monthly retainers to do it for them.
+**They decline.** “Thanks for letting me know. I’ll close this out here.” Close the enquiry and stop the sales sequence.
+
+Only schedule the check-in the person agreed to. If several people handle your inbox, record who owns the next reply. Here’s [how Compel manages booking and follow-up](/coaching-funnels) for a coaching practice.

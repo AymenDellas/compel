@@ -1,7 +1,7 @@
 ---
 title: "How podcast listeners become coaching clients"
 date: "2026-04-21"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Give listeners a short page address they can remember. Open that page with the example you discussed on the episode."
 related: ["coaching-content-marketing-strategy","coaching-thought-leadership","increase-coaching-discovery-calls"]
 ---
@@ -11,7 +11,7 @@ related: ["coaching-content-marketing-strategy","coaching-thought-leadership","i
 * **The "Trojan Horse" Strategy:** The best way to use a podcast for B2B coaches is not necessarily building a massive audience, but interviewing your exact ideal prospects. 
 * **Solo Episodes = Authority:** While interviews are great for networking, solo episodes are where you demonstrate your unique mechanism and convert listeners into buyers.
 * **Always Have a Funnel:** A podcast without a clear call-to-action to a lead magnet or [discovery call](/learn/coaching-discovery-call-script) is just a hobby. **Coaching podcast lead generation** requires intentional funnel architecture.
-* **De-Risk Your Marketing:** You don't need to spend thousands on podcast ads. Partner with a performance agency to capture and convert the organic demand your podcast generates.
+* **Give listeners one useful link.** Send them to the exercise from the episode and explain when a call would help.
 
 ---
 
@@ -147,5 +147,6 @@ A **coaching podcast** is not a megaphone to shout your opinions into the void. 
 
 Whether you use the Trojan Horse networking strategy or focus on deep-dive solo episodes, the key to **coaching podcast lead generation** is consistency, value, and integration into a larger funnel. Stop treating your podcast like a hobby and start treating it like a core pillar of your sales architecture.
 
-### Tired of Paying Agency Retainers With Zero ROI?
-Producing a great podcast takes time and energy. The last thing you want is to drive those hard-earned listeners to a clunky website or a broken funnel. Many coaches get burned by agencies charging massive monthly retainers with no guarantee of results. It is vital to understand the difference between a [retainer vs performance](/learn/retainer-vs-performance) model.
+### Check the link a listener actually uses
+
+Open the show notes on your phone. Can you find the resource you mentioned, and does the invitation match the episode? Compare [booking rates for podcast visitors](/tools/discovery-call-calculator) separately from direct referrals.

@@ -1,12 +1,18 @@
 ---
 title: "Why a coaching website gets visitors but few enquiries"
 date: 2026-06-25
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Follow one visit from the referral link to the confirmation email. Check where the prospect has to guess what happens next."
 related: ["increase-coaching-discovery-calls","coaching-website-conversion-rate","coaching-abandoned-booking-emails"]
 ---
 
 Open the exact link your last prospect received. Start there even if it skips your homepage. Check the experience from that person’s first question through to a confirmed meeting.
+
+## Where did the last referral stop?
+
+For example, 200 visitors reach your offer, 30 open the calendar and six book. That’s 15% opening the calendar, 20% of openers finishing and 3% of all visitors booking. Four attend and two are a fit. That leaves **one qualified attendee per 100 visitors**.
+
+Check the invitation if visitors never open the calendar. Try finding a time on a phone if they open it and leave. If people attend but need a different service, review the screening question before adding more slots.
 
 ## Visitors read but never enquire
 
@@ -31,3 +37,5 @@ A prospect who asks whether their company can pay needs an answer before a remin
 Review the reasons you declined recent enquiries. If a pattern appears, describe who you work with more clearly on the page. Use a [short fit question](/learn/qualify-coaching-prospects) when an answer changes what you’d offer.
 
 Keep a dated record of the first change you make. Compare attended, suitable conversations from the same source before drawing conclusions.
+
+If you need someone to make the changes and check the results with you, see [how Compel rebuilds and manages the booking process](/coaching-funnels).

@@ -1,7 +1,7 @@
 ---
 title: "Discovery call questions for coaches"
 date: "2026-06-18"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Choose a question that uncovers a recent example. Follow the answer before moving to the next item on your list."
 related: ["coaching-discovery-call-script","coaching-consultation-framework","qualify-coaching-prospects"]
 ---
@@ -93,8 +93,6 @@ If you are paying for ads, your lead cost is high. Understanding your [CPA for h
 
 A weak discovery call wastes your marketing budget.
 
-## Let Us Handle the Leads, You Handle the Questions
+## Use one answer to improve your next invitation
 
-You cannot master the art of the discovery call if you only take two calls a week. Sales is a repetition game. If your calendar is empty, you don't have enough at-bats to get good at asking these questions.
-
-Many coaches try to fix an empty calendar by hiring expensive marketing agencies on a [retainer vs performance](/learn/retainer-vs-performance) basis, only to burn thousands of dollars with nothing to show for it.
+If several people ask the same question about price or timing, answer it before the calendar opens. Save more personal questions for the call. Here’s [what 11 coaching pages revealed about duration and cost](/learn/discovery-call-length-and-cost).

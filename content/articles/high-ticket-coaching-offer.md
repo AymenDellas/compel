@@ -1,7 +1,7 @@
 ---
 title: "What to include in a high-ticket coaching offer"
 date: "2026-05-04"
-updated: 2026-09-24
+updated: "2026-12-21"
 excerpt: "Explain which decisions clients can bring to you between sessions. That detail helps buyers compare the level of support they’re considering."
 related: ["coaching-package-structure","coaching-pricing-strategy","high-ticket-coaching-funnel"]
 ---
@@ -79,7 +79,7 @@ By combining these elements, you create an offer that is impossible to compare a
 
 ## Step 5: Implement Risk Reversal
 
-As discussed in our guide on [retaining clients vs performance models](/learn/retainer-vs-performance), risk is the biggest barrier to high-ticket sales.
+Ask what the buyer needs to check before deciding. They might need to know the time commitment, whether they can pause or who approves the expense.
 
 When a prospect is considering a $10,000 investment, their brain is screaming, "What if this doesn't work?"
 

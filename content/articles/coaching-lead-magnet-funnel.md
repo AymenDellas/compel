@@ -1,7 +1,7 @@
 ---
 title: "How to turn a coaching download into a conversation"
 date: "2026-05-12"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Give the reader a useful result before suggesting a call. A natural next step is to discuss the part they couldn’t resolve alone."
 related: ["coaching-lead-magnet-ideas","coaching-opt-in-page-design","coaching-welcome-email-sequence"]
 ---
@@ -79,7 +79,7 @@ Challenge a common industry myth. For example, if you help clients with [scaling
 Make a clear, undeniable offer to book a call. Recap the value you have provided over the past week, highlight case studies, and issue a strong call to action with urgency.
 
 ### Stage 4: The Transition to the Main List
-If they complete the sequence without booking a call, do not discard them. Move them to your general broadcast list. Continue providing high-value content, sending out weekly newsletters, and periodically making offers. A prospect might sit on your list for six months before they are finally ready to book a high-ticket [retainer vs performance](/learn/retainer-vs-performance) coaching package.
+At the end of the sequence, invite readers to choose whether they want ongoing updates. Only send a regular newsletter to those who opted in. Stop booking invitations as soon as someone chooses a time.
 
 ## Traffic Sources for Lead Magnets
 
