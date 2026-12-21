@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { useToolResult } from '@/components/useToolResult';
 
 const fields = [
   { key: 'visitors', label: 'Landing page visitors', hint: 'Unique visitors to the offer page' },
@@ -28,6 +29,8 @@ export default function FunnelCalculator() {
     && counts.attended <= counts.booked
     && counts.clients <= counts.attended
     && (!showQualified || counts.qualified <= counts.attended);
+
+  useToolResult(valid);
 
   const stages = [
     { label: 'Visitor → lead', numerator: counts.leads, denominator: counts.visitors, lost: counts.visitors - counts.leads },

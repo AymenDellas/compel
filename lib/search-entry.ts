@@ -6,6 +6,8 @@ const expiry = 30 * 60 * 1000;
 function channel() {
   const params = new URLSearchParams(location.search);
   if (params.has('gclid') || params.has('msclkid') || /^(paid|cpc|ppc)/i.test(params.get('utm_medium') || '')) return 'campaign';
+  // ChatGPT can add this source even when the browser omits the referrer.
+  if (params.get('utm_source')?.toLowerCase() === 'chatgpt.com') return 'chatgpt';
   const origin = document.referrer && new URL(document.referrer);
   if (!origin || origin.origin === location.origin) return 'direct_or_unknown';
   const host = origin.hostname.replace(/^www\./, '');
@@ -51,5 +53,18 @@ export function trackLead(event: 'application_start' | 'review_start' | 'generat
     });
   } catch {
     // The form and its receipt work independently of Analytics.
+  }
+}
+export function trackPublicAction(event: 'tool_result' | 'service_view') {
+  try {
+    const context = entry();
+    if (!context) return;
+    window.gtag?.('event', event, {
+      public_page: location.pathname,
+      entry_page: context.path,
+      entry_channel: context.channel,
+    });
+  } catch {
+    // Calculation, navigation and application submission must still work.
   }
 }

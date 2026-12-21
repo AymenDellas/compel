@@ -13,6 +13,14 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      // Keep API submissions and private pages outside the public hostname redirect.
+      ...['/', '/about', '/terms', '/privacy', '/coaching-funnels', '/learn/:path*', '/coaches/:path*',
+        '/tools/:path*', '/research/:path*', '/sitemap.xml', '/sitemaps/:path*'].map(source => ({
+        source,
+        has: [{ type: 'host', value: 'www\\.getcompel\\.co' }],
+        destination: 'https://getcompel.co' + source,
+        permanent: true,
+      })),
       // Legacy niche slug redirects (301 permanent)
       {
         source: '/coaches/biz',

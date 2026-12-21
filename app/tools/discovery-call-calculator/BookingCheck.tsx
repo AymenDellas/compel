@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { useToolResult } from '@/components/useToolResult';
 
 const sample = ['200', '30', '6'];
 const labels = ['Visitors to the offer', 'People who opened the calendar', 'People who confirmed a time'];
@@ -15,6 +16,7 @@ export default function BookingCheck() {
     : opens > visitors ? 'Count each visitor once. Calendar visitors can’t exceed offer visitors.'
     : booked > opens ? 'Confirmed callers can’t exceed the number who opened the calendar.'
     : '';
+  useToolResult(!error && !example);
   const checks = [
     ['Opened the calendar', opens, visitors],
     ['Completed a booking', booked, opens],

@@ -9,7 +9,7 @@
     "test:search": "node --test scripts/test-search.mjs",
     "start": "next start",
     "lint": "next lint",
-    "test": "node --test scripts/test-leads.mjs"
+    "test": "node --test scripts/test-leads.mjs scripts/test-entry.mjs"
   },
   "dependencies": {
     "@neondatabase/serverless": "^1.2.1",
