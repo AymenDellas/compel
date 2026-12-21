@@ -1,7 +1,7 @@
 ---
 title: "What belongs on a coaching landing page"
 date: "2026-06-03"
-updated: "2026-11-16"
+updated: "2026-12-21"
 excerpt: "Show one situation the reader might bring to a call. Place the next step where they can see what accepting the invitation involves."
 related: ["coaching-landing-page-examples","coaching-page-copywriting","coaching-booking-page-best-practices"]
 ---
@@ -41,3 +41,5 @@ Check the actual page at a narrow screen width. The headline, service descriptio
 Invite a person who resembles your intended client to read the page. Ask what they think you offer, who it is for and what they would do next. Their explanation can reveal gaps that are difficult to notice when you already know the business.
 
 Use that feedback alongside the [enquiry journey template](/learn/coaching-funnel-template) to decide what deserves attention first.
+
+Check the line above the calendar on a phone. In [our review of call length and cost](/learn/discovery-call-length-and-cost), four of 11 pages gave both a duration and an explicit statement that the first conversation was free. If you charge, show the fee and currency instead.

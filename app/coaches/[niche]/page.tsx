@@ -108,7 +108,11 @@ export default async function NichePage({ params }: Props) {
                 <p>{example.calendar}</p>
                 <p>We connect your calendar and write the email that follows. Here’s how that reminder could read.</p>
                 <p>“{example.reminder}”</p>
-                {niche === 'executive-coaching' && <p>See <Link href="/learn/executive-coaching-discovery-call-length">what 22 coaching pages tell visitors about call length</Link>.</p>}
+                {niche === 'executive-coaching' && <>
+                  <p>For a sponsor, the message changes. “Before we meet, think of one change you’d hope to see in the director’s first quarter. We’ll discuss how we’d agree on goals and what remains confidential.”</p>
+                  <p>See <Link href="/learn/executive-coaching-discovery-call-length">what 22 coaching pages tell visitors about call length</Link> and <Link href="/learn/discovery-call-length-and-cost">how often cost and length appear together</Link> in a separate sample.</p>
+                </>}
+                {niche === 'business-coaching' && <p>After the call, record whether delegation was the right issue. If the owner still works alone, close the enquiry or agree on a time to revisit it after their first hire.</p>}
               </>
             )}
             <h2>When a rebuild fits</h2>

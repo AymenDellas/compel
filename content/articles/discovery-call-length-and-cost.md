@@ -1,7 +1,7 @@
 ---
 title: "Do coaches show how long a discovery call takes and what it costs?"
 date: "2026-12-19"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Of 11 coaching pages we checked, four explicitly described the introductory call as free and gave a length or a time range."
 related: ["executive-coaching-discovery-call-length","coaching-booking-page-best-practices","increase-coaching-discovery-calls"]
 ---
@@ -39,6 +39,8 @@ Two examples show why the wording matters. [Potential Unlimited](https://www.pot
 - [Potential Unlimited](https://www.potentialunlimited.ca/executive-coaching) · The 75-minute discovery session follows the initial meeting and is excluded.
 
 ## How to check your invitation
+
+If both a leader and a sponsor use the same link, show each person what to expect. Compare [two sample invitations for executive coaching](/coaches/executive-coaching).
 
 If your first call is free and lasts half an hour, “Talk through one leadership decision · 30 minutes · Free” gives a visitor practical information before they open your calendar. If you charge, state the actual fee and currency instead. Check that the appointment title and confirmation agree with the page.
 

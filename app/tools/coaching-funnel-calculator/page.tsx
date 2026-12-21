@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import ArticleCTA from '@/components/ArticleCTA';
 import Footer from '@/components/Footer';
 import FunnelCalculator from '@/components/FunnelCalculator';
 
@@ -26,7 +27,7 @@ export default function CoachingFunnelCalculatorPage() {
         <header className="mb-12 max-w-3xl">
           <p className="mb-4 font-mono text-xs uppercase tracking-[0.2em] text-accent">Free tool for coaches</p>
           <h1 className="text-4xl font-bold tracking-tight sm:text-6xl">Coaching funnel conversion calculator</h1>
-          <p className="mt-6 text-lg leading-relaxed text-neutral-300">Enter your real visitor, lead, booking, attendance, and client counts. See the conversion rate at each step without relying on a generic industry benchmark.</p>
+          <p className="mt-6 text-lg leading-relaxed text-neutral-300">Enter your real visitor, lead, booking, attendance, and client counts. If you track which attendees fit your practice, add that number too. See the conversion rate at each step without relying on a generic industry benchmark.</p>
         </header>
         <p className="mb-6">No enquiry form before your calendar? <Link className="underline text-accent" href="/tools/discovery-call-calculator">Use the direct booking calculator</Link>.</p>
         <FunnelCalculator />
@@ -42,6 +43,7 @@ export default function CoachingFunnelCalculatorPage() {
             <h2>Two sources, the same number of calls</h2>
             <p>Suppose 40 referrals lead to 12 enquiries and 6 bookings. Then 300 visitors from a LinkedIn post lead to 30 enquiries and 6 bookings. Half the referred leads booked, compared with one in five from the post. A combined figure would hide that difference.</p>
             <p>Run each group separately. Follow the same people through to a decision, even if their call falls next month. If visitors go straight to a calendar, use confirmed bookings divided by unique visitors for your <Link href="/learn/coaching-website-conversion-rate">website booking rate</Link>.</p>
+            <p>To measure qualified attendance, divide the number of suitable attendees by unique offer visitors. Two suitable attendees from 200 visitors means one per 100. Before changing your form, check <Link href="/learn/discovery-call-length-and-cost">whether your invitation explains both cost and duration</Link>.</p>
             <p>See how a redesign could work for <Link href="/coaches/executive-coaching">executive coaches</Link> or <Link href="/coaches/business-coaching">business coaches</Link>.</p>
           </div>
           <h2 className="mt-12 text-2xl font-semibold">Learn what to improve next</h2>
@@ -51,6 +53,7 @@ export default function CoachingFunnelCalculatorPage() {
             <li><Link className="text-accent underline underline-offset-4" href="/learn/coaching-website-conversion-rate">Understand coaching website conversion rates</Link></li>
           </ul>
         </section>
+        <ArticleCTA />
       </main>
       <Footer />
     </div>

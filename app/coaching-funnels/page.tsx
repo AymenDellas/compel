@@ -49,6 +49,8 @@ export default function CoachingFunnels() {
         <h2>When a managed funnel makes sense</h2>
         <p>If the same questions come up before every booking, or enquiries sit unanswered between sessions, we can take that work off your plate. You still decide who you coach and handle the sales conversation.</p>
         <p>This work depends on people already finding you. If you need your first introduction, start with <Link href="/learn/how-to-get-coaching-clients-online">how to get coaching clients</Link>. If you want to run it yourself, use the <Link href="/learn/coaching-funnel-template">referral template</Link>.</p>
+        <h2>What can visitors check before they book?</h2>
+        <p>In our <Link href="/learn/discovery-call-length-and-cost">study of 11 coaching pages</Link>, four gave a duration and explicitly said the first conversation was free. In a separate <Link href="/learn/executive-coaching-discovery-call-length">review of 22 pages</Link>, 13 gave a duration. These observations help us decide what to check. Your own numbers tell us what happens next.</p>
         <h2>How we’ll judge the change</h2>
         <p>We agree on what a suitable enquiry looks like and compare your numbers before and after launch. We count people who attend and fit your offer separately from everyone who books. You can <Link href="/tools/discovery-call-calculator">check your current booking rate</Link> now.</p>
         <h2>Who manages my funnel after launch?</h2>

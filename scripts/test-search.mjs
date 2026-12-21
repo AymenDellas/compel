@@ -118,3 +118,34 @@ test('every public Apply link targets the actual two-field homepage form', () =>
     assert.equal(target.href, 'https://getcompel.co/#application', page);
   }
 });
+test('prominent research links expose each source dataset and the original denominators', () => {
+  const duration = '/learn/executive-coaching-discovery-call-length';
+  const price = '/learn/discovery-call-length-and-cost';
+  for (const path of ['/', '/learn', '/coaching-funnels', '/tools/discovery-call-calculator']) {
+    const main = html(path).split('<main')[1].split('</main>')[0];
+    assert.ok(links(main).includes(duration) && links(main).includes(price), path);
+  }
+  const file = '/research/executive-discovery-calls-2026-12.csv';
+  const report = html(duration);
+  const rows = fs.readFileSync('public' + file, 'utf8').trim().split(/\r?\n/).slice(1);
+  assert.equal(rows.length, 22);
+  assert.equal(rows.filter(row => row.includes('","yes","')).length, 13);
+  const urls = rows.map(row => row.split('","')[3]);
+  assert.equal(new Set(urls).size, 22);
+  for (const url of urls) assert.ok(links(report).includes(url), url);
+  assert.ok(links(report).includes(file));
+  assert.ok(report.includes('"contentUrl":"https://getcompel.co' + file + '"'));
+  assert.ok(links(report).includes(price));
+  assert.match(html(price), /<table class="study-counts"/);
+});
+
+test('relevant guides link to managed implementation in the actual article', () => {
+  for (const slug of ['why-funnel-leaking', 'coaching-landing-page-examples', 'coaching-booking-page-best-practices',
+    'qualify-coaching-prospects', 'coaching-call-follow-up', 'executive-coaching-lead-generation']) {
+    const article = html('/learn/' + slug).split('<article')[1].split('</article>')[0];
+    assert.ok(links(article).includes('/coaching-funnels'), slug);
+  }
+  for (const path of guides) {
+    assert.doesNotMatch(html(path), />retainer vs performance(?: models)?<\/a>/i, path);
+  }
+});

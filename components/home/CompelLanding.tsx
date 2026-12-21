@@ -1,3 +1,5 @@
+import Link from 'next/link';
+import DiscoveryResearch from '../DiscoveryResearch';
 import { ArrowDown, ArrowUpRight, CalendarX2, ClipboardList, MessageCircleQuestion, Clock4, MailMinus, Sparkle } from 'lucide-react';
 import { hero, problem, system, study, processSteps, faq, application } from '@/content/home';
 import Footer from '../Footer';
@@ -32,7 +34,7 @@ export default function CompelLanding() {
           {['Enquiry', 'Qualified', 'Booked', 'Attended'].map(label =>
             <span key={label}><i><Tick /></i>{label}</span>)}
         </Reveal>
-        <p>{hero.support}</p>
+        <p>{hero.support} <Link className="research-link" href="/coaching-funnels">See what we manage</Link>.</p>
       </section>
 
       <section className="loss" aria-labelledby="loss-title">
@@ -98,6 +100,15 @@ export default function CompelLanding() {
             {body.map(text => <p key={text}>{text}</p>)}
           </li>)}
         </ol>
+      </section>
+      <section className="studio-wrap home-research" aria-labelledby="home-research-title">
+        <header className="section-intro">
+          <span className="small-label">Original research by Compel</span>
+          <h2 id="home-research-title">What can a referral tell before they book?</h2>
+          <p>We looked for two details a visitor might need before opening a calendar. How much time should they set aside, and will they pay for the call?</p>
+        </header>
+        <DiscoveryResearch />
+        <p>These separate studies describe what each page said. We didn’t measure bookings. <Link className="research-link" href="/tools/discovery-call-calculator">Check your own booking rate</Link>.</p>
       </section>
       <section className="studio-wrap split-section faq" id="faq" aria-labelledby="questions-title">
         <h2 className="section-aside" id="questions-title">{faq.heading}</h2>

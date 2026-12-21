@@ -74,19 +74,22 @@ export default async function ArticlePage({ params }: Props) {
   const suggested: string[] = Array.isArray(article.related) ? article.related : [];
   const relatedArticles = suggested.flatMap(slug => articles.get(slug) ?? []);
   const isResearch = article.slug === 'discovery-call-length-and-cost';
+  const isDurationStudy = article.slug === 'executive-coaching-discovery-call-length';
   const isCase = article.slug === 'compel-application-redesign';
-  const dataset = isResearch && {
+  const dataset = (isResearch || isDurationStudy) && {
     '@context': 'https://schema.org',
     '@type': 'Dataset',
-    name: 'Discovery call length and cost on 11 coaching pages',
+    name: isDurationStudy ? 'Introductory call duration on 22 executive coaching pages' : 'Discovery call length and cost on 11 coaching pages',
     description: article.excerpt,
-    url: 'https://getcompel.co/learn/discovery-call-length-and-cost',
+    url: `https://getcompel.co/learn/${article.slug}`,
     creator: { '@type': 'Organization', name: 'Compel', '@id': 'https://getcompel.co/#organization' },
     datePublished: article.date,
     distribution: {
       '@type': 'DataDownload',
       encodingFormat: 'text/csv',
-      contentUrl: 'https://getcompel.co/research/discovery-calls-2026-12.csv',
+      contentUrl: isDurationStudy
+        ? 'https://getcompel.co/research/executive-discovery-calls-2026-12.csv'
+        : 'https://getcompel.co/research/discovery-calls-2026-12.csv',
     },
   };
 
@@ -166,7 +169,7 @@ export default async function ArticlePage({ params }: Props) {
 
         <article className="mt-8">
           <header className="guide-heading">
-            <span>{isResearch || article.slug === 'executive-coaching-discovery-call-length' ? 'Research note' : isCase ? 'Inside Compel' : 'Coaching guide'}</span>
+            <span>{isResearch || isDurationStudy ? 'Research note' : isCase ? 'Inside Compel' : 'Coaching guide'}</span>
             <h1 className="text-4xl md:text-5xl font-extrabold tracking-tight mb-4">
               {article.title}
             </h1>
@@ -192,6 +195,15 @@ export default async function ArticlePage({ params }: Props) {
               <div key={label}><span>{label}</span><meter aria-label={String(label)} min={0} max={11} value={Number(count)} /><strong>{count} of 11</strong></div>
             )}
             <small>Compel · 19 December 2026 · Counts overlap</small>
+            <table className="study-counts">
+              <caption>How the 11 pages break down</caption>
+              <thead><tr><th scope="col">First call</th><th scope="col">Duration given</th><th scope="col">Duration unclear</th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Explicitly free</th><td>4</td><td>3</td></tr>
+                <tr><th scope="row">No clear statement that it’s free</th><td>2</td><td>2</td></tr>
+              </tbody>
+            </table>
+            <small>An unstated price doesn’t mean there was a fee.</small>
           </figure>}
 
           <div

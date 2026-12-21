@@ -8,6 +8,7 @@ export default function Footer() {
         <Link href="/coaches/executive-coaching">Executive coaches</Link>
         <Link href="/coaches/business-coaching">Business coaches</Link>
         <Link href="/learn">Coaching guides</Link>
+        <Link href="/learn#field-notes">Original research</Link>
         <Link href="/tools/coaching-funnel-calculator">Funnel calculator</Link>
       </nav>
       <div className="site-colophon">

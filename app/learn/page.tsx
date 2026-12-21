@@ -1,11 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import DiscoveryResearch from '@/components/DiscoveryResearch';
 import Footer from '@/components/Footer';
 import { getAllArticles } from '@/lib/markdown';
 
 export const metadata: Metadata = {
-  title: 'How to Get Coaching Clients and Book More Discovery Calls | Compel',
-  description: 'See examples of coaching websites and booking pages. Use Compel’s free calculator to find where enquiries stop turning into discovery calls.',
+  title: 'Coaching funnel guides, tools and original research | Compel',
+  description: 'Read Compel’s discovery call studies, download the observations and check where coaching enquiries turn into calls with two free calculators.',
   alternates: { canonical: 'https://getcompel.co/learn' },
   openGraph: {
     title: 'Coaching guides and original research | Compel',
@@ -48,7 +49,7 @@ export default function LearnPage() {
         </nav>
         <header className="public-intro">
           <p className="small-label">The journal</p>
-          <h1>How to get coaching clients<br /><em>and book more calls</em></h1>
+          <h1>Coaching funnel guides,<br /><em>tools and research</em></h1>
           <p>
             Start with the part of your practice that needs attention. Find a first client, improve a booking page or follow up after a conversation.
           </p>
@@ -58,6 +59,13 @@ export default function LearnPage() {
           <Link href="/tools/discovery-call-calculator"><span>Direct bookings</span><strong>How many people leave your calendar?</strong>Check calendar opens against confirmed calls →</Link>
           <Link href="/tools/coaching-funnel-calculator"><span>Applications</span><strong>Where do enquiries stop?</strong>Compare visits, applications and sales →</Link>
         </div>
+
+        <section aria-labelledby="field-notes" className="research-index">
+          <h2 id="field-notes">Original research and case studies</h2>
+          <p>Explore the source pages, selection rules and downloadable data for each study. The samples answer different questions and don’t measure booking results.</p>
+          <DiscoveryResearch />
+          <Link className="research-link" href="/learn/compel-application-redesign">Inside Compel · Why we added a field to our own application</Link>
+        </section>
 
         <section aria-labelledby="start-here" className="mb-20">
           <h2 id="start-here" className="mb-6 text-2xl font-semibold">Start here</h2>
@@ -70,13 +78,6 @@ export default function LearnPage() {
               </Link>
             ))}
           </div>
-        </section>
-
-        <section className="study-links" aria-labelledby="field-notes">
-          <h2 id="field-notes">Original research and case studies</h2>
-          <Link href="/learn/discovery-call-length-and-cost">What 11 coaching pages reveal about call length and cost</Link>
-          <Link href="/learn/executive-coaching-discovery-call-length">How long is a discovery call? Our 22-page UK review</Link>
-          <Link href="/learn/compel-application-redesign">Why we added a field to Compel’s own application</Link>
         </section>
 
         <section aria-labelledby="all-guides">
