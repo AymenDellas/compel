@@ -11,7 +11,7 @@ const editorial = localFont({ src: './fonts/InstrumentSerif-Italic.ttf', variabl
 
 const geist = localFont({ src: './fonts/Geist-Latin.woff2', variable: '--font-geist', weight: '100 900', display: 'swap' });
 const title = 'Compel | More Qualified Discovery Calls for Independent Coaches';
-const description = hero.description;
+const description = 'Compel builds booking funnels for independent coaches with existing traffic. Selected case study partners get a free rebuild and 60 days of management after launch.';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://getcompel.co'),

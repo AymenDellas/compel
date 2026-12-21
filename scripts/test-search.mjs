@@ -12,6 +12,23 @@ const calculator = '/tools/coaching-funnel-calculator';
 const pages = ['/', '/learn', '/about', '/privacy', '/terms', calculator, '/tools/discovery-call-calculator', '/coaching-funnels', ...services, ...guides];
 const links = page => [...page.matchAll(/<a\b[^>]*\bhref="([^"]+)"/gi)].map(m => m[1]);
 
+test('the current case study is consistent across sales and guide pages', () => {
+  for (const path of ['/', '/about', '/terms', '/coaching-funnels']) {
+    const page = html(path).split('<body').at(-1).replace(/<script[\s\S]*?<\/script>/g, '');
+    assert.match(page, /60 days (?:of management )?after launch/i, path);
+    assert.match(page, /no service fee, success fee or share of sales/i, path);
+  }
+  for (const path of pages) {
+    const markup = html(path);
+    assert.doesNotMatch(markup, /\$0 upfront|pay on results|performance-based acquisition funnel|30-day measurement window/i, path);
+    if (services.includes(path) || guides.includes(path)) {
+      assert.ok(links(markup).includes('/coaching-funnels#case-study-terms'), path);
+      assert.doesNotMatch(markup, /Review my site for free/);
+    }
+  }
+  assert.match(html('/coaching-funnels'), /id="case-study-terms"/);
+});
+
 test('the home page and journal expose real crawlable links', () => {
   const home = links(html('/'));
   for (const path of ['/learn', calculator, ...services.slice(0, 2)]) assert.ok(home.includes(path), path);

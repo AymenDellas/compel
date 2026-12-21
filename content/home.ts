@@ -1,5 +1,7 @@
+import { programme } from './programme';
+
 export const announcement = {
-  message: "We’re rebuilding and managing coaching funnels for free as part of our first case studies.",
+  message: "Free funnel rebuild and 60 days of management for selected case study partners.",
   action: "See the offer"
 } as const;
 
@@ -104,7 +106,7 @@ export const study = {
   terms: [
     "In return, we’re asking for permission to document the process and share the results as a case study for Compel.",
     "We want other coaches to see exactly what we changed and what difference it made. We’ll agree with you in advance on what we can publish.",
-    "You pay nothing for the work. We don’t take a percentage of your sales, and there’s no obligation to continue working with us afterwards."
+    programme.fee
   ],
   action: "Apply for the case study",
   note: "We’ll review your application and reply by email. You don’t need to book a sales call to apply."
@@ -160,6 +162,10 @@ export const faq = {
       body: [
         "Apply with what you know. If you can tell us roughly how many enquiries or discovery calls you’ve had lately, that’s useful. We can look at what’s being tracked and work out what we’d need to measure before making changes."
       ]
+    },
+    {
+      title: "What do I pay if bookings increase?",
+      body: [programme.summary, programme.fee]
     },
     {
       title: "Will you run ads or find new leads for me?",

@@ -64,7 +64,7 @@ export const NICHE_CONFIG: Record<string, NicheConfig> = {
     slug: 'life-coaching',
     displayName: 'Life Coaches',
     title: 'Website Redesign for Life Coaches | Compel',
-    description: 'Help a visitor decide whether to start a private conversation about a change in their life. Get a free review of your coaching website.',
+    description: 'Help a visitor decide whether to start a private conversation about a change in their life. See how Compel builds a booking page for life coaches.',
     h1Keyword: 'Life Coaches',
     keywords: [
       'life coaching funnel',
@@ -80,7 +80,7 @@ export const NICHE_CONFIG: Record<string, NicheConfig> = {
     slug: 'executive-coaching',
     displayName: 'Executive Coaches',
     title: 'Website Redesign for Executive Coaches | Compel',
-    description: 'Compel redesigns executive coaching websites so referred leaders and HR sponsors can find the right conversation to book. Get a free site review.',
+    description: 'Compel redesigns executive coaching websites so referred leaders and HR sponsors can find the right conversation to book. Explore the case study.',
     h1Keyword: 'Executive Coaches',
     keywords: [
       'executive coaching funnel',

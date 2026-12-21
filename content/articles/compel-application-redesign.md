@@ -1,7 +1,7 @@
 ---
 title: "How Compel changed its own coaching funnel application"
 date: "2026-12-19"
-updated: "2026-12-19"
+updated: "2026-12-21"
 excerpt: "Our previous form accepted a website alone. The new application asks for an email address and the coaching offer link so we know where to reply."
 related: ["coaching-case-study-format","coaching-application-funnel","coaching-booking-page-best-practices"]
 ---
@@ -14,7 +14,7 @@ A coach could send a website address for a free review. We could inspect the sit
 
 ## The decision to add a field
 
-Our current offer involves rebuilding a coaching funnel and managing it for 60 days after launch. The person applying needs a direct reply about fit. We kept the coaching offer link and asked for an email address. We left out the applicant’s name, revenue and monthly bookings. We can discuss those details later if they’re relevant.
+Under the [current case study terms](/coaching-funnels#case-study-terms), selected coaches pay nothing for the rebuild or for 60 days of management after launch. There’s no success fee or share of sales. The person applying needs a direct reply about fit. We kept the coaching offer link and asked for an email address. We left out the applicant’s name, revenue and monthly bookings. We can discuss those details later if they’re relevant.
 
 The form tells applicants that submitting it doesn’t grant permission to publish their work. [See the live application](/#application).
 

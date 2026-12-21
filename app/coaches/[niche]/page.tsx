@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { getAllNiches, getNicheConfig } from '@/lib/niches';
-import { ReviewButton } from '@/components/ReviewButton';
+import { programme } from '@/content/programme';
 import ArticleCTA from '@/components/ArticleCTA';
 import Footer from '@/components/Footer';
 
@@ -78,11 +78,11 @@ export default async function NichePage({ params }: Props) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <div className="studio-wrap public-content">
           <header className="public-intro service-intro">
-            <p className="small-label">Compel · Free site review</p>
+            <p className="small-label">Compel · Case study programme</p>
             <h1>Website redesign for <em>{config.displayName.toLowerCase()}</em></h1>
             <p>{config.challenge}</p>
           </header>
-          <ReviewButton label="Review my site for free" />
+          <Link className="studio-button studio-action" href="/#application">Apply for the case study</Link>
           <div className="public-prose">
             <h2>{example?.heading ?? 'What changes on your site'}</h2>
             <p>{config.approach}</p>
@@ -113,7 +113,7 @@ export default async function NichePage({ params }: Props) {
             )}
             <h2>When a rebuild fits</h2>
             <p>If people already visit your site, we can compare bookings before and after the changes. If you’re still building an audience, start by checking how many prospective clients actually reach your offer.</p>
-            <p>For our first case studies, we rebuild the booking process and manage it for 60 days after launch at no charge. <Link href="/#case-study">See what the study involves</Link>.</p>
+            <p>See <Link href={programme.termsPath}>what Compel manages, what’s included at no charge and what happens after day 60</Link>.</p>
             <p><Link href="/tools/coaching-funnel-calculator">Calculate your current booking rates</Link> or read our <Link href={`/learn/${config.guideSlug}`}>{config.guideLabel.toLowerCase()}</Link>.</p>
           </div>
           <ArticleCTA />

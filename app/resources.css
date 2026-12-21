@@ -1,3 +1,8 @@
+.funnel-intro > p:not(.small-label) { margin-top: 20px; font-size: 18px; line-height: 1.65; max-width: 670px; }
+.funnel-intro p a { color: var(--studio-accent); text-decoration: underline; text-underline-offset: 3px; }
+.funnel-intro .studio-button { margin-top: 24px; }
+#case-study-terms, #field-notes { scroll-margin-top: 110px; }
+
 .guide-heading { padding: 6px 0 28px; border-bottom: 1px solid var(--line); margin-bottom: 32px; }
 .guide-heading > span,.guide-tools span,.service-example span { display: block; font-size: 13px; color: var(--studio-accent); font-weight: 560; margin-bottom: 16px; }
 .journal-article article header > p.guide-summary { font-size: clamp(18px,2vw,21px); color: var(--muted); line-height: 1.6; max-width: 690px; letter-spacing: -.015em; }

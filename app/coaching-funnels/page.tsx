@@ -1,10 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowUpRight } from 'lucide-react';
+import { programme } from '@/content/programme';
 import Footer from '@/components/Footer';
 
 const title = 'Done-for-you sales funnels for independent coaches | Compel';
-const description = 'Compel rebuilds your coaching offer page and connects the booking process to personal follow-up. For coaches with existing traffic and too few qualified calls.';
+const description = 'Compel builds coaching pages, calendars and follow-up emails. Our case study includes a free rebuild and 60 days of management after launch for selected coaches.';
 const url = 'https://getcompel.co/coaching-funnels';
 const images = ['https://getcompel.co/opengraph-image'];
 export const metadata: Metadata = {
@@ -21,10 +22,11 @@ export default function CoachingFunnels() {
   return <div className="public-page">
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(service) }} />
     <main id="main-content" className="studio-wrap public-content">
-      <header className="public-intro">
-        <p className="small-label">For independent coaches</p>
+      <header className="public-intro funnel-intro">
+        <p className="small-label">Done-for-you funnels for independent coaches</p>
         <h1>Turn more referrals into <em>qualified discovery calls.</em></h1>
-        <p>You’re getting introductions, but too few turn into conversations. Compel builds and manages the sales funnel behind your coaching offer, from the page a referral opens to the email after your call.</p>
+        <p>Compel builds your coaching page, connects it to your calendar and manages follow-up. You decide who fits your practice and take the calls.</p>
+        <p>{programme.summary} <Link href="#case-study-terms">See the terms</Link>.</p>
         <Link href="/#application" className="studio-button">Apply for the free case study <ArrowUpRight size={17} aria-hidden="true" /></Link>
       </header>
       <div className="service-example">
@@ -49,9 +51,17 @@ export default function CoachingFunnels() {
         <p>This work depends on people already finding you. If you need your first introduction, start with <Link href="/learn/how-to-get-coaching-clients-online">how to get coaching clients</Link>. If you want to run it yourself, use the <Link href="/learn/coaching-funnel-template">referral template</Link>.</p>
         <h2>How we’ll judge the change</h2>
         <p>We agree on what a suitable enquiry looks like and compare your numbers before and after launch. We count people who attend and fit your offer separately from everyone who books. You can <Link href="/tools/discovery-call-calculator">check your current booking rate</Link> now.</p>
-        <p>For our first case studies, we’ll rebuild the funnel and manage it for 60 days after launch at no charge. In return, we ask for permission to document the work and share the results. Sending an application doesn’t grant that permission.</p>
+        <h2>Who manages my funnel after launch?</h2>
+        <p>You work directly with <Link href="/about">Aymen Dellas</Link>, Compel’s founder. Before launch, we test what happens when someone qualifies, books, moves a call or needs a different next step. We check that booking stops the invitations and that moving a call cancels the old reminder.</p>
+        <p>During the study, you tell us who attended and who was a good fit. We adjust the page, booking flow and emails, then walk you through the results and show you how to run the system yourself.</p>
+        <h2 id="case-study-terms">What does the case study cost?</h2>
+        <p>We introduced this programme on <time dateTime="2026-12-19">19 December 2026</time>. It’s for independent coaches who already get visitors, sign clients through discovery calls and have room for new clients.</p>
+        <p><strong>{programme.summary}</strong> {programme.fee}</p>
+        <p>We use your existing tools or free plans where possible. If a feature needs a paid subscription, we explain its cost and alternatives before you decide. Any work after day 60 is a separate decision.</p>
+        <p>{programme.permission}</p>
+        <p>Send your email address and the link you give prospective clients. We’ll reply by email about fit. You don’t need a sales call to apply.</p>
       </div>
-      <Link className="studio-button mt-5" href="/#case-study">See what the case study involves <ArrowUpRight size={17} aria-hidden="true" /></Link>
+      <Link className="studio-button mt-5" href="/#application">Apply for the case study <ArrowUpRight size={17} aria-hidden="true" /></Link>
     </main>
     <Footer />
   </div>;
