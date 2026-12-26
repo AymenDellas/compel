@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import ts from 'typescript';
+import * as linkedin from '../lib/linkedin.js';
 
 const compiled = ts.transpileModule(fs.readFileSync('lib/search-entry.ts', 'utf8'), {
   compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true }
@@ -14,13 +15,30 @@ function visitor(search, referrer = '') {
   const api = {}, location = { origin: 'https://getcompel.co', pathname: '/tools/coaching-funnel-calculator', search };
   vm.runInNewContext(compiled, {
     exports: api,
-    require(id) { assert.equal(id, './search-entry.json'); return routes; },
+    require(id) { if (id === './linkedin.js') return linkedin; assert.equal(id, './search-entry.json'); return routes; },
     performance: { timeOrigin: 42 }, URL, URLSearchParams,
     window: { gtag: (...args) => events.push(args) }, document: { referrer }, location,
     sessionStorage: { getItem: key => session.get(key), setItem: (key, val) => session.set(key, val) }
   });
   return { api, events, session, location };
 }
+
+test('only the two tagged LinkedIn links identify posts, even with session storage blocked', () => {
+  for (const n of [1, 2]) {
+    const { api, location, events, session } = visitor('?utm_source=linkedin&utm_medium=paid_social&utm_content=post_' + n + '&li_fat_id=private');
+    location.pathname = '/application';
+    api.trackLead('generate_lead', 'case_study');
+    assert.equal(events[0][2].entry_channel, 'linkedin_post_' + n);
+    assert.doesNotMatch(JSON.stringify([events, ...session.values()]), /private|li_fat_id/);
+    session.get = () => { throw new Error('blocked'); };
+    assert.equal(api.entryHeaders()['x-compel-channel'], 'linkedin_post_' + n);
+  }
+  for (const source of ['linkedin.fake', 'unknown']) {
+    const { api, location } = visitor('?utm_source=' + source + '&utm_medium=paid_social&utm_content=post_1');
+    location.pathname = '/application';
+    assert.equal(api.entry().channel, 'campaign');
+  }
+});
 
 test('paid LinkedIn applications retain the campaign and route without form values or ad identifiers', () => {
   const { api, location, events, session } = visitor('?utm_source=linkedin&utm_medium=paid_social&utm_content=private-ad-id', 'https://www.linkedin.com/');

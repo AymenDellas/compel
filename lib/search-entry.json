@@ -125,6 +125,8 @@
     "perplexity",
     "referral",
     "direct_or_unknown",
-    "campaign"
+    "campaign",
+    "linkedin_post_1",
+    "linkedin_post_2"
   ]
 }

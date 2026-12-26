@@ -73,7 +73,7 @@ export default function ApplicationPage() {
           <p className={styles.exchange}><strong>You keep everything I build.</strong> In return, I’d like to document the work as a case study. We’ll agree on what I can share before we start.</p>
         </section>
         <div className={styles.form}>
-          <ApplicationForm title="Apply for the case study" />
+          <ApplicationForm variant="vsl" />
         </div>
       </div>
       <section id="questions" aria-labelledby="questions-title" className={styles.faq}>

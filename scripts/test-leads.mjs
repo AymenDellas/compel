@@ -45,6 +45,66 @@ function assertLink(record, expected) {
 
 const review = { source: 'funnel-review', name: 'Example Coach', email: 'coach@example.com', url: 'https://example.com', offer: 'Executive coaching for founders', context: 'Referrals and LinkedIn; 4 enquiries last month.' };
 const application = { source: 'case-study', email: 'sam@example.com', url: 'https://example.com/coaching' };
+const vslEndpoint = 'https://getcompel.co/api/leads?form=application';
+
+test('VSL submissions use Contacts and distinguish the two posts without changing the reporting source', async () => {
+  const { submit, calls } = loadRoute(true);
+  for (const n of [1, 2]) {
+    const result = await submit(new Request(vslEndpoint, {
+      method: 'POST', body: JSON.stringify(application),
+      headers: { 'content-type': 'application/json', 'x-compel-entry': '/application', 'x-compel-channel': 'linkedin_post_' + n },
+    }));
+    assert.equal(result.status, 201);
+    assert.deepEqual(await result.json(), { success: true });
+    const saved = calls.at(-1);
+    assert.equal(saved.parent.database_id, 'test-db');
+    assert.equal(saved.properties.Name.title[0].text.content, 'example.com · LinkedIn post ' + n);
+    assert.equal(saved.properties.Source.rich_text[0].text.content, 'case-study');
+    assert.equal(saved.properties.Email.email, application.email);
+    assert.equal(saved.children[0].to_do.rich_text[0].text.content, 'Qualified enquiry · linkedin_post_' + n + ' · Unknown · /application');
+    assertLink(saved, application.url);
+  }
+  assert.equal(calls.length, 2);
+});
+
+test('native VSL posts distinguish tagged same-site links and ignore unknown referrers', async () => {
+  const { submit, calls } = loadRoute(true);
+  const send = (referer, url = application.url) => submit(new Request(vslEndpoint, {
+    method: 'POST', headers: { referer }, body: new URLSearchParams({ url, email: application.email }),
+  }));
+  const link = 'https://getcompel.co/application?utm_source=linkedin&utm_medium=paid_social&utm_content=post_2&other=private';
+  const bad = await send(link, 'invalid');
+  assert.equal(bad.status, 400);
+  assert.match(await bad.text(), /href="\/application#application"/);
+  assert.equal(calls.length, 0);
+  const result = await send(link);
+  assert.equal(result.status, 303);
+  assert.equal(result.headers.get('location'), '/thank-you');
+  assert.equal(calls[0].properties.Name.title[0].text.content, 'example.com · LinkedIn post 2');
+  await submit(new Request('http://localhost:3000/api/leads?form=application', {
+    method: 'POST', headers: { referer: link, host: 'getcompel.co', origin: 'https://getcompel.co' },
+    body: new URLSearchParams(application),
+  }));
+  assert.equal(calls[1].properties.Name.title[0].text.content, 'example.com · LinkedIn post 2');
+  for (const value of ['', 'invalid', link.replace('getcompel.co', 'other.example'), link.replace('post_2', 'private')]) {
+    assert.equal((await send(value)).status, 303);
+    assert.equal(calls.at(-1).properties.Name.title[0].text.content, 'example.com · VSL');
+  }
+  assert.doesNotMatch(JSON.stringify(calls), /private|utm_|other\.example/);
+});
+
+test('production cannot confirm a VSL lead without a configured destination', async () => {
+  const mode = process.env.NODE_ENV;
+  try {
+    process.env.NODE_ENV = 'production';
+    const { submit } = loadRoute();
+    const result = await submit(new Request(vslEndpoint, { method: 'POST', body: JSON.stringify(application) }));
+    assert.equal(result.status, 500);
+    assert.equal((await result.json()).success, undefined);
+  } finally {
+    if (mode === undefined) delete process.env.NODE_ENV; else process.env.NODE_ENV = mode;
+  }
+});
 
 test('case study applications save only email, offer link and source in Notion', async () => {
   const { post, calls } = loadRoute(true);

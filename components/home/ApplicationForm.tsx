@@ -79,7 +79,8 @@ function Receipt({ showFullPanel }: { showFullPanel: boolean }) {
   </div>;
 }
 
-export function ApplicationForm({ title }: { title?: string } = {}) {
+export function ApplicationForm({ variant = 'home' }: { variant?: 'home' | 'vsl' }) {
+  const isVsl = variant === 'vsl';
   const [state, setState] = useState<'idle' | 'sending' | 'saved' | 'failed'>('idle');
   const [errors, setErrors] = useState<Errors>({});
   const started = useRef(false);
@@ -109,7 +110,7 @@ export function ApplicationForm({ title }: { title?: string } = {}) {
     setErrors({});
     setState('sending');
     try {
-      const response = await fetch('/api/leads', {
+      const response = await fetch(event.currentTarget.action, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', ...entryHeaders() },
         body: JSON.stringify({ ...Object.fromEntries(data), source: 'case-study' }),
@@ -127,13 +128,13 @@ export function ApplicationForm({ title }: { title?: string } = {}) {
     trackLead('generate_lead', 'case_study');
   }
 
-  if (state === 'saved') return <Receipt showFullPanel={!!title} />;
-  return <form id="application" aria-labelledby="apply-title" method="post" action="/api/leads" className="application-panel" data-clarity-mask="true" noValidate
+  if (state === 'saved') return <Receipt showFullPanel={isVsl} />;
+  return <form id="application" aria-labelledby="apply-title" method="post" action={isVsl ? '/api/leads?form=application' : '/api/leads'} className="application-panel" data-clarity-mask="true" noValidate
     onInput={() => {
       if (!started.current) { started.current = true; trackLead('application_start', 'case_study'); }
     }}
     onSubmit={submit} aria-busy={busy}>
-    {title && <h2 id="apply-title">{title}</h2>}
+    {isVsl && <h2 id="apply-title">Apply for the case study</h2>}
     <div className="fields">
       {application.fields.map(field => <FieldControl key={field.key} field={field} busy={busy} error={errors[field.key]}
         onEdit={() => { if (errors[field.key]) setErrors(prev => ({ ...prev, [field.key]: undefined })); }} />)}

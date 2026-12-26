@@ -23,6 +23,13 @@ For a suitable enquiry, tick the **Qualified enquiry** box inside its Notion pag
 
 Run `node --env-file=.env.local scripts/search-enquiries.mjs` from the project on a machine with access to the lead database. It prints two complete seven-day UTC windows with aggregate counts. Treat a failed run as unavailable. Keep applicant details out of reports.
 
+### LinkedIn case study applications
+
+- [Post 1](https://getcompel.co/application?utm_source=linkedin&utm_medium=paid_social&utm_campaign=case_study&utm_content=post_1)
+- [Post 2](https://getcompel.co/application?utm_source=linkedin&utm_medium=paid_social&utm_campaign=case_study&utm_content=post_2)
+
+The form posts to `/api/leads?form=application`. Look in Notion Contacts for the offer domain followed by **LinkedIn post 1**, **LinkedIn post 2** or **VSL** for an unrecognized or missing tag. The email is in the Email column and the full offer link is in the page. Source stays `case-study`. The two tagged links appear as `linkedin_post_1` and `linkedin_post_2` in the weekly breakdown.
+
 ## Editorial follow-up
 
 Prioritize pages with relevant impressions and few clicks. Verify legacy claims before using them as evidence. Compare the questions people ask with the first answer on the page. Add worked examples where the reader needs to make a decision. Publish client results only with permission and a documented baseline and time period. Record independent mentions only after publication.

@@ -1,10 +1,13 @@
 import options from './search-entry.json';
+import { linkedInChannel } from './linkedin.js';
 
 const key = 'compel.entry.v1';
 const expiry = 30 * 60 * 1000;
 
 function channel() {
   const params = new URLSearchParams(location.search);
+  const post = location.pathname === '/application' && linkedInChannel(params);
+  if (post) return post;
   if (params.has('gclid') || params.has('msclkid') || /^(paid|cpc|ppc)/i.test(params.get('utm_medium') || '')) return 'campaign';
   // ChatGPT can add this source even when the browser omits the referrer.
   if (params.get('utm_source')?.toLowerCase() === 'chatgpt.com') return 'chatgpt';
@@ -21,19 +24,21 @@ function channel() {
 
 // Only persist a public route and a category. Discard search terms, referrer URLs and form values.
 export function entry() {
+  let current;
   try {
     if (!options.paths.includes(location.pathname)) return;
+    const source = channel();
+    current = { path: location.pathname, channel: source };
     const now = Date.now();
     const prior = JSON.parse(sessionStorage.getItem(key) || 'null');
-    const source = channel();
     const reuse = prior && options.paths.includes(prior.path) && options.channels.includes(prior.channel)
       && now - prior.at < expiry && (source === 'direct_or_unknown' || performance.timeOrigin === prior.visit);
-    const item = reuse ? { path: prior.path, channel: prior.channel } : { path: location.pathname, channel: source };
+    const item = reuse ? { path: prior.path, channel: prior.channel } : current;
     sessionStorage.setItem(key, JSON.stringify({ ...item, at: now, visit: performance.timeOrigin }));
     return item;
   } catch {
-    // Private browsing or disabled storage must not prevent an application.
-    return undefined;
+    // The current page still supplies attribution when storage is blocked.
+    return current;
   }
 }
 

@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
 import searchEntries from "../../../lib/search-entry.json";
+import { linkedInChannel } from "../../../lib/linkedin.js";
 import { Client } from "@notionhq/client";
 
 const key = process.env.NOTION_API_KEY?.trim();
@@ -43,16 +44,39 @@ function saveError() {
   return NextResponse.json({ error: 'We couldn’t save your details. Please try again.' }, { status: 500 });
 }
 
+function entryContext(request: Request, fromVsl: boolean) {
+  const page = request.headers.get('x-compel-entry');
+  const channel = request.headers.get('x-compel-channel');
+  if (page && channel && searchEntries.paths.includes(page) && searchEntries.channels.includes(channel)) {
+    return { page, channel };
+  }
+  if (!fromVsl) return;
+
+  // Native form posts have no custom headers. Never save the referring URL.
+  const referrer = request.headers.get('referer');
+  if (referrer && URL.canParse(referrer)) {
+    const url = new URL(referrer);
+    // Next can use an internal hostname for request.url behind a proxy.
+    const sameSite = url.origin === new URL(request.url).origin ||
+      (url.origin === request.headers.get('origin') && url.host === request.headers.get('host'));
+    if (sameSite && url.pathname === '/application') {
+      return { page: url.pathname, channel: linkedInChannel(url.searchParams) || 'direct_or_unknown' };
+    }
+  }
+  return { page: '/application', channel: 'direct_or_unknown' };
+}
+
 // A browser can submit the form before React has attached its handler.
 export async function POST(request: Request) {
+  const fromVsl = new URL(request.url).searchParams.get('form') === 'application';
   if (!request.headers.get('content-type')?.startsWith('application/x-www-form-urlencoded')) {
-    return saveLead(request, await request.json().catch(() => null));
+    return saveLead(request, await request.json().catch(() => null), fromVsl);
   }
 
   const form = await request.formData().catch(() => null);
   const result = await saveLead(request, {
     source: 'case-study', email: form?.get('email'), url: form?.get('url'),
-  });
+  }, fromVsl);
   if (result.status === 201) {
     return new Response(null, { status: 303, headers: { Location: '/thank-you' } });
   }
@@ -61,19 +85,20 @@ export async function POST(request: Request) {
     : 'We couldn’t confirm your application. Try again or email aymen@getcompel.co.';
   return new Response(`<!doctype html><html lang="en"><meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Check your application | Compel</title><main style="max-width:32em;margin:12vh auto;padding:1em;font:18px/1.6 system-ui">
-    <p>${message}</p><a href="/#application">Return to the application</a></main></html>`, {
+    <p>${message}</p><a href="${fromVsl ? '/application' : '/'}#application">Return to the application</a></main></html>`, {
     status: result.status, headers: { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store' },
   });
 }
 
-async function saveLead(request: Request, data: any) {
+async function saveLead(request: Request, data: any, fromVsl: boolean) {
   try {
     if (!data || typeof data !== 'object' || Array.isArray(data)) {
       return NextResponse.json({ error: 'Please submit a valid form.' }, { status: 400 });
     }
 
-    const isApplication = data.source === 'case-study';
-    const isReview = data.source === 'funnel-review';
+    const isApplication = fromVsl || data.source === 'case-study';
+    const entry = entryContext(request, fromVsl);
+    const isReview = !isApplication && data.source === 'funnel-review';
     const websiteOnlyReview = isReview && data.name === undefined && data.email === undefined && data.offer === undefined && data.context === undefined;
     let siteTitle = '';
 
@@ -83,6 +108,11 @@ async function saveLead(request: Request, data: any) {
       if (email.length > 254 || !emailRegex.test(email)) return fieldError('email', 'Enter a valid email address.');
       if (!website) return fieldError('url', 'Enter a link such as yourpractice.com/coaching.');
       siteTitle = website.hostname;
+      if (fromVsl) {
+        const label = entry?.channel === 'linkedin_post_1' ? 'LinkedIn post 1'
+          : entry?.channel === 'linkedin_post_2' ? 'LinkedIn post 2' : 'VSL';
+        siteTitle += ' · ' + label;
+      }
       data = { source: 'case-study', email, url: website.href };
     } else if (websiteOnlyReview) {
       const website = parseWebsite(data.url);
@@ -134,10 +164,8 @@ async function saveLead(request: Request, data: any) {
 
       // Keep written answers in the page body so no new database columns are needed.
       const children = [];
-      const page = request.headers.get('x-compel-entry');
-      const channel = request.headers.get('x-compel-channel');
-      if ((isApplication || websiteOnlyReview) && page && channel
-          && searchEntries.paths.includes(page) && searchEntries.channels.includes(channel)) {
+      if ((isApplication || websiteOnlyReview) && entry) {
+        const { page, channel } = entry;
         const region = request.headers.get('x-vercel-ip-country') || '';
         const country = ['US','GB','CA'].includes(region) ? region : /^[A-Z]{2}$/.test(region) ? 'Other' : 'Unknown';
         children.push({

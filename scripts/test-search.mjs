@@ -108,7 +108,8 @@ test('the campaign page has its own application form and captioned video', () =>
   assert.match(page, /rel="canonical" href="https:\/\/getcompel\.co\/application"/);
   assert.equal((page.match(/\bid="application"/g) || []).length, 1);
   const form = page.match(/<form\b[^>]*\bid="application"[\s\S]*?<\/form>/)?.[0] || '';
-  assert.match(form, /action="\/api\/leads"/);
+  assert.match(form, /method="post"/);
+  assert.match(form, /action="\/api\/leads\?form=application"/);
   assert.deepEqual([...form.matchAll(/<input\b[^>]*\bname="([^"]+)"/g)].map(m => m[1]), ['email', 'url']);
   assert.ok(links(page).includes('#application'));
   assert.ok(!links(page).includes('/#application'));
