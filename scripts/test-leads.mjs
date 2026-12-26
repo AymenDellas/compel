@@ -9,15 +9,20 @@ import ts from 'typescript';
 const filename = path.resolve('app/api/leads/route.ts');
 const compiled = ts.transpileModule(fs.readFileSync(filename, 'utf8'), { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022, esModuleInterop: true } }).outputText;
 
-function loadRoute(notion = false, storageError = null, receipt = { id: 'test' }) {
+const pageId = 'cc1e1034-80dd-49ce-a17d-5fe311077ec2';
+function loadRoute(notion = false, storageError = null, receipt = { id: pageId }, formId = 'frm_test') {
   const originalKey = process.env.NOTION_API_KEY, originalDb = process.env.NOTION_DATABASE_ID;
-  const calls = [];
+  const originalFormId = process.env.COMPEL_ALERT_FORM_ID;
+  const calls = [], pending = [];
+  process.env.COMPEL_ALERT_FORM_ID = formId;
   if (notion) { process.env.NOTION_API_KEY = 'test-only'; process.env.NOTION_DATABASE_ID = 'test-db'; }
   else { delete process.env.NOTION_API_KEY; delete process.env.NOTION_DATABASE_ID; }
   const mod = new Module(filename);
   mod.filename = filename;
   mod.paths = Module._nodeModulePaths(path.dirname(filename));
-  mod.require = id => id === '@notionhq/client' ? { Client: class {
+  mod.require = id => id === 'next/server' ? {
+    ...createRequire(filename)(id), after: callback => pending.push(callback),
+  } : id === '@notionhq/client' ? { Client: class {
     pages = { create: async args => {
       calls.push(args);
       if (storageError) throw storageError;
@@ -33,7 +38,8 @@ function loadRoute(notion = false, storageError = null, receipt = { id: 'test' }
   mod._compile(compiled, filename);
   if (originalKey === undefined) delete process.env.NOTION_API_KEY; else process.env.NOTION_API_KEY = originalKey;
   if (originalDb === undefined) delete process.env.NOTION_DATABASE_ID; else process.env.NOTION_DATABASE_ID = originalDb;
-  return { submit: mod.exports.POST, post: (data, headers = {}) => mod.exports.POST(new Request('http://localhost/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(data) })), calls };
+  if (originalFormId === undefined) delete process.env.COMPEL_ALERT_FORM_ID; else process.env.COMPEL_ALERT_FORM_ID = originalFormId;
+  return { submit: mod.exports.POST, post: (data, headers = {}) => mod.exports.POST(new Request('http://localhost/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json', ...headers }, body: JSON.stringify(data) })), calls, pending };
 }
 
 function assertLink(record, expected) {
@@ -46,6 +52,84 @@ function assertLink(record, expected) {
 const review = { source: 'funnel-review', name: 'Example Coach', email: 'coach@example.com', url: 'https://example.com', offer: 'Executive coaching for founders', context: 'Referrals and LinkedIn; 4 enquiries last month.' };
 const application = { source: 'case-study', email: 'sam@example.com', url: 'https://example.com/coaching' };
 const vslEndpoint = 'https://getcompel.co/api/leads?form=application';
+
+test('one private owner alert follows each saved application on either form', async t => {
+  const send = t.mock.method(globalThis, 'fetch', async () => Response.json({ ok: true }));
+  const { submit, post, pending, calls } = loadRoute(true);
+  assert.equal((await post({ ...application, _cc: 'untrusted@example.com', _subject: 'untrusted' })).status, 201);
+  const tagged = await submit(new Request(vslEndpoint, {
+    method: 'POST', headers: { 'x-compel-entry': '/application', 'x-compel-channel': 'linkedin_post_1' },
+    body: JSON.stringify(application),
+  }));
+  assert.equal(tagged.status, 201);
+  const native = await submit(new Request(vslEndpoint, {
+    method: 'POST', headers: { referer: 'https://getcompel.co/application?utm_source=linkedin&utm_medium=paid_social&utm_content=post_2&secret=private' },
+    body: new URLSearchParams(application),
+  }));
+  assert.equal(native.status, 303);
+  assert.equal(calls.length, 3);
+  assert.equal(pending.length, 3);
+  assert.equal(send.mock.callCount(), 0);
+  for (const done of pending) await done();
+  assert.equal(send.mock.callCount(), 3);
+  for (const [index, label] of ['Homepage', 'LinkedIn post 1', 'LinkedIn post 2'].entries()) {
+    const [endpoint, options] = send.mock.calls[index].arguments;
+    assert.equal(endpoint, 'https://shipmyform.com/f/frm_test');
+    assert.equal(options.method, 'POST');
+    assert.equal(options.redirect, 'error');
+    assert.equal(options.headers.Referer, index ? 'https://getcompel.co/application' : 'https://getcompel.co/');
+    const payload = JSON.parse(options.body);
+    assert.equal(payload.source, label);
+    assert.ok(payload._subject.includes(label));
+    assert.equal(payload.record, 'https://app.notion.com/p/' + pageId.replaceAll('-', ''));
+    assert.deepEqual(Object.keys(payload).sort(), ['_subject', 'message', 'record', 'source']);
+    assert.doesNotMatch(JSON.stringify(options), /example\.com|untrusted|private|utm_|secret/);
+  }
+});
+
+test('no owner email for reviews, invalid input, missing config or failed saves', async () => {
+  const { post, pending } = loadRoute(true);
+  await post(review);
+  await post({ source: 'funnel-review', url: application.url });
+  await post({ name: 'Sam', email: application.email, source: 'cta' });
+  await post({ ...application, email: 'bad' });
+  assert.equal(pending.length, 0);
+  for (const route of [loadRoute(true, new Error('failed')), loadRoute(true, null, {})]) {
+    assert.equal((await route.post(application)).status, 500);
+    assert.equal(route.pending.length, 0);
+  }
+  for (const id of ['', '../other', 'https://example.com']) {
+    const route = loadRoute(true, null, { id: pageId }, id);
+    assert.equal((await route.post(application)).status, 201);
+    assert.equal(route.pending.length, 0);
+  }
+});
+
+test('a transient mail failure retries delivery without repeating the Notion write', async t => {
+  let attempts = 0;
+  t.mock.method(globalThis, 'fetch', async () => ++attempts === 1
+    ? new Response('temporarily unavailable', { status: 503 }) : Response.json({ ok: true }));
+  const { post, calls, pending } = loadRoute(true);
+  const response = await post(application);
+  assert.equal(response.status, 201);
+  await pending[0]();
+  assert.equal(attempts, 2);
+  assert.equal(calls.length, 1);
+  assert.deepEqual(await response.json(), { success: true });
+});
+
+test('a rejected notification preserves the receipt and keeps provider details out of logs', async t => {
+  const log = t.mock.method(console, 'error', () => {});
+  const send = t.mock.method(globalThis, 'fetch', async () => Response.json({ ok: false, message: 'private' }));
+  const { post, calls, pending } = loadRoute(true);
+  const response = await post(application);
+  await pending[0]();
+  assert.equal(response.status, 201);
+  assert.equal(calls.length, 1);
+  assert.equal(send.mock.callCount(), 1);
+  assert.equal(log.mock.callCount(), 1);
+  assert.doesNotMatch(JSON.stringify(log.mock.calls[0].arguments), /example\.com|private|frm_test/);
+});
 
 test('VSL submissions use Contacts and distinguish the two posts without changing the reporting source', async () => {
   const { submit, calls } = loadRoute(true);

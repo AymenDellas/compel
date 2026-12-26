@@ -1,4 +1,4 @@
-import { NextResponse } from "next/server";
+import { after, NextResponse } from "next/server";
 import fs from "fs";
 import path from "path";
 import searchEntries from "../../../lib/search-entry.json";
@@ -7,6 +7,7 @@ import { Client } from "@notionhq/client";
 
 const key = process.env.NOTION_API_KEY?.trim();
 const databaseId = process.env.NOTION_DATABASE_ID?.trim();
+const alertFormId = process.env.COMPEL_ALERT_FORM_ID?.trim();
 // Never log applicant values, and don't replay a possibly completed write.
 const notion = key ? new Client({ auth: key, logger: () => {}, timeoutMs: 12000, retry: false }) : null;
 const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -42,6 +43,46 @@ function answer(label: string, value: string, asLink = false) {
 
 function saveError() {
   return NextResponse.json({ error: 'We couldn’t save your details. Please try again.' }, { status: 500 });
+}
+
+// The recipient is fixed in ShipMyForm. Only send a private Notion link and a
+// server-selected label, never contact details, referrers or applicant URLs.
+function queueApplicationAlert(pageId: string, source: string, fromVsl: boolean) {
+  const id = pageId.replace(/-/g, '');
+  if (!alertFormId || !/^frm_[a-zA-Z0-9_-]+$/.test(alertFormId) || !/^[a-f0-9]{32}$/i.test(id)) {
+    if (process.env.VERCEL_ENV === 'production') console.error('Application alert configuration or record ID invalid');
+    return;
+  }
+
+  const origin = 'https://getcompel.co';
+  const body = JSON.stringify({
+    _subject: `Compel | New application · ${source} · ${id.slice(-6)}`,
+    message: 'A coach applied for the case study. Open their Notion record to review their offer and reply by email.',
+    source,
+    record: 'https://app.notion.com/p/' + id,
+  });
+
+  // Keep the response independent of mail delivery. Retry only the alert.
+  after(async () => {
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const res = await fetch('https://shipmyform.com/f/' + alertFormId, {
+          method: 'POST', redirect: 'error', cache: 'no-store', signal: AbortSignal.timeout(8000),
+          headers: {
+            'Content-Type': 'application/json', Accept: 'application/json',
+            Origin: origin, Referer: origin + (fromVsl ? '/application' : '/'),
+          },
+          body,
+        });
+        if (res.ok && (await res.json()).ok === true) return;
+        if (res.status < 500) break;
+      } catch {
+        // Never log provider responses or request data.
+      }
+      if (attempt === 0) await new Promise(resolve => setTimeout(resolve, 1000));
+    }
+    console.error('Application saved but email delivery was not confirmed', id.slice(-6));
+  });
 }
 
 function entryContext(request: Request, fromVsl: boolean) {
@@ -98,6 +139,8 @@ async function saveLead(request: Request, data: any, fromVsl: boolean) {
 
     const isApplication = fromVsl || data.source === 'case-study';
     const entry = entryContext(request, fromVsl);
+    const sourceLabel = entry?.channel === 'linkedin_post_1' ? 'LinkedIn post 1'
+      : entry?.channel === 'linkedin_post_2' ? 'LinkedIn post 2' : fromVsl ? 'VSL' : 'Homepage';
     const isReview = !isApplication && data.source === 'funnel-review';
     const websiteOnlyReview = isReview && data.name === undefined && data.email === undefined && data.offer === undefined && data.context === undefined;
     let siteTitle = '';
@@ -108,11 +151,7 @@ async function saveLead(request: Request, data: any, fromVsl: boolean) {
       if (email.length > 254 || !emailRegex.test(email)) return fieldError('email', 'Enter a valid email address.');
       if (!website) return fieldError('url', 'Enter a link such as yourpractice.com/coaching.');
       siteTitle = website.hostname;
-      if (fromVsl) {
-        const label = entry?.channel === 'linkedin_post_1' ? 'LinkedIn post 1'
-          : entry?.channel === 'linkedin_post_2' ? 'LinkedIn post 2' : 'VSL';
-        siteTitle += ' · ' + label;
-      }
+      if (fromVsl) siteTitle += ' · ' + sourceLabel;
       data = { source: 'case-study', email, url: website.href };
     } else if (websiteOnlyReview) {
       const website = parseWebsite(data.url);
@@ -192,6 +231,14 @@ async function saveLead(request: Request, data: any, fromVsl: boolean) {
       });
 
       if (!saved?.id) return saveError();
+      if (isApplication) {
+        try {
+          queueApplicationAlert(saved.id, sourceLabel, fromVsl);
+        } catch {
+          // A confirmed save must never invite a duplicate submission.
+          console.error('Application saved but email could not be scheduled');
+        }
+      }
       return NextResponse.json({ success: true }, { status: 201 });
     }
 

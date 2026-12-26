@@ -30,6 +30,14 @@ Run `node --env-file=.env.local scripts/search-enquiries.mjs` from the project o
 
 The form posts to `/api/leads?form=application`. Look in Notion Contacts for the offer domain followed by **LinkedIn post 1**, **LinkedIn post 2** or **VSL** for an unrecognized or missing tag. The email is in the Email column and the full offer link is in the page. Source stays `case-study`. The two tagged links appear as `linkedin_post_1` and `linkedin_post_2` in the weekly breakdown.
 
+### Application email alerts
+
+After Notion confirms a case study application from the homepage or the VSL, the server sends an alert to **aymen@getcompel.co** via ShipMyForm. Open the Notion record in the email to find the applicant’s address and offer link. The six characters at the end of the subject identify the record. Website reviews do not trigger alerts.
+
+The Vercel production variable `COMPEL_ALERT_FORM_ID` holds only the form ID. Manage the recipient in ShipMyForm under **Compel case study applications**. The form accepts getcompel.co, sends immediately, and has submission storage disabled. The server supplies a fixed message, source label and Notion link. It never forwards the applicant’s contact information or offer URL to ShipMyForm.
+
+If an alert is missing, check Notion Contacts first. Check the email connector, the monthly submission allowance and the Vercel logs for `Application saved`. The server retries a network or server failure once. A delivery failure does not cancel the saved application or ask the applicant to resubmit.
+
 ## Editorial follow-up
 
 Prioritize pages with relevant impressions and few clicks. Verify legacy claims before using them as evidence. Compare the questions people ask with the first answer on the page. Add worked examples where the reader needs to make a decision. Publish client results only with permission and a documented baseline and time period. Record independent mentions only after publication.
