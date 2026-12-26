@@ -55,7 +55,7 @@ export function trackLead(event: 'application_start' | 'review_start' | 'generat
     // The form and its receipt work independently of Analytics.
   }
 }
-export function trackPublicAction(event: 'tool_result' | 'service_view') {
+export function trackPublicAction(event: 'tool_result' | 'service_view' | 'case_study_video_start' | 'case_study_video_complete') {
   try {
     const context = entry();
     if (!context) return;

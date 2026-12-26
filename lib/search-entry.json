@@ -1,6 +1,7 @@
 {
   "paths": [
     "/",
+    "/application",
     "/learn",
     "/coaching-funnels",
     "/about",

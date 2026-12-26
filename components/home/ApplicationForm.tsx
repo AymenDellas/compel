@@ -51,9 +51,14 @@ function FieldControl({ field, error, busy, onEdit }: {
   </div>;
 }
 
-function Receipt() {
+function Receipt({ showFullPanel }: { showFullPanel: boolean }) {
   const heading = useRef<HTMLHeadingElement>(null);
-  useEffect(() => { heading.current?.focus(); }, []);
+  useEffect(() => {
+    const title = heading.current;
+    if (!title) return;
+    title.focus({ preventScroll: showFullPanel });
+    if (showFullPanel) title.parentElement?.scrollIntoView({ block: 'start' });
+  }, [showFullPanel]);
   return <div id="application" className="application-panel receipt" role="status">
     <div className="saved" aria-hidden="true">
       <Tick />
@@ -74,7 +79,7 @@ function Receipt() {
   </div>;
 }
 
-export function ApplicationForm() {
+export function ApplicationForm({ title }: { title?: string } = {}) {
   const [state, setState] = useState<'idle' | 'sending' | 'saved' | 'failed'>('idle');
   const [errors, setErrors] = useState<Errors>({});
   const started = useRef(false);
@@ -122,12 +127,13 @@ export function ApplicationForm() {
     trackLead('generate_lead', 'case_study');
   }
 
-  if (state === 'saved') return <Receipt />;
+  if (state === 'saved') return <Receipt showFullPanel={!!title} />;
   return <form id="application" aria-labelledby="apply-title" method="post" action="/api/leads" className="application-panel" data-clarity-mask="true" noValidate
     onInput={() => {
       if (!started.current) { started.current = true; trackLead('application_start', 'case_study'); }
     }}
     onSubmit={submit} aria-busy={busy}>
+    {title && <h2 id="apply-title">{title}</h2>}
     <div className="fields">
       {application.fields.map(field => <FieldControl key={field.key} field={field} busy={busy} error={errors[field.key]}
         onEdit={() => { if (errors[field.key]) setErrors(prev => ({ ...prev, [field.key]: undefined })); }} />)}

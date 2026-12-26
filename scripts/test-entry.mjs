@@ -22,6 +22,20 @@ function visitor(search, referrer = '') {
   return { api, events, session, location };
 }
 
+test('paid LinkedIn applications retain the campaign and route without form values or ad identifiers', () => {
+  const { api, location, events, session } = visitor('?utm_source=linkedin&utm_medium=paid_social&utm_content=private-ad-id', 'https://www.linkedin.com/');
+  location.pathname = '/application';
+  api.trackPublicAction('case_study_video_start');
+  api.trackPublicAction('case_study_video_complete');
+  api.trackLead('application_start', 'case_study');
+  api.trackLead('generate_lead', 'case_study');
+  assert.equal(api.entryHeaders()['x-compel-entry'], '/application');
+  assert.equal(api.entryHeaders()['x-compel-channel'], 'campaign');
+  assert.equal(events.length, 4);
+  assert.ok(events.every(([, , data]) => data.entry_page === '/application' && data.entry_channel === 'campaign'));
+  assert.doesNotMatch(JSON.stringify([events, ...session.values()]), /private-ad-id|linkedin\.com/);
+});
+
 test('tagged ChatGPT visits survive an internal route change without retaining query text', () => {
   const { api, location, session, events } = visitor('?utm_source=chatgpt.com&q=example-private-value');
   api.trackPublicAction('tool_result');

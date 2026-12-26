@@ -103,6 +103,23 @@ test('the published dataset and study agree on observations and sources', () => 
   assert.ok(links(report).includes('/research/discovery-calls-2026-12.csv'));
 });
 
+test('the campaign page has its own application form and captioned video', () => {
+  const page = html('/application').replace(/<script[\s\S]*?<\/script>/g, '');
+  assert.match(page, /rel="canonical" href="https:\/\/getcompel\.co\/application"/);
+  assert.equal((page.match(/\bid="application"/g) || []).length, 1);
+  const form = page.match(/<form\b[^>]*\bid="application"[\s\S]*?<\/form>/)?.[0] || '';
+  assert.match(form, /action="\/api\/leads"/);
+  assert.deepEqual([...form.matchAll(/<input\b[^>]*\bname="([^"]+)"/g)].map(m => m[1]), ['email', 'url']);
+  assert.ok(links(page).includes('#application'));
+  assert.ok(!links(page).includes('/#application'));
+  assert.match(page, /<video\b[^>]*preload="none"/);
+  assert.match(page, /<track\b[^>]*kind="captions"/);
+  const assets = [...page.matchAll(/<(?:source|track)\b[^>]*\bsrc="([^"]+)"/g)].map(m => m[1]);
+  assert.equal(assets.filter(file => file.endsWith('.mp4')).length, 2);
+  for (const file of assets) assert.ok(fs.statSync('public' + file).size > 0, file);
+  assert.doesNotMatch(fs.readFileSync('public/application/captions.vtt', 'utf8'), /auphonic/i);
+});
+
 test('every public Apply link targets the actual two-field homepage form', () => {
   const home = html('/');
   assert.equal((home.match(/\bid="application"/g) || []).length, 1);

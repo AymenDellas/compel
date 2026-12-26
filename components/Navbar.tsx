@@ -41,7 +41,7 @@ export function Navbar() {
     };
   }, [open]);
 
-  if (isPrivateSitePath(pathname)) return null;
+  if (isPrivateSitePath(pathname) || pathname === '/application') return null;
   return <>
     <a href="#main-content" className="studio-skip">Skip to content</a>
     <header className="studio-header" id="beginning">
