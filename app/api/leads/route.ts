@@ -4,6 +4,7 @@ import path from "path";
 import searchEntries from "../../../lib/search-entry.json";
 import { linkedInChannel } from "../../../lib/linkedin.js";
 import { Client } from "@notionhq/client";
+import { logToPostHog } from "../../../lib/posthog-logger";
 
 const key = process.env.NOTION_API_KEY?.trim();
 const databaseId = process.env.NOTION_DATABASE_ID?.trim();
@@ -239,6 +240,7 @@ async function saveLead(request: Request, data: any, fromVsl: boolean) {
           console.error('Application saved but email could not be scheduled');
         }
       }
+      logToPostHog('Lead saved to Notion', { lead_kind: isApplication ? 'application' : isReview ? 'funnel_review' : 'other' });
       return NextResponse.json({ success: true }, { status: 201 });
     }
 
@@ -276,6 +278,7 @@ async function saveLead(request: Request, data: any, fromVsl: boolean) {
     const code = error instanceof Error && 'code' in error && typeof error.code === 'string' &&
       /^[a-z_]+$/.test(error.code) ? error.code : 'unknown';
     console.error('Lead storage failed', code);
+    logToPostHog('Lead storage failed', { error_code: code }, 'error');
     return saveError();
   }
 }
