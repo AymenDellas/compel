@@ -1,3 +1,4 @@
+import posthog from 'posthog-js';
 import options from './search-entry.json';
 import { linkedInChannel } from './linkedin.js';
 
@@ -47,9 +48,20 @@ export function entryHeaders(): Record<string, string> {
   return item ? { 'x-compel-entry': item.path, 'x-compel-channel': item.channel } : {};
 }
 
+// Mirror the existing analytics events to PostHog. Never sends form values.
+export function capturePostHog(event: string, properties: Record<string, unknown>) {
+  posthog.capture(event, properties);
+}
+
 export function trackLead(event: 'application_start' | 'review_start' | 'generate_lead', source: 'case_study' | 'funnel_review') {
   try {
     const context = entry();
+    capturePostHog(event, {
+      lead_source: source,
+      entry_page: context?.path,
+      entry_channel: context?.channel,
+      ...(source === 'funnel_review' ? { review_page: location.pathname } : {}),
+    });
     window.gtag?.('event', event, {
       lead_source: source,
       entry_page: context?.path,
@@ -64,6 +76,11 @@ export function trackPublicAction(event: 'tool_result' | 'service_view' | 'case_
   try {
     const context = entry();
     if (!context) return;
+    capturePostHog(event, {
+      public_page: location.pathname,
+      entry_page: context.path,
+      entry_channel: context.channel,
+    });
     window.gtag?.('event', event, {
       public_page: location.pathname,
       entry_page: context.path,
