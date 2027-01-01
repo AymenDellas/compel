@@ -141,6 +141,14 @@ test('PostHog starts only on public pages and strips raw URL data on navigation'
   assert.doesNotMatch(JSON.stringify(filtered), /private/);
   assert.equal(filtered.properties.$current_url, 'https://getcompel.co/application');
   assert.equal(filtered.properties.$referring_domain, 'example.com');
+  const vitals = config.before_send({ event: '$web_vitals', properties: {
+    $web_vitals_LCP_event: {
+      value: 123, $current_url: 'https://getcompel.co/application?q=private',
+      navigationURL: 'https://getcompel.co/application?q=private', attribution: { url: '/private' },
+    },
+  } });
+  assert.doesNotMatch(JSON.stringify(vitals), /private/);
+  assert.equal(vitals.properties.$web_vitals_LCP_event.value, 123);
   for (const path of privatePaths) {
     location.pathname = path;
     assert.equal(config.before_send(event), null);

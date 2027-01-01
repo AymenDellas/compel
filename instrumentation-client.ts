@@ -10,6 +10,7 @@ if (token && isPostHogPage(location.pathname)) {
     defaults: '2026-08-30',
     capture_pageview: { path: true },
     capture_exceptions: true,
+    capture_performance: { web_vitals_attribution: false },
     // Forms and video controls already emit explicit conversion events.
     autocapture: false,
     disable_session_recording: true,
@@ -27,10 +28,18 @@ if (token && isPostHogPage(location.pathname)) {
       // Keep route and referring domain, never raw URLs or advertising IDs.
       const entryPath = props.$session_entry_pathname;
       const domain = props.$session_entry_referring_domain;
+      props.$current_url = location.origin + (props.$pathname || location.pathname);
       for (const key of Object.keys(props)) {
         if (key.startsWith('$session_entry_')) delete props[key];
+        // Each buffered Web Vital also contains its own copy of the URL.
+        if (key.startsWith('$web_vitals_') && key.endsWith('_event')) {
+          const metric = props[key];
+          if (!metric || typeof metric !== 'object') continue;
+          metric.$current_url = props.$current_url;
+          delete metric.navigationURL;
+          delete metric.attribution;
+        }
       }
-      props.$current_url = location.origin + (props.$pathname || location.pathname);
       if (entryPath && isPostHogPage(entryPath)) {
         props.$session_entry_pathname = entryPath;
         props.$session_entry_url = location.origin + entryPath;
