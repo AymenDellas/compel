@@ -48,45 +48,32 @@ export function entryHeaders(): Record<string, string> {
   return item ? { 'x-compel-entry': item.path, 'x-compel-channel': item.channel } : {};
 }
 
-// Mirror the existing analytics events to PostHog. Never sends form values.
-export function capturePostHog(event: string, properties: Record<string, unknown>) {
-  posthog.capture(event, properties);
+// Both providers get the same limited properties. A blocked provider must
+// never prevent the other one from recording the event.
+function track(event: string, properties: Record<string, string>) {
+  const context = entry();
+  if (!context) return;
+  const data = { ...properties, entry_page: context.path, entry_channel: context.channel };
+  try {
+    if (posthog.__loaded) posthog.capture(event, data);
+  } catch { /* Analytics are optional. */ }
+  try {
+    window.gtag?.('event', event, data);
+  } catch { /* Analytics are optional. */ }
 }
 
-export function trackLead(event: 'application_start' | 'review_start' | 'generate_lead', source: 'case_study' | 'funnel_review') {
-  try {
-    const context = entry();
-    capturePostHog(event, {
-      lead_source: source,
-      entry_page: context?.path,
-      entry_channel: context?.channel,
-      ...(source === 'funnel_review' ? { review_page: location.pathname } : {}),
-    });
-    window.gtag?.('event', event, {
-      lead_source: source,
-      entry_page: context?.path,
-      entry_channel: context?.channel,
-      ...(source === 'funnel_review' ? { review_page: location.pathname } : {}),
-    });
-  } catch {
-    // The form and its receipt work independently of Analytics.
-  }
+export function trackLead(
+  event: 'application_start' | 'review_start' | 'generate_lead',
+  source: 'case_study' | 'funnel_review',
+  variant?: 'compact' | 'full',
+) {
+  track(event, {
+    lead_source: source,
+    ...(source === 'funnel_review' ? { review_page: location.pathname } : {}),
+    ...(variant ? { form_variant: variant } : {}),
+  });
 }
+
 export function trackPublicAction(event: 'tool_result' | 'service_view' | 'case_study_video_start' | 'case_study_video_complete') {
-  try {
-    const context = entry();
-    if (!context) return;
-    capturePostHog(event, {
-      public_page: location.pathname,
-      entry_page: context.path,
-      entry_channel: context.channel,
-    });
-    window.gtag?.('event', event, {
-      public_page: location.pathname,
-      entry_page: context.path,
-      entry_channel: context.channel,
-    });
-  } catch {
-    // Calculation, navigation and application submission must still work.
-  }
+  track(event, { public_page: location.pathname });
 }

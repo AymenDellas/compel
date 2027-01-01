@@ -20,8 +20,8 @@ export function getPostHogServer(): PostHog | null {
     flushInterval: 0,
     requestTimeout: 2000,
     fetchRetryCount: 0,
-    // Uncaught exceptions and unhandled promise rejections, on the Node.js runtime only
-    enableExceptionAutocapture: process.env.NEXT_RUNTIME === 'nodejs',
+    // Report only the public requests selected by instrumentation.ts.
+    enableExceptionAutocapture: false,
   });
   return posthogServer;
 }

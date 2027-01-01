@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
-import { entryHeaders, entry, capturePostHog } from '@/lib/search-entry';
+import { entryHeaders, trackLead } from '@/lib/search-entry';
 import Link from 'next/link';
 import { ArrowUpRight, LoaderCircle } from 'lucide-react';
 
@@ -20,26 +20,7 @@ export function WebsiteReviewForm({ compact = false }: { compact?: boolean }) {
   }, [submittedWebsite]);
 
   function trackReview(event: 'review_start' | 'generate_lead') {
-    // Keep submitted URLs, query parameters and contact details out of analytics.
-    try {
-      const context = entry();
-      capturePostHog(event, {
-        entry_page: context?.path,
-        entry_channel: context?.channel,
-        lead_source: 'funnel_review',
-        review_page: window.location.pathname,
-        form_variant: compact ? 'compact' : 'full',
-      });
-      window.gtag?.('event', event, {
-        entry_page: context?.path,
-        entry_channel: context?.channel,
-        lead_source: 'funnel_review',
-        review_page: window.location.pathname,
-        form_variant: compact ? 'compact' : 'full',
-      });
-    } catch {
-      // Analytics availability must never affect a review request.
-    }
+    trackLead(event, 'funnel_review', compact ? 'compact' : 'full');
   }
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {

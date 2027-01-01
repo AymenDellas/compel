@@ -20,7 +20,9 @@ function loadRoute(notion = false, storageError = null, receipt = { id: pageId }
   const mod = new Module(filename);
   mod.filename = filename;
   mod.paths = Module._nodeModulePaths(path.dirname(filename));
-  mod.require = id => id === 'next/server' ? {
+  mod.require = id => id === '../../../lib/posthog-logger' ? {
+    logToPostHog() {},
+  } : id === 'next/server' ? {
     ...createRequire(filename)(id), after: callback => pending.push(callback),
   } : id === '@notionhq/client' ? { Client: class {
     pages = { create: async args => {

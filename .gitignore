@@ -31,3 +31,4 @@ out
 # Local development inquiry records
 data/leads.json
 .env.local
+.vercel
