@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { ArrowUpRight, Check, Link2, LogOut, Pencil, RefreshCw, Trash2 } from 'lucide-react';
+import posthog from 'posthog-js';
 import CompelLogo from '@/components/CompelLogo';
 import { SHARE_ORIGIN, watchPath, type DashboardPage, type OutreachPage } from '@/lib/outreach/model';
 import { PageEditor } from './PageEditor';
@@ -64,6 +65,7 @@ export function Dashboard({ initialPages }: { initialPages: DashboardPage[] }) {
     setReadyLink(id);
     try {
       await navigator.clipboard.writeText(shareUrl(slug));
+      posthog.capture('outreach_link_copied');
       setCopied(id);
       setNotice('Link copied.');
     } catch {
@@ -74,6 +76,7 @@ export function Dashboard({ initialPages }: { initialPages: DashboardPage[] }) {
   }
 
   function saved(page: OutreachPage) {
+    posthog.capture('outreach_page_saved', { is_new: !editor });
     setPages(previous => {
       const existing = previous.find(item => item.id === page.id);
       if (!existing) return [{ ...page, visits: 0, plays: 0, watched_ms: 0, completion: 0, last_activity: null }, ...previous];
@@ -110,6 +113,7 @@ export function Dashboard({ initialPages }: { initialPages: DashboardPage[] }) {
     setError('');
     try {
       await request('pages', 'DELETE', { id, revision });
+      posthog.capture('outreach_page_deleted');
       setPages(previous => previous.filter(item => item.id !== id));
       if (editor?.id === id) setEditor(null);
       if (readyLink === id) setReadyLink(null);
