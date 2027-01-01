@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Play, RotateCcw } from 'lucide-react';
+import posthog from 'posthog-js';
 
 type Stats = { plays: number; watchedMs: number; completion: number };
 type Sample = { time: number; position: number; rate: number };
@@ -114,6 +115,7 @@ export function VideoPlayer({ preparedVideo, videoUrl, thumbnailUrl, ticket }: {
     active.current = true;
     capture();
     if (!stats.current.plays || replay.current) {
+      if (ticket) posthog.capture('outreach_video_played', { is_replay: stats.current.plays > 0 });
       replay.current = false;
       stats.current.plays++;
       send();
