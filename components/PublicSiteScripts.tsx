@@ -1,12 +1,20 @@
 "use client";
 import { usePathname } from 'next/navigation';
-import { useEffect, useState } from 'react';
+import { useEffect, useLayoutEffect, useState } from 'react';
+import posthog from 'posthog-js';
+import { isPostHogPage } from '@/lib/posthog-path';
 import { entry, trackPublicAction } from '@/lib/search-entry';
 import Script from 'next/script';
 import { isPrivateSitePath } from '@/lib/private-site-path';
 export function PublicSiteScripts() {
   const pathname = usePathname();
   const [analyticsReady, setAnalyticsReady] = useState(false);
+  // Stop before replay's DOM observer sees a private page after client navigation.
+  useLayoutEffect(() => {
+    if (!posthog.__loaded) return;
+    if (!isPostHogPage(pathname)) posthog.stopSessionRecording();
+    else if (posthog.config.disable_session_recording) posthog.startSessionRecording();
+  }, [pathname]);
   useEffect(() => {
     if (isPrivateSitePath(pathname)) return;
     entry();

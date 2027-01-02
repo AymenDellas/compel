@@ -115,7 +115,7 @@ test('PostHog starts only on public pages and strips raw URL data on navigation'
     location.pathname = pathname;
     let config;
     vm.runInNewContext(client, {
-      exports: {}, location, process: { env: { NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN: token } },
+      exports: {}, location, URL, process: { env: { NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN: token } },
       require(id) {
         if (id === './lib/posthog-path') return paths;
         assert.equal(id, 'posthog-js');
@@ -128,7 +128,23 @@ test('PostHog starts only on public pages and strips raw URL data on navigation'
   const privatePaths = ['/watch/private', '/outreach', '/outreach/preview/private', '/proposals/private', '/unknown/private'];
   for (const path of privatePaths) assert.equal(init(path), undefined);
   const config = init('/application');
-  assert.equal(config.disable_session_recording, true);
+  assert.equal(config.disable_session_recording, false);
+  assert.equal(config.enable_recording_console_log, false);
+  assert.equal(config.capture_performance.network_timing, false);
+  const replay = config.session_recording;
+  assert.equal(replay.maskAllInputs, true);
+  assert.equal(replay.recordHeaders, false);
+  assert.equal(replay.recordBody, false);
+  for (const selector of ['form', '[data-clarity-mask]', '.review-receipt', '.watch-root', '.outreach-root']) {
+    assert.ok(replay.blockSelector.split(', ').includes(selector));
+  }
+  const cleanUrl = replay.maskCapturedNetworkRequestFn({ name: 'https://getcompel.co/application?email=private#name' });
+  assert.equal(cleanUrl.name, 'https://getcompel.co/application');
+  assert.equal(replay.maskCapturedNetworkRequestFn({ name: 'https://example.com/' }), null);
+  assert.equal(replay.maskCapturedNetworkRequestFn({ name: '/api/leads' }), null);
+  const snapshot = { event: '$snapshot', properties: { $snapshot_data: [] } };
+  assert.equal(config.before_send(snapshot), snapshot);
+  assert.deepEqual(Object.keys(snapshot.properties), ['$snapshot_data']);
   assert.equal(config.autocapture, false);
   const event = { event: '$pageview', properties: {
     $pathname: '/application', $current_url: 'https://getcompel.co/application?email=private',
@@ -151,6 +167,8 @@ test('PostHog starts only on public pages and strips raw URL data on navigation'
   assert.equal(vitals.properties.$web_vitals_LCP_event.value, 123);
   for (const path of privatePaths) {
     location.pathname = path;
+    assert.equal(replay.maskCapturedNetworkRequestFn({ name: path }), null);
+    assert.equal(config.before_send(snapshot), null);
     assert.equal(config.before_send(event), null);
   }
 });

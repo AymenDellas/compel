@@ -4,7 +4,9 @@ Production uses the US project linked in [posthog.json](posthog.json). Set `NEXT
 
 The client tracks public page views, service visits, calculator results, case study video starts and completions, form starts and successful submissions. It excludes private pages and form answers. Add new public landing pages to [search-entry.json](lib/search-entry.json) and keep private routes out of the list. Middleware forwards SDK requests under `/ingest` without site cookies.
 
-To verify deployment, open the [service page](https://getcompel.co/coaching-funnels) and check [PostHog Activity](https://us.posthog.com/project/862404/activity/events) for a page view and `service_view`. You can test lead tracking without sending a real application by running `npm test`.
+Session replay runs on the same public pages, subject to the project's recording settings. It masks input values and blocks forms, calculator results and review receipts. Browser console logs, network request bodies and headers are excluded from replay.
+
+To verify deployment, open the [service page](https://getcompel.co/coaching-funnels), scroll and follow a link. Check [PostHog Activity](https://us.posthog.com/project/862404/activity/events) for a page view and `service_view`, and [Session Replay](https://us.posthog.com/project/862404/replay/home) for the new visit. You can test lead tracking without sending a real application by running `npm test`.
 
 ## Compel video outreach
 

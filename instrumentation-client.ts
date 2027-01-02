@@ -10,10 +10,28 @@ if (token && isPostHogPage(location.pathname)) {
     defaults: '2026-08-30',
     capture_pageview: { path: true },
     capture_exceptions: true,
-    capture_performance: { web_vitals_attribution: false },
+    capture_performance: { web_vitals_attribution: false, network_timing: false },
     // Forms and video controls already emit explicit conversion events.
     autocapture: false,
-    disable_session_recording: true,
+    disable_session_recording: false,
+    enable_recording_console_log: false,
+    session_recording: {
+      maskAllInputs: true,
+      // Also hide derived calculator results, animated field text and receipt links.
+      blockSelector: 'form, [data-clarity-mask], .review-receipt, .outreach-root, .watch-root',
+      recordHeaders: false,
+      recordBody: false,
+      // Replay metadata has its own URL pipeline, separate from before_send.
+      maskCapturedNetworkRequestFn(request) {
+        try {
+          const url = new URL(request.name, location.origin);
+          if (url.origin !== location.origin || !isPostHogPage(url.pathname)) return null;
+          return { ...request, name: url.origin + url.pathname };
+        } catch {
+          return null;
+        }
+      },
+    },
     capture_heatmaps: false,
     person_profiles: 'never',
     save_campaign_params: false,
@@ -23,6 +41,7 @@ if (token && isPostHogPage(location.pathname)) {
       // A client-side transition can change the route after initialization.
       const props = event.properties;
       if (!isPostHogPage(location.pathname) || (props.$pathname && !isPostHogPage(props.$pathname))) return null;
+      if (event.event === '$snapshot') return event;
 
       // The SDK derives session attributes separately from the current URL.
       // Keep route and referring domain, never raw URLs or advertising IDs.
